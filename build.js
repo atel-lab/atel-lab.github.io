@@ -1,0 +1,365 @@
+// Zero-dependency static site generator. Usage: node build.js  ->  dist/
+const fs = require("fs");
+const path = require("path");
+
+const ROOT = __dirname;
+const DIST = path.join(ROOT, "dist");
+const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8"));
+
+const site = read("site.json");
+const research = read("research.json");
+const people = read("people.json");
+const pubs = read("publications.json");
+const news = read("news.json");
+const patents = read("patents.json");
+const projects = read("projects.json");
+const lectures = read("lectures.json");
+const awards = read("awards.json");
+const gallery = read("gallery.json");
+const facility = read("facility.json");
+
+// ---------- helpers ----------
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// string -> same in both languages; {ko,en} -> two spans toggled by CSS on <html class="lang-en">
+const t = (o) => (typeof o === "string" ? esc(o) : `<span data-l="ko">${esc(o.ko)}</span><span data-l="en">${esc(o.en)}</span>`);
+const L = (ko, en) => t({ ko, en });
+const dot = (d) => String(d).replace(/-/g, ".");
+const yearOf = (x) => String(x.year ?? x.date).slice(0, 4);
+const hl = (authors) => esc(authors).replace(/(Seungtae Oh)/g, "<b>$1</b>");
+const link = (url, label) => (url ? `<a class="chip-link" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : "");
+const COLORS = ["a", "t", "e", "l"];
+
+// "ATEL" coloured by letter; Advanced Thermal Energy Laboratory with coloured initials
+const atel = `<span class="c-a">A</span><span class="c-t">T</span><span class="c-e">E</span><span class="c-l">L</span>`;
+
+function groupBy(list, keyFn, sortDesc = true) {
+  const m = new Map();
+  list.forEach((x) => { const k = keyFn(x); (m.get(k) || m.set(k, []).get(k)).push(x); });
+  const keys = [...m.keys()].sort();
+  if (sortDesc) keys.reverse();
+  return keys.map((k) => ({ label: k, items: m.get(k) }));
+}
+
+// Collapsible groups. First `openCount` groups start expanded.
+let accId = 0;
+function accordion(groups, render, { openCount = 1, unit = { ko: "건", en: "items" }, grid = false } = {}) {
+  if (!groups.length) return `<p class="empty">${L("등록된 항목이 없습니다.", "No entries yet.")}</p>`;
+  const tools = `<div class="acc-tools"><button type="button" data-acc="open">${L("모두 펼치기", "Expand all")}</button><button type="button" data-acc="close">${L("모두 접기", "Collapse all")}</button></div>`;
+  const body = groups.map((g, i) => {
+    const id = `acc-${++accId}`;
+    const open = i < openCount;
+    return `<section class="acc${open ? " is-open" : ""}">
+  <h2 class="acc-title"><button class="acc-head" type="button" aria-expanded="${open}" aria-controls="${id}"><span class="acc-label">${t(g.label)}</span><span class="acc-count">${g.items.length} ${t(unit)}</span><i class="acc-ico" aria-hidden="true"></i></button></h2>
+  <div class="acc-body" id="${id}" role="region"><div class="acc-inner">${grid ? `<div class="photo-grid">${g.items.map(render).join("")}</div>` : g.items.map(render).join("")}</div></div>
+</section>`;
+  }).join("");
+  return `<div class="acc-wrap">${tools}${body}</div>`;
+}
+
+// ---------- layout ----------
+function layout({ file, title, body, splash = false }) {
+  const cur = (n) => (n.href === file || (n.sub || []).some((s) => s.href === file) ? ' aria-current="page"' : "");
+  const nav = site.nav
+    .map((n) =>
+      n.sub
+        ? `<div class="nav-item has-sub"><a href="${n.href}"${cur(n)}>${t(n.label)}</a><div class="nav-sub">${n.sub.map((s) => `<a href="${s.href}"${s.href === file ? ' aria-current="page"' : ""}>${t(s.label)}</a>`).join("")}</div></div>`
+        : `<a href="${n.href}"${cur(n)}>${t(n.label)}</a>`
+    )
+    .join("");
+  const splashHtml = splash
+    ? `<div class="splash" id="splash" aria-label="Start screen">
+    <div class="splash-glow" aria-hidden="true"></div>
+    <h1 class="splash-title" aria-label="ATEL">${[...("ATEL")].map((c, i) => `<span class="c-${COLORS[i]}" style="--i:${i}">${c}</span>`).join("")}</h1>
+    <p class="splash-sub">${esc(site.fullName)}</p>
+    <p class="splash-sub2">${t(site.university)}</p>
+    <div class="logo-plate"><img src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215"></div>
+    <button class="splash-enter" type="button"><span>Scroll or tap to enter</span><i aria-hidden="true"></i></button>
+  </div>`
+    : "";
+  return `<!doctype html>
+<html lang="ko" class="js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="${esc(site.fullName)} (ATEL), ${esc(site.affiliation.en)}">
+<title>${esc(title)} | ${esc(site.name)}</title>
+<link rel="stylesheet" href="css/style.css">
+<script>try{document.documentElement.classList.add(${splash ? 'sessionStorage.getItem("atel-splash-seen")?"splash-seen":"splash-lock"' : '"x"'})}catch(e){document.documentElement.classList.add("splash-lock")}</script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<noscript><style>.splash{display:none!important}html.splash-lock,html.splash-lock body{overflow:auto!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+${splashHtml}
+<div class="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="ATEL home"><img class="brand-logo" src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215"></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav id="site-nav" class="site-nav" aria-label="Main">${nav}</nav>
+</header>
+<main id="main">
+${body}
+</main>
+<footer class="site-footer">
+  <div><div class="logo-plate logo-plate-sm"><img src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215" loading="lazy"></div><p>${esc(site.fullName)}<br>${t(site.affiliation)}</p></div>
+  <p><a href="mailto:${esc(site.email)}">${esc(site.email)}</a><br><a href="${esc(site.scholar)}" target="_blank" rel="noopener">Google Scholar ↗</a></p>
+  <span class="copyright">© ATEL · ${t(site.university)}</span>
+</footer>
+</body>
+</html>
+`;
+}
+
+const pageHero = (eyebrow, h1) => `<section class="page-hero"><div class="page-hero-bg" aria-hidden="true"></div><p class="eyebrow">${esc(eyebrow)}</p><h1>${t(h1)}</h1></section>`;
+const kicker = (n, label) => `<div class="section-kicker"><span>${n}</span><span>${esc(label)}</span></div>`;
+const stats = (items) => `<section class="section-wrap stats reveal">${items.map(([n, l, c], i) => `<div class="stat s-${c || COLORS[i % 4]}"><b class="stat-num" data-count="${n}">0</b><span>${t(l)}</span></div>`).join("")}</section>`;
+const joinBand = `<section class="join-band"><div class="join-bg" aria-hidden="true"></div><div class="section-wrap join-inner reveal">${kicker("→", "JOIN ATEL")}<h2>${L("함께 연구할 동료를 기다립니다.", "We are looking for new teammates.")}</h2><p>${t(site.recruitingDetail)}</p><a class="button" href="contact.html">${L("문의하기", "Contact us")} ↗</a></div></section>`;
+
+// ---------- item renderers ----------
+const pubItem = (p) => `<article class="item pub">
+  <span class="item-no">${p.no ? "#" + p.no : "·"}</span>
+  <div class="item-main">
+    <h3>${esc(p.title)}</h3>
+    <p class="authors">${hl(p.authors)}</p>
+    <p class="venue"><em>${esc(p.venue)}</em>, ${p.year}${p.metric ? ` <span class="metric">${esc(p.metric)}</span>` : ""}</p>
+    <p class="links">${link(p.url, "Paper")}${(p.press || []).map((x) => link(x.url, x.label)).join("")}</p>
+  </div>
+</article>`;
+
+const patentItem = (p) => `<article class="item">
+  <span class="item-no">${esc(p.country)}</span>
+  <div class="item-main"><h3>${esc(p.title)}</h3><p class="venue">No. ${esc(p.number)} · ${p.year}</p></div>
+</article>`;
+
+const projectItem = (p) => `<article class="item">
+  <span class="item-no">${p.pi ? "PI ★" : "·"}</span>
+  <div class="item-main"><h3>${esc(p.title)}</h3><p class="venue">${esc(p.sponsor)}</p><p class="period">${esc(p.period)}${p.note ? ` · ${esc(p.note)}` : ""}</p></div>
+</article>`;
+
+const awardItem = (a) => `<article class="item">
+  <span class="item-no">${dot(a.date)}</span>
+  <div class="item-main"><h3>${esc(a.title)}</h3>${a.org ? `<p class="venue">${esc(a.org)}</p>` : ""}<p class="authors">${esc(a.detail)}</p></div>
+</article>`;
+
+const TAGS = { paper: "Paper", award: "Award", grant: "Grant", member: "Member", talk: "Talk", conference: "Conference", position: "Position", news: "News" };
+const newsItem = (n) => `<article class="item news-item tag-${n.tag}">
+  <span class="item-no">${dot(n.date)}</span>
+  <div class="item-main"><p class="tag">${TAGS[n.tag] || n.tag}</p><h3>${t(n.title)}</h3>
+  <ul>${n.lines.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
+  ${(n.images || []).length ? `<div class="thumbs">${n.images.map((s) => `<a href="${esc(s)}" data-gallery="news-${n.date}-${esc(n.title)}" data-caption="${esc(dot(n.date) + " · " + (typeof n.title === "string" ? n.title : n.title.en))}"><img src="${esc(s)}" alt="" loading="lazy"></a>`).join("")}</div>` : ""}
+  ${(n.links || []).length ? `<p class="links">${n.links.map((x) => link(x.url, x.label)).join("")}</p>` : ""}</div>
+</article>`;
+
+const sortedNews = [...news].sort((a, b) => b.date.localeCompare(a.date));
+const journals = pubs.filter((p) => p.type === "journal");
+const confs = pubs.filter((p) => p.type === "conference");
+const members = people.graduate.length + people.undergraduate.length;
+
+// ---------- pages ----------
+const pages = {};
+
+pages["index.html"] = layout({
+  file: "index.html",
+  title: "Home",
+  splash: true,
+  body: `<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><i class="blob b4"></i><i class="grain"></i><i class="glow"></i></div>
+  <div class="hero-copy">
+    <p class="eyebrow">${t(site.university)} · ${L("기계자동차공학부", "Mechanical & Automotive Engineering")}</p>
+    <h1 class="hero-title" aria-label="${esc(site.fullName)}">
+      <span class="w" style="--i:0"><span class="c-a">A</span>dvanced</span>
+      <span class="w" style="--i:1"><span class="c-t">T</span>hermal</span>
+      <span class="w" style="--i:2"><span class="c-e">E</span>nergy</span>
+      <span class="w" style="--i:3"><span class="c-l">L</span>aboratory</span>
+    </h1>
+    <p class="hero-lead">${t(site.tagline)}</p>
+    <div class="button-row"><a class="button" href="research.html">${L("연구 분야 보기", "Explore research")} ↗</a><a class="text-link" href="contact.html">${L("연구실 문의", "Contact")} →</a></div>
+    <a class="recruit-badge" href="contact.html"><span class="recruit-dot" aria-hidden="true"></span>${t(site.recruiting)}</a>
+  </div>
+  <div class="hero-index"><span>ATEL</span><span>RESEARCH / ENERGY / THERMAL</span></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">${[...research.topics, ...research.topics, ...research.topics].map((x, i) => `<span class="m-${COLORS[i % 4]}">${esc(x)}</span>`).join("")}</div></div>
+
+${stats([[journals.length, { ko: "국제 저널 논문", en: "Journal articles" }, "a"], [patents.length, { ko: "등록 특허", en: "Registered patents" }, "t"], [projects.ongoing.length + projects.completed.length, { ko: "연구 과제", en: "Projects" }, "e"], [members, { ko: "연구원", en: "Members" }, "l"]])}
+
+<section class="section-wrap reveal">
+  <div class="section-heading"><div>${kicker("01", "WHAT WE STUDY")}<h2>Research</h2></div><a class="arrow-link" href="research.html">${L("전체 보기", "See all")} ↗</a></div>
+  <div class="card-grid">
+    ${research.ongoing.map((r, i) => `<a class="card k-${COLORS[i % 4]}" href="research.html#ongoing"><span class="card-no">0${i + 1} / ONGOING</span><h3>${esc(r)}</h3><span class="card-arrow" aria-hidden="true">↗</span></a>`).join("")}
+  </div>
+</section>
+
+<section class="section-wrap reveal">
+  <div class="section-heading"><div>${kicker("02", "LATEST UPDATES")}<h2>Lab News</h2></div><a class="arrow-link" href="news.html">${L("소식 더 보기", "More news")} ↗</a></div>
+  <div class="card-grid">
+    ${sortedNews.filter((n) => n.date >= "2026").slice(0, 3).map((n, i) => `<a class="card k-${COLORS[i % 4]} news-card" href="news.html"><span class="card-no">${dot(n.date)} · ${TAGS[n.tag]}</span><h3>${t(n.title)}</h3><p>${esc(n.lines[0])}</p></a>`).join("")}
+  </div>
+</section>
+
+<section class="section-wrap reveal">
+  <div class="section-heading"><div>${kicker("03", "SELECTED WORK")}<h2>Recent Publications</h2></div><a class="arrow-link" href="publications.html">${L("논문 전체 보기", "All publications")} ↗</a></div>
+  <div class="list">${journals.slice(0, 3).map(pubItem).join("")}</div>
+</section>
+${joinBand}`
+});
+
+pages["research.html"] = layout({
+  file: "research.html",
+  title: "Research",
+  body: `${pageHero("RESEARCH / ATEL", { ko: "연구 분야", en: "Research" })}
+<section class="section-wrap reveal">
+  ${kicker("01", "MAIN RESEARCH TOPICS")}
+  <div class="chips">${research.topics.map((x, i) => `<span class="chip chip-${COLORS[i % 4]}">${esc(x)}</span>`).join("")}</div>
+</section>
+<section class="section-wrap reveal" id="ongoing">
+  ${kicker("02", "ONGOING RESEARCH")}
+  <div class="card-grid">${research.ongoing.map((r, i) => `<div class="card k-${COLORS[i % 4]}"><span class="card-no">0${i + 1} / ONGOING</span><h3>${esc(r)}</h3></div>`).join("")}</div>
+</section>
+<section class="section-wrap reveal">
+  ${kicker("03", "PREVIOUS RESEARCH")}
+  <div class="prev-grid">${research.previous.map((g, i) => `<div class="prev k-${COLORS[(i * 2 + 1) % 4]}"><h3>${esc(g.group)}</h3><ul>${g.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div>
+</section>
+${joinBand}`
+});
+
+const avatar = (p, big = "") => p.photo ? `<img class="avatar photo ${big}" src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">` : `<div class="avatar ${big}" aria-hidden="true">${esc(p.name[0])}</div>`;
+const mail = (e) => (e ? `<a class="mail" href="mailto:${esc(e)}">${esc(e)}</a>` : "");
+const person = (p, i, kind) => `<div class="person k-${COLORS[i % 4]}">${avatar(p)}<h3>${esc(p.name)}</h3><p class="role">${kind}</p><p class="topic">${esc(p.topic)}</p>${mail(p.email)}</div>`;
+const timeline = (arr) => `<ol class="timeline">${arr.map((x) => `<li><span class="tl-period">${esc(x.period)}</span><div><b>${esc(x.role)}</b><p>${esc(x.org)}</p></div></li>`).join("")}</ol>`;
+pages["people.html"] = layout({
+  file: "people.html",
+  title: "People",
+  body: `${pageHero("PEOPLE / ATEL", { ko: "구성원", en: "Our People" })}
+<section class="section-wrap reveal">
+  ${kicker("01", "PRINCIPAL INVESTIGATOR")}
+  <div class="pi">
+    <div class="pi-head"><div class="avatar avatar-lg k-a" aria-hidden="true">${esc(people.pi.name.en[0])}</div>
+      <div><h2>${t(people.pi.name)}</h2><p class="role">${t(people.pi.title)}</p><p class="venue">${t(site.affiliation)}</p>
+      <p class="links"><a class="chip-link" href="mailto:${esc(site.email)}">${esc(site.email)}</a>${link(site.scholar, "Google Scholar")}</p>
+      <div class="chips">${people.pi.keywords.map((x, i) => `<span class="chip chip-${COLORS[i % 4]}">${esc(x)}</span>`).join("")}</div></div></div>
+    <div class="pi-cols"><div><h3>${L("경력", "Professional Experiences")}</h3>${timeline(people.pi.experience)}</div><div><h3>${L("학력", "Education")}</h3>${timeline(people.pi.education)}</div></div>
+  </div>
+</section>
+<section class="section-wrap reveal">
+  ${kicker("02", "MEMBERS")}
+  <h2 class="sub">${L("대학원생", "Graduate students")}</h2>
+  <div class="people-grid">${people.graduate.map((p, i) => person(p, i, "Graduate Student")).join("")}</div>
+  <h2 class="sub">${L("학부연구생", "Undergraduate students")}</h2>
+  <div class="people-grid">${people.undergraduate.map((p, i) => person(p, i + 2, "Undergraduate Student")).join("")}</div>
+  <h2 class="sub">${L("졸업생", "Alumni")}</h2>
+  <div class="people-grid">${people.alumni.map((p, i) => `<div class="person k-${COLORS[i % 4]}">${avatar(p)}<h3>${esc(p.name)}</h3><p class="role">${esc(p.note)}</p><p class="topic">${esc(p.affiliation)}<br>${esc(p.position)}</p>${mail(p.email)}</div>`).join("")}</div>
+</section>`
+});
+
+pages["publications.html"] = layout({
+  file: "publications.html",
+  title: "Publications",
+  body: `${pageHero("ACHIEVEMENTS / ATEL", { ko: "논문", en: "Publications" })}
+${stats([[journals.length, { ko: "저널 논문", en: "Journal articles" }, "a"], [patents.length, { ko: "특허", en: "Patents" }, "t"], [new Set(journals.map((p) => p.year)).size, { ko: "게재 연도 수", en: "Active years" }, "e"]])}
+<section class="section-wrap"><p class="note">† First author · * Corresponding author</p>${accordion(groupBy(journals, yearOf), pubItem, { unit: { ko: "편", en: "papers" } })}</section>`
+});
+
+pages["conferences.html"] = layout({
+  file: "conferences.html",
+  title: "Conferences",
+  body: `${pageHero("ACHIEVEMENTS / ATEL", { ko: "학회 발표", en: "Conferences" })}
+<section class="section-wrap">${accordion(groupBy(confs, yearOf), pubItem, { openCount: 2, unit: { ko: "건", en: "talks" } })}</section>`
+});
+
+pages["patents.html"] = layout({
+  file: "patents.html",
+  title: "Patents",
+  body: `${pageHero("ACHIEVEMENTS / ATEL", { ko: "특허", en: "Patents" })}
+${stats([[patents.length, { ko: "등록 특허", en: "Registered" }, "a"], [patents.filter((p) => p.country === "South Korea").length, { ko: "국내", en: "Korea" }, "t"], [patents.filter((p) => p.country !== "South Korea").length, { ko: "해외", en: "International" }, "e"]])}
+<section class="section-wrap">${accordion(groupBy(patents, yearOf), patentItem, { openCount: 2 })}</section>`
+});
+
+pages["awards.html"] = layout({
+  file: "awards.html",
+  title: "Awards",
+  body: `${pageHero("ACHIEVEMENTS / ATEL", { ko: "수상", en: "Awards" })}
+<section class="section-wrap">${accordion(groupBy(awards, yearOf), awardItem, { openCount: 2 })}</section>`
+});
+
+pages["projects.html"] = layout({
+  file: "projects.html",
+  title: "Projects",
+  body: `${pageHero("ACHIEVEMENTS / ATEL", { ko: "연구 과제", en: "Projects" })}
+<section class="section-wrap"><p class="note">★ PI : Principal Investigator</p>${accordion(
+    [{ label: "On-going", items: projects.ongoing }, { label: "Completed", items: projects.completed }],
+    projectItem,
+    { openCount: 1, unit: { ko: "건", en: "projects" } }
+  )}</section>`
+});
+
+pages["news.html"] = layout({
+  file: "news.html",
+  title: "News",
+  body: `${pageHero("NEWS / ATEL", { ko: "연구실 소식", en: "Lab News" })}
+<section class="section-wrap">${accordion(groupBy(sortedNews, yearOf), newsItem, { openCount: 1 })}</section>`
+});
+
+pages["lectures.html"] = layout({
+  file: "lectures.html",
+  title: "Lectures",
+  body: `${pageHero("LECTURES / ATEL", { ko: "강의", en: "Lectures" })}
+<section class="section-wrap">${accordion(
+    groupBy(lectures, yearOf),
+    (l) => `<article class="item"><span class="item-no">${esc(l.term)}</span><div class="item-main"><ul class="plain">${l.courses.map((c) => `<li><h3>${esc(c)}</h3></li>`).join("")}</ul></div></article>`,
+    { openCount: 1, unit: { ko: "학기", en: "term" } }
+  )}</section>`
+});
+
+const contactRow = (label, html) => `<div class="contact-row"><span>${t(label)}</span><div>${html}</div></div>`;
+const contactList = [
+  ...people.graduate.map((p) => ({ ...p, kind: "Graduate Student" })),
+  ...people.undergraduate.map((p) => ({ ...p, kind: "Undergraduate Student" }))
+].filter((p) => p.email);
+pages["contact.html"] = layout({
+  file: "contact.html",
+  title: "Contact",
+  body: `${pageHero("CONTACT / ATEL", { ko: "문의", en: "Contact" })}
+<section class="section-wrap contact reveal">
+  <div class="contact-card">
+    <div class="logo-plate logo-plate-lg"><img src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215" loading="lazy"></div>
+    <h2>${esc(site.fullName)} (${atel})</h2>
+    ${contactRow({ ko: "소속", en: "Affiliation" }, t(site.affiliation))}
+    ${contactRow({ ko: "지도교수", en: "Principal Investigator" }, `${t(people.pi.name)} · ${t(people.pi.title)}`)}
+    ${contactRow({ ko: "이메일", en: "E-mail" }, `<a class="chip-link big" href="mailto:${esc(site.email)}">${esc(site.email)}</a>`)}
+    ${contactRow({ ko: "논문 목록", en: "Publications" }, link(site.scholar, "Google Scholar"))}
+    <p class="note">${t(site.recruitingDetail)}</p>
+  </div>
+  <h2 class="sub">${L("연구실 구성원 연락처", "Lab member contacts")}</h2>
+  <div class="contact-list">${contactList.map((p) => `<div class="contact-item"><b>${esc(p.name)}</b><span>${esc(p.kind)}</span>${mail(p.email)}</div>`).join("")}</div>
+</section>`
+});
+
+// Gallery: year accordions; photos open in a lightbox, entries without a photo show a caption tile
+const galleryTile = (g) => g.photo
+  ? `<figure class="shot"><a href="${esc(g.photo)}" data-gallery="gallery" data-caption="${esc(dot(g.date) + " · " + g.title)}"><img src="${esc(g.photo)}" alt="${esc(g.title)}" loading="lazy"></a><figcaption><b>${dot(g.date)}</b>${esc(g.title)}</figcaption></figure>`
+  : `<figure class="shot shot-empty"><div class="ph" aria-hidden="true"></div><figcaption><b>${dot(g.date)}</b>${esc(g.title)}</figcaption></figure>`;
+const galleryGroups = groupBy([...gallery].sort((a, b) => b.date.localeCompare(a.date)), yearOf).map((g) => ({ ...g, grid: true }));
+pages["gallery.html"] = layout({
+  file: "gallery.html",
+  title: "Gallery",
+  body: `${pageHero("GALLERY / ATEL", { ko: "갤러리", en: "Gallery" })}
+<section class="section-wrap">${accordion(galleryGroups, (g) => galleryTile(g), { openCount: 2, unit: { ko: "건", en: "entries" }, grid: true })}</section>`
+});
+
+pages["facility.html"] = layout({
+  file: "facility.html",
+  title: "Facility",
+  body: `${pageHero("FACILITY / ATEL", { ko: "연구 시설", en: "Facility" })}
+<section class="section-wrap">${accordion(
+    facility.map((g) => ({ label: g.title, items: g.photos })),
+    (src) => `<a class="shot shot-sq" href="${esc(src)}" data-gallery="facility" data-caption="Facility"><img src="${esc(src)}" alt="Lab equipment" loading="lazy"></a>`,
+    { openCount: 2, unit: { ko: "장", en: "photos" }, grid: true }
+  )}</section>`
+});
+
+// ---------- write ----------
+fs.rmSync(DIST, { recursive: true, force: true });
+fs.cpSync(path.join(ROOT, "public"), DIST, { recursive: true });
+for (const [name, html] of Object.entries(pages)) fs.writeFileSync(path.join(DIST, name), html);
+console.log(`Built ${Object.keys(pages).length} pages -> dist/`);

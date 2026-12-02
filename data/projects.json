@@ -1,0 +1,16 @@
+{
+  "ongoing": [
+    { "title": "Sejong Science Fellowship", "sponsor": "한국연구재단 (NRF)", "period": "Mar. 2023 ~ Feb. 2028", "pi": true, "note": "$500,000 / 5 years" },
+    { "title": "반도체특성화대학지원사업", "sponsor": "교육부", "period": "Mar. 2024 ~ Feb. 2028" }
+  ],
+  "completed": [
+    { "title": "Reduction of air pollutants and enhanced heat transfer of electronic device for carbon neutrality", "sponsor": "국립공주대학교 산학협력단", "period": "Apr. 2024 ~ Feb. 2025" },
+    { "title": "Surface engineering for high heat transfer and Anti-freezing Performance", "sponsor": "LG Electronics (LG 전자)", "period": "Jul. 2020 ~ Jun. 2021" },
+    { "title": "Anti-reflection and self-cleaning surface coatings for high efficiency solar cells", "sponsor": "Doosan Heavy Industries & Construction (두산에너빌리티)", "period": "Sep. 2019 ~ Apr. 2020" },
+    { "title": "Anti-fouling & self-cleaning coatings for electrical insulators", "sponsor": "KEPCO (한국전력공사)", "period": "Jan. 2018 ~ Mar. 2020" },
+    { "title": "Nano-engineered high efficiency energy conversion systems", "sponsor": "BK+21", "period": "Mar. 2015 ~ Aug. 2020" },
+    { "title": "Advanced power plant condensers with high heat transfer performance", "sponsor": "Doosan Heavy Industries & Construction (두산에너빌리티)", "period": "Apr. 2015 ~ Apr. 2017" },
+    { "title": "Development of bio oil gas turbine combustion system for a distributed power generation", "sponsor": "KETEP (에너지기술평가원)", "period": "Dec. 2015 ~ May 2018" },
+    { "title": "Advanced Heat Exchangers with High Heat Transfer and Anti-Freezing Performances", "sponsor": "LG Electronics (LG 전자)", "period": "2014 ~ 2015" }
+  ]
+}

@@ -1,0 +1,446 @@
+[
+  {
+    "date": "2026-06-26",
+    "tag": "award",
+    "title": "반도체특성화대학 캡스톤디자인 경진대회",
+    "lines": [
+      "연구실 소속 인원과 반도체 복수 전공 인원들로 구성된 3개의 조 본선 진행",
+      "2개의 조가 대상과 최우수상 수상",
+      "대상: 상변화열전달 기반 에너지 하베스팅 전자 냉각 시스템 구현",
+      "최우수상: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템",
+      "학회명: 한국전기전자재료학회"
+    ],
+    "images": [
+      "assets/news/2026-06-26.jpg"
+    ]
+  },
+  {
+    "date": "2026-06-11",
+    "tag": "news",
+    "title": "'AI x 수소 지역에너지혁신연구센터' 설명회",
+    "lines": [
+      "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업 관련 설명 및 각 연구실 연구 내용·성과 설명회 실시",
+      "센터명: AI 기반 수소 모빌리티 부품 지역에너지혁신연구센터",
+      "각 연구실에 수소에너지, 에너지 및 열관리 분야 연구원 모집"
+    ],
+    "images": [
+      "assets/news/2026-06-11.jpg"
+    ]
+  },
+  {
+    "date": "2026-05-11",
+    "tag": "award",
+    "title": "반도체특성화대학 캡스톤 디자인 경진대회 예선전 수상",
+    "lines": [
+      "연구실 소속 팀 3개가 캡스톤 디자인 경진대회 예선전 통과",
+      "2개 조는 각각 대상과 금상 수상",
+      "Title: 액적 기반의 전력 생산이 가능한 전자장비 열관리 시스템 개발",
+      "Title: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템",
+      "Title: 열 결로 생성 액체금속 기반 열계면 물질 개발"
+    ]
+  },
+  {
+    "date": "2026-04-30",
+    "tag": "grant",
+    "title": "'지역에너지혁신연구센터' 사업 선정",
+    "lines": [
+      "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업이 최종 선정되었습니다. (주무부처: 기후에너지환경부, 전문기관: 한국에너지기술평가원)",
+      "센터명: AI 기반 수소 모빌리티 부품 지역에너지혁신연구센터",
+      "보도: 매일일보, 뉴시스, 데일리한국 등"
+    ]
+  },
+  {
+    "date": "2026-03-01",
+    "tag": "grant",
+    "title": "'BK21' 사업 참여",
+    "lines": [
+      "우리 연구실이 교육부 BK 21 사업에 참여하게 되었습니다.",
+      "사업단명: 친환경 미래자동차 소재부품공정 창의인재양성 사업단"
+    ]
+  },
+  {
+    "date": "2026-02-04",
+    "tag": "paper",
+    "title": "New paper — Korean Journal of Chemical Engineering",
+    "lines": [
+      "Char Contribution as Heterogeneous Reaction To NO Reduction During Rice Husk Reburning in a Drop Tube Furnace"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://link.springer.com/article/10.1007/s11814-025-00639-2"
+      }
+    ],
+    "images": [
+      "assets/news/2026-02-04.jpg"
+    ]
+  },
+  {
+    "date": "2025-06-20",
+    "tag": "award",
+    "title": "Merit prize (KIEEME)",
+    "lines": [
+      "Woojoong was awarded the Merit Prize by the KIEEME",
+      "Title: Evaporation based thermal management device with electricity generation capability"
+    ],
+    "images": [
+      "assets/news/2025-06-20-merit.jpg"
+    ]
+  },
+  {
+    "date": "2025-06-20",
+    "tag": "award",
+    "title": "Excellence prize (KIEEME)",
+    "lines": [
+      "Seongjun and Jiwon were awarded the Excellence Prize by the KIEEME",
+      "Title: Porous Passive Cooling Solution Using Paraffin"
+    ]
+  },
+  {
+    "date": "2025-05-26",
+    "tag": "award",
+    "title": "Bronze prize",
+    "lines": [
+      "Woojoong was awarded the Bronze Prize in the school contest.",
+      "Title: Evaporation based thermal management device with electricity generation capability"
+    ],
+    "images": [
+      "assets/news/2025-05-26-bronze.jpg"
+    ]
+  },
+  {
+    "date": "2025-05-26",
+    "tag": "award",
+    "title": "Encouragement prize",
+    "lines": [
+      "Seongjung was awarded the Encouragement prize in the school contest.",
+      "Title: Liquid Metal-Based Thermal Management Materials for Semiconductors"
+    ],
+    "images": [
+      "assets/news/2025-05-26-encouragement.jpg"
+    ]
+  },
+  {
+    "date": "2025-05-26",
+    "tag": "award",
+    "title": "Bronze prize",
+    "lines": [
+      "Seongjun and Jiwon were awarded the Bronze Prize in the school contest.",
+      "Title: Porous Passive Cooling Solution Using Paraffin"
+    ]
+  },
+  {
+    "date": "2024-11-11",
+    "tag": "member",
+    "title": "New member",
+    "lines": [
+      "[Welcome] Woojoong joined our group as undergraduate research assistants"
+    ]
+  },
+  {
+    "date": "2024-09-24",
+    "tag": "member",
+    "title": "New member",
+    "lines": [
+      "[Welcome] Jiwon joined our group as undergraduate research assistants"
+    ]
+  },
+  {
+    "date": "2024-07-01",
+    "tag": "paper",
+    "title": "New paper — Nano Energy",
+    "lines": [
+      "High-powered superhydrophobic pyroelectric generator via droplet impact"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2211285524004300?via%3Dihub"
+      }
+    ],
+    "images": [
+      "assets/news/2024-07-01.jpg"
+    ]
+  },
+  {
+    "date": "2024-06-19",
+    "tag": "grant",
+    "title": "New grant",
+    "lines": [
+      "[Grant] ATEL receives a grant from Kongju National University",
+      "ATEL will be supported by the grant for one year."
+    ]
+  },
+  {
+    "date": "2024-06-19",
+    "tag": "member",
+    "title": "New member",
+    "lines": [
+      "[Welcome] Seongjun and Seongjung joined our group as undergraduate research assistants"
+    ]
+  },
+  {
+    "date": "2024-03-01",
+    "tag": "position",
+    "title": "New position",
+    "lines": [
+      "Please congratulate Dr. Oh on his new position at Kongju National University"
+    ]
+  },
+  {
+    "date": "2023-11-15",
+    "tag": "paper",
+    "title": "New paper — Physics of Fluids",
+    "lines": [
+      "Effect of superhydrophilic surface on the cavitation behaviors of rotating blades"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://pubs.aip.org/aip/pof/article/35/11/113316/2921537/Effect-of-superhydrophilic-surface-on-the"
+      }
+    ],
+    "images": [
+      "assets/news/2023-11-15.jpg"
+    ]
+  },
+  {
+    "date": "2023-07-01",
+    "tag": "position",
+    "title": "New position",
+    "lines": [
+      "Please congratulate Dr. Oh on his new position at University of Illinois at Urbana-Champaign"
+    ]
+  },
+  {
+    "date": "2023-06-27",
+    "tag": "paper",
+    "title": "New paper — Science of the Total Environment",
+    "lines": [
+      "Scalable, Solvent-Free Transparent Film-Based Air Filter with High Particulate Matter 2.5 Filtration Efficiency"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0048969723038202"
+      }
+    ]
+  },
+  {
+    "date": "2023-06-14",
+    "tag": "talk",
+    "title": "Invited Talk",
+    "lines": [
+      "Dr. Oh gives a talk to the research groups of Prof. Mingi Choi at the Seoul National University of Science and Technology"
+    ]
+  },
+  {
+    "date": "2023-06-08",
+    "tag": "paper",
+    "title": "New paper — Small",
+    "lines": [
+      "Chirality-Induced Spin Selectivity of Chiral 2D Perovskite Enabling Efficient Spin-Dependent Oxygen Evolution Reaction"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202304166"
+      }
+    ],
+    "images": [
+      "assets/news/2023-06-08.jpg"
+    ]
+  },
+  {
+    "date": "2023-06-08",
+    "tag": "talk",
+    "title": "Invited Talk",
+    "lines": [
+      "Dr. Oh gives a talk to the research groups of Prof. Jaeman Song and Prof. Wonjong Yu at the Kyung Hee University"
+    ]
+  },
+  {
+    "date": "2023-04",
+    "tag": "talk",
+    "title": "Talk",
+    "lines": [
+      "Dr. Oh gives a talk at the Korean Society of Mechanical Engineers"
+    ]
+  },
+  {
+    "date": "2023-03",
+    "tag": "grant",
+    "title": "New grant (Sejong Science Fellowship)",
+    "lines": [
+      "Dr. Oh receives a prestigious research fellowship (Sejong Science Fellowship) granted from Ministry of Science and ICT, which is awarded to outstanding young investigators in Korea.",
+      "Dr. Oh will be supported by the fellowship for up to five years."
+    ]
+  },
+  {
+    "date": "2022-12",
+    "tag": "paper",
+    "title": "New paper — International Communications in Heat and Mass Transfer",
+    "lines": [
+      "Long-lasting ceria-based anti-frosting surfaces"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0735193322006728"
+      }
+    ]
+  },
+  {
+    "date": "2022-10",
+    "tag": "paper",
+    "title": "New paper — Energy Conversion and Management",
+    "lines": [
+      "An energy-efficient battery thermal management system incorporating a porous metal-based multiscale flow manifold"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.sciencedirect.com/science/article/pii/S019689042200930X"
+      }
+    ]
+  },
+  {
+    "date": "2022-09",
+    "tag": "paper",
+    "title": "New paper — Advanced Science",
+    "lines": [
+      "A scalable haze-free anti-reflective hierarchical surface with self-cleaning capability"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/advs.202202781"
+      }
+    ]
+  },
+  {
+    "date": "2022-07",
+    "tag": "paper",
+    "title": "New paper — Progress in Organic Coatings",
+    "lines": [
+      "Organic/inorganic Hybrid Cerium Oxide-based Superhydrophobic Surface with Enhanced Weather Resistance"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0300944022002958"
+      }
+    ]
+  },
+  {
+    "date": "2022-04",
+    "tag": "award",
+    "title": "Best Paper Award (KSME)",
+    "lines": [
+      "Dr. Oh is awarded the best doctoral thesis.",
+      "Topic: Nano-engineered Surfaces with Tailored Wetting and Optical Properties for Clean Energy Applications."
+    ]
+  },
+  {
+    "date": "2021-08",
+    "tag": "paper",
+    "title": "New paper — ACS Applied Materials & Interfaces",
+    "lines": [
+      "High-Temperature Carbonized Ceria Thermophotovoltaic Emitter beyond Tungsten"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://pubs.acs.org/doi/abs/10.1021/acsami.1c10451"
+      }
+    ]
+  },
+  {
+    "date": "2021-08",
+    "tag": "position",
+    "title": "New job",
+    "lines": [
+      "Dr. Oh join the Carbon Neutral R&D Department in Korea Institute of Industrial Technology"
+    ]
+  },
+  {
+    "date": "2021-08",
+    "tag": "member",
+    "title": "Graduation ceremony",
+    "lines": [
+      "Please congrats graduation of Dr. Seungtae Oh."
+    ]
+  },
+  {
+    "date": "2020-05",
+    "tag": "award",
+    "title": "Best Paper Award (KSME)",
+    "lines": [
+      "Dr. Oh is awarded the best paper.",
+      "Topic: Penetration Dynamics of Water Droplet on Janus Mesh"
+    ]
+  },
+  {
+    "date": "2020-12",
+    "tag": "paper",
+    "title": "New paper — Colloids and Surfaces A",
+    "lines": [
+      "Reducing Surface Fouling Against Emulsified Oils Using CuO Nanostructured Surfaces"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0927775720315843"
+      }
+    ]
+  },
+  {
+    "date": "2019-06",
+    "tag": "paper",
+    "title": "New paper — Langmuir",
+    "lines": [
+      "Performance Analysis of Gravity-Driven Oil−Water Separation Using Membranes with Special Wettability"
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://pubs.acs.org/doi/abs/10.1021/acs.langmuir.9b00993"
+      }
+    ]
+  },
+  {
+    "date": "2018-12",
+    "tag": "conference",
+    "title": "Conference (KSME 2018)",
+    "lines": [
+      "Seungtae attended KSME fall conference in Gangwon and gave 1 talk.",
+      "Topic: Temperature-independent anti-oil-fouling performance of lubricant impregnated nanostructured surfaces."
+    ]
+  },
+  {
+    "date": "2018-03",
+    "tag": "conference",
+    "title": "Conference (Surfcoat Korea 2018)",
+    "lines": [
+      "Seungtae attended Surfcoat Korea 2018 conference in Songdo Convensia and gave 1 talk.",
+      "Topic: Prediction Model for Oil-water Separation Based on Membranes with Special Wettability."
+    ]
+  },
+  {
+    "date": "2017-05",
+    "tag": "conference",
+    "title": "Conference (KSME)",
+    "lines": [
+      "Seungtae present at KSME conference in Bexco",
+      "Topic: Performance Analysis of Membrane-based Oil-Water Separation"
+    ]
+  },
+  {
+    "date": "2016-03",
+    "tag": "conference",
+    "title": "Conference (PRTEC 2016)",
+    "lines": [
+      "Seungtae present at PRTEC 2016, Hawaii's Big Island, USA, March 13-17, 2016"
+    ]
+  }
+]

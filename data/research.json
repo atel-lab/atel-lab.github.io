@@ -1,0 +1,8 @@
+{
+  "topics": ["Advanced Thermal Management", "Phase Change Heat Transfer", "Micro/Nano-engineered surface", "Interfacial & Transport physics", "Special wettable surface", "Dropwise condensation"],
+  "ongoing": ["LM semiconductor cooling", "PCM battery cooling", "Pyroelectric + cooling"],
+  "previous": [
+    { "group": "Special wettable surface", "items": ["Robust water-repellent surface", "Scalable water-repellent surface", "Self-cleaning", "Anti-oil-fouling"] },
+    { "group": "Dropwise condensation", "items": ["Jumping-droplet condensation", "Anti-icing/De-icing"] }
+  ]
+}
