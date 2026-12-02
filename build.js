@@ -3,6 +3,7 @@ const fs = require("fs");
 const path = require("path");
 
 const ROOT = __dirname;
+const BUILD = Date.now().toString(36); // cache-buster for css/js so embedded copies never use stale assets
 const DIST = path.join(ROOT, "dist");
 const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8"));
 
@@ -96,10 +97,10 @@ function layout({ file, title, body, splash = false }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="${esc(site.fullName)} (ATEL), ${esc(site.affiliation.en)}">
 <title>${esc(title)} | ${esc(site.name)}</title>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=${BUILD}">
 <script>try{if(window.self!==window.top)document.documentElement.classList.add("in-frame")}catch(e){document.documentElement.classList.add("in-frame")}</script>
 <script>try{document.documentElement.classList.add(${splash ? '(sessionStorage.getItem("atel-splash-seen")||window.self!==window.top)?"splash-seen":"splash-lock"' : '"x"'})}catch(e){document.documentElement.classList.add("splash-lock")}</script>
-<script src="js/main.js" defer></script>
+<script src="js/main.js?v=${BUILD}" defer></script>
 </head>
 <body>
 <noscript><style>.splash{display:none!important}html.splash-lock,html.splash-lock body{overflow:auto!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
