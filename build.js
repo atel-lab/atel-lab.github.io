@@ -97,7 +97,8 @@ function layout({ file, title, body, splash = false }) {
 <meta name="description" content="${esc(site.fullName)} (ATEL), ${esc(site.affiliation.en)}">
 <title>${esc(title)} | ${esc(site.name)}</title>
 <link rel="stylesheet" href="css/style.css">
-<script>try{document.documentElement.classList.add(${splash ? 'sessionStorage.getItem("atel-splash-seen")?"splash-seen":"splash-lock"' : '"x"'})}catch(e){document.documentElement.classList.add("splash-lock")}</script>
+<script>try{if(window.self!==window.top)document.documentElement.classList.add("in-frame")}catch(e){document.documentElement.classList.add("in-frame")}</script>
+<script>try{document.documentElement.classList.add(${splash ? '(sessionStorage.getItem("atel-splash-seen")||window.self!==window.top)?"splash-seen":"splash-lock"' : '"x"'})}catch(e){document.documentElement.classList.add("splash-lock")}</script>
 <script src="js/main.js" defer></script>
 </head>
 <body>

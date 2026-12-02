@@ -320,3 +320,9 @@ html.lightbox-open { overflow: hidden; }
 .prev-thumbs img { display: block; width: 100%; height: 84px; object-fit: cover; transition: transform .4s var(--ease); }
 .prev-thumbs a:hover img { transform: scale(1.08); }
 @media (max-width: 640px) { .pub-fig { grid-column: 1; } .avatar.photo.avatar-lg { width: 104px; height: 132px; } }
+
+/* ---- embedded inside Google Sites (iframe): the host provides the header/footer ---- */
+.in-frame .site-header, .in-frame .site-footer, .in-frame .progress, .in-frame .splash, .in-frame .skip-link { display: none !important; }
+.in-frame .hero { min-height: 0; padding-top: 64px; }
+.in-frame .page-hero { padding-top: 56px; }
+.in-frame body { background: transparent; }
