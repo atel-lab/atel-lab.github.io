@@ -17,16 +17,29 @@ const lectures = read("lectures.json");
 const awards = read("awards.json");
 const gallery = read("gallery.json");
 const facility = read("facility.json");
+const i18n = read("i18n.json");
 
 // ---------- helpers ----------
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 // string -> same in both languages; {ko,en} -> two spans toggled by CSS on <html class="lang-en">
 const t = (o) => (typeof o === "string" ? esc(o) : `<span data-l="ko">${esc(o.ko)}</span><span data-l="en">${esc(o.en)}</span>`);
 const L = (ko, en) => t({ ko, en });
+// tr(): translate a data string via data/i18n.json (exact match). "Title:"/"Topic:" prefixes are handled; unknown strings stay as-is in both languages.
+const trPair = (s) => {
+  if (i18n[s]) return i18n[s];
+  return null;
+};
+const tr = (s) => {
+  if (s && typeof s === "object") return t(s);
+  const p = trPair(s);
+  if (p) return t(p);
+  return esc(s);
+};
+const trText = (s) => { const p = trPair(s); return p ? p.en : s; };
 const dot = (d) => String(d).replace(/-/g, ".");
 const yearOf = (x) => String(x.year ?? x.date).slice(0, 4);
 const hl = (authors) => esc(authors).replace(/(Seungtae Oh)/g, "<b>$1</b>");
-const link = (url, label) => (url ? `<a class="chip-link" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)} ↗</a>` : "");
+const link = (url, label) => (url ? `<a class="chip-link" href="${esc(url)}" target="_blank" rel="noopener">${tr(label)} ↗</a>` : "");
 const COLORS = ["a", "t", "e", "l"];
 
 // "ATEL" coloured by letter; Advanced Thermal Energy Laboratory with coloured initials
@@ -49,7 +62,7 @@ function accordion(groups, render, { openCount = 1, unit = { ko: "건", en: "ite
     const id = `acc-${++accId}`;
     const open = i < openCount;
     return `<section class="acc${open ? " is-open" : ""}">
-  <h2 class="acc-title"><button class="acc-head" type="button" aria-expanded="${open}" aria-controls="${id}"><span class="acc-label">${t(g.label)}</span><span class="acc-count">${g.items.length} ${t(unit)}</span><i class="acc-ico" aria-hidden="true"></i></button></h2>
+  <h2 class="acc-title"><button class="acc-head" type="button" aria-expanded="${open}" aria-controls="${id}"><span class="acc-label">${tr(g.label)}</span><span class="acc-count">${g.items.length} ${t(unit)}</span><i class="acc-ico" aria-hidden="true"></i></button></h2>
   <div class="acc-body" id="${id}" role="region"><div class="acc-inner">${grid ? `<div class="photo-grid">${g.items.map(render).join("")}</div>` : g.items.map(render).join("")}</div></div>
 </section>`;
   }).join("");
@@ -73,7 +86,7 @@ function layout({ file, title, body, splash = false }) {
     <p class="splash-sub">${esc(site.fullName)}</p>
     <p class="splash-sub2">${t(site.university)}</p>
     <div class="logo-plate"><img src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215"></div>
-    <button class="splash-enter" type="button"><span>Scroll or tap to enter</span><i aria-hidden="true"></i></button>
+    <button class="splash-enter" type="button"><span>${L("스크롤하거나 탭하여 입장", "Scroll or tap to enter")}</span><i aria-hidden="true"></i></button>
   </div>`
     : "";
   return `<!doctype html>
@@ -91,10 +104,10 @@ function layout({ file, title, body, splash = false }) {
 <noscript><style>.splash{display:none!important}html.splash-lock,html.splash-lock body{overflow:auto!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 ${splashHtml}
 <div class="progress" aria-hidden="true"></div>
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">${L("본문 바로가기", "Skip to content")}</a>
 <header class="site-header">
   <a class="brand" href="index.html" aria-label="ATEL home"><img class="brand-logo" src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215"></a>
-  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">${L("메뉴", "Menu")}</button>
   <nav id="site-nav" class="site-nav" aria-label="Main">${nav}</nav>
 </header>
 <main id="main">
@@ -110,8 +123,8 @@ ${body}
 `;
 }
 
-const pageHero = (eyebrow, h1) => `<section class="page-hero"><div class="page-hero-bg" aria-hidden="true"></div><p class="eyebrow">${esc(eyebrow)}</p><h1>${t(h1)}</h1></section>`;
-const kicker = (n, label) => `<div class="section-kicker"><span>${n}</span><span>${esc(label)}</span></div>`;
+const pageHero = (eyebrow, h1) => `<section class="page-hero"><div class="page-hero-bg" aria-hidden="true"></div><p class="eyebrow">${tr(eyebrow)}</p><h1>${t(h1)}</h1></section>`;
+const kicker = (n, label) => `<div class="section-kicker"><span>${n}</span><span>${tr(label)}</span></div>`;
 const stats = (items) => `<section class="section-wrap stats reveal">${items.map(([n, l, c], i) => `<div class="stat s-${c || COLORS[i % 4]}"><b class="stat-num" data-count="${n}">0</b><span>${t(l)}</span></div>`).join("")}</section>`;
 const joinBand = `<section class="join-band"><div class="join-bg" aria-hidden="true"></div><div class="section-wrap join-inner reveal">${kicker("→", "JOIN ATEL")}<h2>${L("함께 연구할 동료를 기다립니다.", "We are looking for new teammates.")}</h2><p>${t(site.recruitingDetail)}</p><a class="button" href="contact.html">${L("문의하기", "Contact us")} ↗</a></div></section>`;
 
@@ -121,31 +134,32 @@ const pubItem = (p) => `<article class="item pub">
   <div class="item-main">
     <h3>${esc(p.title)}</h3>
     <p class="authors">${hl(p.authors)}</p>
-    <p class="venue"><em>${esc(p.venue)}</em>, ${p.year}${p.metric ? ` <span class="metric">${esc(p.metric)}</span>` : ""}</p>
+    <p class="venue"><em>${esc(p.venue)}</em>, ${p.year}${p.metric ? ` <span class="metric">${tr(p.metric)}</span>` : ""}</p>
     <p class="links">${link(p.url, "Paper")}${(p.press || []).map((x) => link(x.url, x.label)).join("")}</p>
   </div>
+  ${p.figure ? `<a class="pub-fig" href="${esc(p.figure)}" data-gallery="pubs" data-caption="${esc(p.title)}"><img src="${esc(p.figure)}" alt="${esc(p.title)}" loading="lazy"></a>` : ""}
 </article>`;
 
 const patentItem = (p) => `<article class="item">
-  <span class="item-no">${esc(p.country)}</span>
-  <div class="item-main"><h3>${esc(p.title)}</h3><p class="venue">No. ${esc(p.number)} · ${p.year}</p></div>
+  <span class="item-no">${tr(p.country)}</span>
+  <div class="item-main"><h3>${tr(p.title)}</h3><p class="venue">No. ${esc(p.number)} · ${p.year}</p></div>
 </article>`;
 
 const projectItem = (p) => `<article class="item">
   <span class="item-no">${p.pi ? "PI ★" : "·"}</span>
-  <div class="item-main"><h3>${esc(p.title)}</h3><p class="venue">${esc(p.sponsor)}</p><p class="period">${esc(p.period)}${p.note ? ` · ${esc(p.note)}` : ""}</p></div>
+  <div class="item-main"><h3>${tr(p.title)}</h3><p class="venue">${tr(p.sponsor)}</p><p class="period">${tr(p.period)}${p.note ? ` · ${tr(p.note)}` : ""}</p></div>
 </article>`;
 
 const awardItem = (a) => `<article class="item">
   <span class="item-no">${dot(a.date)}</span>
-  <div class="item-main"><h3>${esc(a.title)}</h3>${a.org ? `<p class="venue">${esc(a.org)}</p>` : ""}<p class="authors">${esc(a.detail)}</p></div>
+  <div class="item-main"><h3>${tr(a.title)}</h3>${a.org ? `<p class="venue">${tr(a.org)}</p>` : ""}<p class="authors">${tr(a.detail)}</p></div>
 </article>`;
 
-const TAGS = { paper: "Paper", award: "Award", grant: "Grant", member: "Member", talk: "Talk", conference: "Conference", position: "Position", news: "News" };
+const TAGS = { paper: L("논문", "Paper"), award: L("수상", "Award"), grant: L("연구비", "Grant"), member: L("구성원", "Member"), talk: L("강연", "Talk"), conference: L("학회", "Conference"), position: L("직위", "Position"), news: L("소식", "News") };
 const newsItem = (n) => `<article class="item news-item tag-${n.tag}">
   <span class="item-no">${dot(n.date)}</span>
-  <div class="item-main"><p class="tag">${TAGS[n.tag] || n.tag}</p><h3>${t(n.title)}</h3>
-  <ul>${n.lines.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
+  <div class="item-main"><p class="tag">${TAGS[n.tag] || n.tag}</p><h3>${tr(n.title)}</h3>
+  <ul>${n.lines.map((l) => `<li>${tr(l)}</li>`).join("")}</ul>
   ${(n.images || []).length ? `<div class="thumbs">${n.images.map((s) => `<a href="${esc(s)}" data-gallery="news-${n.date}-${esc(n.title)}" data-caption="${esc(dot(n.date) + " · " + (typeof n.title === "string" ? n.title : n.title.en))}"><img src="${esc(s)}" alt="" loading="lazy"></a>`).join("")}</div>` : ""}
   ${(n.links || []).length ? `<p class="links">${n.links.map((x) => link(x.url, x.label)).join("")}</p>` : ""}</div>
 </article>`;
@@ -179,26 +193,26 @@ pages["index.html"] = layout({
   <div class="hero-index"><span>ATEL</span><span>RESEARCH / ENERGY / THERMAL</span></div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="marquee-track">${[...research.topics, ...research.topics, ...research.topics].map((x, i) => `<span class="m-${COLORS[i % 4]}">${esc(x)}</span>`).join("")}</div></div>
+<div class="marquee" aria-hidden="true"><div class="marquee-track">${[...research.topics, ...research.topics, ...research.topics].map((x, i) => `<span class="m-${COLORS[i % 4]}">${tr(x)}</span>`).join("")}</div></div>
 
 ${stats([[journals.length, { ko: "국제 저널 논문", en: "Journal articles" }, "a"], [patents.length, { ko: "등록 특허", en: "Registered patents" }, "t"], [projects.ongoing.length + projects.completed.length, { ko: "연구 과제", en: "Projects" }, "e"], [members, { ko: "연구원", en: "Members" }, "l"]])}
 
 <section class="section-wrap reveal">
-  <div class="section-heading"><div>${kicker("01", "WHAT WE STUDY")}<h2>Research</h2></div><a class="arrow-link" href="research.html">${L("전체 보기", "See all")} ↗</a></div>
+  <div class="section-heading"><div>${kicker("01", "WHAT WE STUDY")}<h2>${L("연구", "Research")}</h2></div><a class="arrow-link" href="research.html">${L("전체 보기", "See all")} ↗</a></div>
   <div class="card-grid">
-    ${research.ongoing.map((r, i) => `<a class="card k-${COLORS[i % 4]}" href="research.html#ongoing"><span class="card-no">0${i + 1} / ONGOING</span><h3>${esc(r)}</h3><span class="card-arrow" aria-hidden="true">↗</span></a>`).join("")}
+    ${research.ongoing.map((r, i) => `<a class="card k-${COLORS[i % 4]}" href="research.html#ongoing"><span class="card-no">0${i + 1} / ${L("진행 중", "ONGOING")}</span><h3>${tr(r)}</h3><span class="card-arrow" aria-hidden="true">↗</span></a>`).join("")}
   </div>
 </section>
 
 <section class="section-wrap reveal">
-  <div class="section-heading"><div>${kicker("02", "LATEST UPDATES")}<h2>Lab News</h2></div><a class="arrow-link" href="news.html">${L("소식 더 보기", "More news")} ↗</a></div>
+  <div class="section-heading"><div>${kicker("02", "LATEST UPDATES")}<h2>${L("연구실 소식", "Lab News")}</h2></div><a class="arrow-link" href="news.html">${L("소식 더 보기", "More news")} ↗</a></div>
   <div class="card-grid">
-    ${sortedNews.filter((n) => n.date >= "2026").slice(0, 3).map((n, i) => `<a class="card k-${COLORS[i % 4]} news-card" href="news.html"><span class="card-no">${dot(n.date)} · ${TAGS[n.tag]}</span><h3>${t(n.title)}</h3><p>${esc(n.lines[0])}</p></a>`).join("")}
+    ${sortedNews.filter((n) => n.date >= "2026").slice(0, 3).map((n, i) => `<a class="card k-${COLORS[i % 4]} news-card" href="news.html"><span class="card-no">${dot(n.date)} · ${TAGS[n.tag]}</span><h3>${tr(n.title)}</h3><p>${tr(n.lines[0])}</p></a>`).join("")}
   </div>
 </section>
 
 <section class="section-wrap reveal">
-  <div class="section-heading"><div>${kicker("03", "SELECTED WORK")}<h2>Recent Publications</h2></div><a class="arrow-link" href="publications.html">${L("논문 전체 보기", "All publications")} ↗</a></div>
+  <div class="section-heading"><div>${kicker("03", "SELECTED WORK")}<h2>${L("최근 논문", "Recent Publications")}</h2></div><a class="arrow-link" href="publications.html">${L("논문 전체 보기", "All publications")} ↗</a></div>
   <div class="list">${journals.slice(0, 3).map(pubItem).join("")}</div>
 </section>
 ${joinBand}`
@@ -210,23 +224,23 @@ pages["research.html"] = layout({
   body: `${pageHero("RESEARCH / ATEL", { ko: "연구 분야", en: "Research" })}
 <section class="section-wrap reveal">
   ${kicker("01", "MAIN RESEARCH TOPICS")}
-  <div class="chips">${research.topics.map((x, i) => `<span class="chip chip-${COLORS[i % 4]}">${esc(x)}</span>`).join("")}</div>
+  <div class="chips">${research.topics.map((x, i) => `<span class="chip chip-${COLORS[i % 4]}">${tr(x)}</span>`).join("")}</div>
 </section>
 <section class="section-wrap reveal" id="ongoing">
   ${kicker("02", "ONGOING RESEARCH")}
-  <div class="card-grid">${research.ongoing.map((r, i) => `<div class="card k-${COLORS[i % 4]}"><span class="card-no">0${i + 1} / ONGOING</span><h3>${esc(r)}</h3></div>`).join("")}</div>
+  <div class="card-grid">${research.ongoing.map((r, i) => `<div class="card k-${COLORS[i % 4]}"><span class="card-no">0${i + 1} / ${L("진행 중", "ONGOING")}</span><h3>${tr(r)}</h3></div>`).join("")}</div>
 </section>
 <section class="section-wrap reveal">
   ${kicker("03", "PREVIOUS RESEARCH")}
-  <div class="prev-grid">${research.previous.map((g, i) => `<div class="prev k-${COLORS[(i * 2 + 1) % 4]}"><h3>${esc(g.group)}</h3><ul>${g.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("")}</div>
+  <div class="prev-grid">${research.previous.map((g, i) => `<div class="prev k-${COLORS[(i * 2 + 1) % 4]}"><h3>${tr(g.group)}</h3>${g.image ? `<a class="prev-hero" href="${esc(g.image)}" data-gallery="research" data-caption="${esc(g.group)}"><img src="${esc(g.image)}" alt="${esc(g.group)}" loading="lazy"></a>` : ""}<ul class="prev-list">${g.items.map((x) => `<li><span>${tr(x.name)}</span>${(x.images || []).length ? `<span class="prev-thumbs">${x.images.map((s) => `<a href="${esc(s)}" data-gallery="research" data-caption="${esc(g.group + " · " + x.name)}"><img src="${esc(s)}" alt="${esc(x.name)}" loading="lazy"></a>`).join("")}</span>` : ""}</li>`).join("")}</ul></div>`).join("")}</div>
 </section>
 ${joinBand}`
 });
 
 const avatar = (p, big = "") => p.photo ? `<img class="avatar photo ${big}" src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">` : `<div class="avatar ${big}" aria-hidden="true">${esc(p.name[0])}</div>`;
 const mail = (e) => (e ? `<a class="mail" href="mailto:${esc(e)}">${esc(e)}</a>` : "");
-const person = (p, i, kind) => `<div class="person k-${COLORS[i % 4]}">${avatar(p)}<h3>${esc(p.name)}</h3><p class="role">${kind}</p><p class="topic">${esc(p.topic)}</p>${mail(p.email)}</div>`;
-const timeline = (arr) => `<ol class="timeline">${arr.map((x) => `<li><span class="tl-period">${esc(x.period)}</span><div><b>${esc(x.role)}</b><p>${esc(x.org)}</p></div></li>`).join("")}</ol>`;
+const person = (p, i, kind) => `<div class="person k-${COLORS[i % 4]}">${avatar(p)}<h3>${esc(p.name)}</h3><p class="role">${kind}</p><p class="topic">${tr(p.topic)}</p>${mail(p.email)}</div>`;
+const timeline = (arr) => `<ol class="timeline">${arr.map((x) => `<li><span class="tl-period">${tr(x.period)}</span><div><b>${tr(x.role)}</b><p>${tr(x.org)}</p></div></li>`).join("")}</ol>`;
 pages["people.html"] = layout({
   file: "people.html",
   title: "People",
@@ -234,21 +248,21 @@ pages["people.html"] = layout({
 <section class="section-wrap reveal">
   ${kicker("01", "PRINCIPAL INVESTIGATOR")}
   <div class="pi">
-    <div class="pi-head"><div class="avatar avatar-lg k-a" aria-hidden="true">${esc(people.pi.name.en[0])}</div>
+    <div class="pi-head">${people.pi.photo ? `<img class="avatar photo avatar-lg" src="${esc(people.pi.photo)}" alt="${esc(people.pi.name.en)}">` : `<div class="avatar avatar-lg k-a" aria-hidden="true">${esc(people.pi.name.en[0])}</div>`}
       <div><h2>${t(people.pi.name)}</h2><p class="role">${t(people.pi.title)}</p><p class="venue">${t(site.affiliation)}</p>
       <p class="links"><a class="chip-link" href="mailto:${esc(site.email)}">${esc(site.email)}</a>${link(site.scholar, "Google Scholar")}</p>
-      <div class="chips">${people.pi.keywords.map((x, i) => `<span class="chip chip-${COLORS[i % 4]}">${esc(x)}</span>`).join("")}</div></div></div>
+      <div class="chips">${people.pi.keywords.map((x, i) => `<span class="chip chip-${COLORS[i % 4]}">${tr(x)}</span>`).join("")}</div></div></div>
     <div class="pi-cols"><div><h3>${L("경력", "Professional Experiences")}</h3>${timeline(people.pi.experience)}</div><div><h3>${L("학력", "Education")}</h3>${timeline(people.pi.education)}</div></div>
   </div>
 </section>
 <section class="section-wrap reveal">
   ${kicker("02", "MEMBERS")}
   <h2 class="sub">${L("대학원생", "Graduate students")}</h2>
-  <div class="people-grid">${people.graduate.map((p, i) => person(p, i, "Graduate Student")).join("")}</div>
+  <div class="people-grid">${people.graduate.map((p, i) => person(p, i, tr("Graduate Student"))).join("")}</div>
   <h2 class="sub">${L("학부연구생", "Undergraduate students")}</h2>
-  <div class="people-grid">${people.undergraduate.map((p, i) => person(p, i + 2, "Undergraduate Student")).join("")}</div>
+  <div class="people-grid">${people.undergraduate.map((p, i) => person(p, i + 2, tr("Undergraduate Student"))).join("")}</div>
   <h2 class="sub">${L("졸업생", "Alumni")}</h2>
-  <div class="people-grid">${people.alumni.map((p, i) => `<div class="person k-${COLORS[i % 4]}">${avatar(p)}<h3>${esc(p.name)}</h3><p class="role">${esc(p.note)}</p><p class="topic">${esc(p.affiliation)}<br>${esc(p.position)}</p>${mail(p.email)}</div>`).join("")}</div>
+  <div class="people-grid">${people.alumni.map((p, i) => `<div class="person k-${COLORS[i % 4]}">${avatar(p)}<h3>${esc(p.name)}</h3><p class="role">${tr(p.note)}</p><p class="topic">${tr(p.affiliation)}<br>${tr(p.position)}</p>${mail(p.email)}</div>`).join("")}</div>
 </section>`
 });
 
@@ -257,7 +271,7 @@ pages["publications.html"] = layout({
   title: "Publications",
   body: `${pageHero("ACHIEVEMENTS / ATEL", { ko: "논문", en: "Publications" })}
 ${stats([[journals.length, { ko: "저널 논문", en: "Journal articles" }, "a"], [patents.length, { ko: "특허", en: "Patents" }, "t"], [new Set(journals.map((p) => p.year)).size, { ko: "게재 연도 수", en: "Active years" }, "e"]])}
-<section class="section-wrap"><p class="note">† First author · * Corresponding author</p>${accordion(groupBy(journals, yearOf), pubItem, { unit: { ko: "편", en: "papers" } })}</section>`
+<section class="section-wrap"><p class="note">${L("† 제1저자 · * 교신저자", "† First author · * Corresponding author")}</p>${accordion(groupBy(journals, yearOf), pubItem, { unit: { ko: "편", en: "papers" } })}</section>`
 });
 
 pages["conferences.html"] = layout({
@@ -286,7 +300,7 @@ pages["projects.html"] = layout({
   file: "projects.html",
   title: "Projects",
   body: `${pageHero("ACHIEVEMENTS / ATEL", { ko: "연구 과제", en: "Projects" })}
-<section class="section-wrap"><p class="note">★ PI : Principal Investigator</p>${accordion(
+<section class="section-wrap"><p class="note">${L("★ PI : 연구책임자", "★ PI : Principal Investigator")}</p>${accordion(
     [{ label: "On-going", items: projects.ongoing }, { label: "Completed", items: projects.completed }],
     projectItem,
     { openCount: 1, unit: { ko: "건", en: "projects" } }
@@ -306,7 +320,7 @@ pages["lectures.html"] = layout({
   body: `${pageHero("LECTURES / ATEL", { ko: "강의", en: "Lectures" })}
 <section class="section-wrap">${accordion(
     groupBy(lectures, yearOf),
-    (l) => `<article class="item"><span class="item-no">${esc(l.term)}</span><div class="item-main"><ul class="plain">${l.courses.map((c) => `<li><h3>${esc(c)}</h3></li>`).join("")}</ul></div></article>`,
+    (l) => `<article class="item"><span class="item-no">${tr(l.term)}</span><div class="item-main"><ul class="plain">${l.courses.map((c) => `<li><h3>${tr(c)}</h3></li>`).join("")}</ul></div></article>`,
     { openCount: 1, unit: { ko: "학기", en: "term" } }
   )}</section>`
 });
@@ -331,14 +345,14 @@ pages["contact.html"] = layout({
     <p class="note">${t(site.recruitingDetail)}</p>
   </div>
   <h2 class="sub">${L("연구실 구성원 연락처", "Lab member contacts")}</h2>
-  <div class="contact-list">${contactList.map((p) => `<div class="contact-item"><b>${esc(p.name)}</b><span>${esc(p.kind)}</span>${mail(p.email)}</div>`).join("")}</div>
+  <div class="contact-list">${contactList.map((p) => `<div class="contact-item"><b>${esc(p.name)}</b><span>${tr(p.kind)}</span>${mail(p.email)}</div>`).join("")}</div>
 </section>`
 });
 
 // Gallery: year accordions; photos open in a lightbox, entries without a photo show a caption tile
 const galleryTile = (g) => g.photo
-  ? `<figure class="shot"><a href="${esc(g.photo)}" data-gallery="gallery" data-caption="${esc(dot(g.date) + " · " + g.title)}"><img src="${esc(g.photo)}" alt="${esc(g.title)}" loading="lazy"></a><figcaption><b>${dot(g.date)}</b>${esc(g.title)}</figcaption></figure>`
-  : `<figure class="shot shot-empty"><div class="ph" aria-hidden="true"></div><figcaption><b>${dot(g.date)}</b>${esc(g.title)}</figcaption></figure>`;
+  ? `<figure class="shot"><a href="${esc(g.photo)}" data-gallery="gallery" data-caption="${esc(dot(g.date) + " · " + g.title)}"><img src="${esc(g.photo)}" alt="${esc(g.title)}" loading="lazy"></a><figcaption><b>${dot(g.date)}</b>${tr(g.title)}</figcaption></figure>`
+  : `<figure class="shot shot-empty"><div class="ph" aria-hidden="true"></div><figcaption><b>${dot(g.date)}</b>${tr(g.title)}</figcaption></figure>`;
 const galleryGroups = groupBy([...gallery].sort((a, b) => b.date.localeCompare(a.date)), yearOf).map((g) => ({ ...g, grid: true }));
 pages["gallery.html"] = layout({
   file: "gallery.html",

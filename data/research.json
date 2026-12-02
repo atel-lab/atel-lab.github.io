@@ -1,8 +1,66 @@
 {
-  "topics": ["Advanced Thermal Management", "Phase Change Heat Transfer", "Micro/Nano-engineered surface", "Interfacial & Transport physics", "Special wettable surface", "Dropwise condensation"],
-  "ongoing": ["LM semiconductor cooling", "PCM battery cooling", "Pyroelectric + cooling"],
+  "topics": [
+    "Advanced Thermal Management",
+    "Phase Change Heat Transfer",
+    "Micro/Nano-engineered surface",
+    "Interfacial & Transport physics",
+    "Special wettable surface",
+    "Dropwise condensation"
+  ],
+  "ongoing": [
+    "LM semiconductor cooling",
+    "PCM battery cooling",
+    "Pyroelectric + cooling"
+  ],
   "previous": [
-    { "group": "Special wettable surface", "items": ["Robust water-repellent surface", "Scalable water-repellent surface", "Self-cleaning", "Anti-oil-fouling"] },
-    { "group": "Dropwise condensation", "items": ["Jumping-droplet condensation", "Anti-icing/De-icing"] }
+    {
+      "group": "Special wettable surface",
+      "image": "assets/research/02.jpg",
+      "items": [
+        {
+          "name": "Robust water-repellent surface",
+          "images": [
+            "assets/research/03.jpg"
+          ]
+        },
+        {
+          "name": "Scalable water-repellent surface",
+          "images": [
+            "assets/research/04.jpg",
+            "assets/research/05.jpg"
+          ]
+        },
+        {
+          "name": "Self-cleaning",
+          "images": [
+            "assets/research/06.jpg"
+          ]
+        },
+        {
+          "name": "Anti-oil-fouling",
+          "images": [
+            "assets/research/07.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Dropwise condensation",
+      "image": "assets/research/08.jpg",
+      "items": [
+        {
+          "name": "Jumping-droplet condensation",
+          "images": [
+            "assets/research/09.jpg"
+          ]
+        },
+        {
+          "name": "Anti-icing/De-icing",
+          "images": [
+            "assets/research/10.jpg"
+          ]
+        }
+      ]
+    }
   ]
 }

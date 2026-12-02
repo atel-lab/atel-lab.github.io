@@ -303,3 +303,20 @@ a.shot:hover img, .shot a:hover img { transform: scale(1.07); }
 .lightbox button { color: #fff; background: none; border: 0; font-size: 38px; cursor: pointer; opacity: .8; transition: opacity .2s; } .lightbox button:hover { opacity: 1; }
 .lb-close { position: absolute; top: 14px; right: 20px; }
 html.lightbox-open { overflow: hidden; }
+
+/* ---- images pulled from the original lab site ---- */
+.avatar.photo.avatar-lg { width: 132px; height: 168px; border-radius: 18px; object-fit: cover; object-position: top; box-shadow: 0 14px 30px rgba(12,20,29,.14); }
+.pub-fig { grid-column: 2; display: block; max-width: 520px; margin-top: 10px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+.pub-fig img { display: block; width: 100%; height: auto; transition: transform .5s var(--ease); }
+.pub-fig:hover img { transform: scale(1.03); }
+.prev-hero { display: block; margin: 0 0 14px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+.prev-hero img { display: block; width: 100%; height: 170px; object-fit: cover; transition: transform .5s var(--ease); }
+.prev-hero:hover img { transform: scale(1.05); }
+.prev-list { list-style: none; padding-left: 0 !important; }
+.prev-list li { padding: 8px 0; border-top: 1px dashed var(--line); }
+.prev-list li:first-child { border-top: 0; }
+.prev-thumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.prev-thumbs a { display: block; width: 120px; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+.prev-thumbs img { display: block; width: 100%; height: 84px; object-fit: cover; transition: transform .4s var(--ease); }
+.prev-thumbs a:hover img { transform: scale(1.08); }
+@media (max-width: 640px) { .pub-fig { grid-column: 1; } .avatar.photo.avatar-lg { width: 104px; height: 132px; } }

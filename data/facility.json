@@ -1,20 +1,32 @@
 [
   {
     "title": {
-      "ko": "제작·분석 장비",
-      "en": "Fabrication & Analysis equipments"
+      "ko": "제작 장비",
+      "en": "Fabrication equipments"
     },
     "photos": [
       "assets/facility/02.jpg",
       "assets/facility/03.jpg",
+      "assets/facility/04.jpg",
+      "assets/facility/05.jpg",
       "assets/facility/06.jpg",
       "assets/facility/07.jpg",
-      "assets/facility/08.jpg",
+      "assets/facility/08.jpg"
+    ]
+  },
+  {
+    "title": {
+      "ko": "분석 장비",
+      "en": "Analysis equipments"
+    },
+    "photos": [
+      "assets/facility/09.jpg",
       "assets/facility/10.jpg",
       "assets/facility/11.jpg",
       "assets/facility/12.jpg",
       "assets/facility/13.jpg",
-      "assets/facility/14.jpg"
+      "assets/facility/14.jpg",
+      "assets/facility/15.jpg"
     ]
   },
   {
@@ -23,6 +35,7 @@
       "en": "Other equipments"
     },
     "photos": [
+      "assets/facility/16.jpg",
       "assets/facility/17.jpg",
       "assets/facility/18.jpg",
       "assets/facility/19.jpg",
