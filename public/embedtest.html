@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><title>embedtest</title>
+<body style="font:28px sans-serif;background:#fff;color:#000;padding:20px">
+<p id="a" style="color:#c00">SCRIPT: NOT RUNNING</p><p id="b"></p>
+<noscript><p style="color:#c00">NOSCRIPT ACTIVE</p></noscript>
+<script>
+document.getElementById("a").textContent="SCRIPT: RUNNING";document.getElementById("a").style.color="#070";
+var r=[];try{r.push("self!==top: "+(window.self!==window.top))}catch(e){r.push("top err")}
+try{sessionStorage.setItem("t","1");r.push("sessionStorage OK")}catch(e){r.push("sessionStorage BLOCKED")}
+try{localStorage.setItem("t","1");r.push("localStorage OK")}catch(e){r.push("localStorage BLOCKED")}
+r.push("origin: "+location.origin);
+document.getElementById("b").textContent=r.join(" | ");
+</script>
