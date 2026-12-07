@@ -111,7 +111,7 @@ ${splashHtml}
 <div class="progress" aria-hidden="true"></div>
 <a class="skip-link" href="#main">${L("본문 바로가기", "Skip to content")}</a>
 <header class="site-header">
-  <a class="brand" href="index.html" aria-label="ATEL home"><img class="brand-logo" src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215"></a>
+  <a class="brand" href="index.html" aria-label="ATEL home"><img class="brand-logo" src="assets/logo-transparent.png" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215"></a>
   <nav id="site-nav" class="site-nav" aria-label="Main">${nav}</nav>
   ${subTabs}
 </header>
