@@ -432,3 +432,7 @@ html.lightbox-open { overflow: hidden; }
   .thumbs a:hover img { transform: none; }
 }
 @media (max-width: 480px) { .site-nav, .site-nav.is-open { flex-wrap: wrap; justify-content: center; overflow: visible; row-gap: 0; } .sub-tabs { justify-content: safe center; } }
+.contact-card .contact-row { align-items: center; }
+.contact-card .contact-row:first-child { border-top: 0; }
+.contact-card { max-width: none; }
+.section-wrap.contact { padding-bottom: 0; }

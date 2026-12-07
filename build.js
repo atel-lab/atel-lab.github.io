@@ -350,27 +350,15 @@ const locationBlock = `<section class="section-wrap location reveal" id="locatio
 </section>`;
 
 const contactRow = (label, html) => `<div class="contact-row"><span>${t(label)}</span><div>${html}</div></div>`;
-const contactList = [
-  ...people.graduate.map((p) => ({ ...p, kind: "Graduate Student" })),
-  ...people.undergraduate.map((p) => ({ ...p, kind: "Undergraduate Student" }))
-].filter((p) => p.email);
 pages["contact.html"] = layout({
   file: "contact.html",
   title: "Contact",
   body: `${pageHero("CONTACT / ATEL", { ko: "문의", en: "Contact" })}
 <section class="section-wrap contact reveal">
   <div class="contact-card">
-    <div class="logo-plate logo-plate-lg"><img src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215" loading="lazy"></div>
-    <h2>${esc(site.fullName)} (${atel})</h2>
-    ${contactRow({ ko: "소속", en: "Affiliation" }, t(site.affiliation))}
-    ${contactRow({ ko: "지도교수", en: "Principal Investigator" }, `${t(people.pi.name)} · ${t(people.pi.title)}`)}
-    ${contactRow({ ko: "이메일", en: "E-mail" }, `<a class="chip-link big" href="mailto:${esc(site.email)}">${esc(site.email)}</a>`)}
-    ${contactRow({ ko: "논문 목록", en: "Publications" }, link(site.scholar, "Google Scholar"))}
-    ${contactRow({ ko: "주소", en: "Address" }, `${t(site.location.address)}<br>${t(site.location.room)}<br><a class="text-link" href="#location">${L("찾아오는 길", "How to find us")} ↓</a>`)}
-    <p class="note">${t(site.recruitingDetail)}</p>
+    ${contactRow({ ko: "교수 이메일", en: "Professor e-mail" }, `<a class="chip-link big" href="mailto:${esc(site.email)}">${esc(site.email)}</a>`)}
+    ${contactRow({ ko: "학과 사이트", en: "Department website" }, `<a class="chip-link big" href="${esc(site.department)}" target="_blank" rel="noopener">${L("학과 사이트", "Department website")} ↗</a>`)}
   </div>
-  <h2 class="sub">${L("연구실 구성원 연락처", "Lab member contacts")}</h2>
-  <div class="contact-list">${contactList.map((p) => `<div class="contact-item"><b>${esc(p.name)}</b><span>${tr(p.kind)}</span>${mail(p.email)}</div>`).join("")}</div>
 </section>
 ${locationBlock}`
 });
