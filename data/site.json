@@ -11,7 +11,7 @@
   },
   "tagline": {
     "ko": "계면 물리, 최신 소재, 실험 기술에 대한 근본적 이해로 차세대 에너지 솔루션을 제안합니다.",
-    "en": "We propose new-generation energy solutions by connecting a fundamental understanding of interfacial physics, state-of-the-art materials and experimental techniques."
+    "en": "We propose next-generation energy solutions by connecting a fundamental understanding of interfacial physics, state-of-the-art materials and experimental techniques."
   },
   "email": "stoh@kongju.ac.kr",
   "scholar": "https://scholar.google.com/citations?user=6Q8PDdgAAAAJ",
@@ -20,7 +20,7 @@
     "en": "Recruiting postdocs, graduate (M.S./Ph.D.) and undergraduate students"
   },
   "recruitingDetail": {
-    "ko": "현재 박사후연구원, 대학원생(석사, 박사), 학부연구생을 모집 중입니다. 저희 연구실에 관심 있으시면 편하게 연락주시길 바랍니다. (오승태 교수)",
+    "ko": "현재 박사후연구원, 대학원생(석사, 박사), 학부연구생을 모집 중입니다. 저희 연구실에 관심 있으시면 편하게 연락 주시길 바랍니다. (오승태 교수)",
     "en": "We are looking for self-motivated postdocs, undergraduate and graduate (M.S./Ph.D.) students to join our team. If you are passionate about our research, please contact Prof. Oh for more information."
   },
   "nav": [
@@ -107,7 +107,7 @@
           "href": "facility.html",
           "label": {
             "ko": "시설",
-            "en": "Facility"
+            "en": "Facilities"
           }
         },
         {
@@ -134,5 +134,20 @@
       }
     }
   ],
-  "logo": "assets/logo.png"
+  "logo": "assets/logo.png",
+  "location": {
+    "name": {
+      "ko": "국립공주대학교 천안캠퍼스",
+      "en": "Kongju National University, Cheonan Campus"
+    },
+    "room": {
+      "ko": "4공학관 207호",
+      "en": "Room 207, Engineering Building 4"
+    },
+    "address": {
+      "ko": "충청남도 천안시 서북구 천안대로 1223-24 (31080)",
+      "en": "1223-24 Cheonan-daero, Seobuk-gu, Cheonan-si, Chungcheongnam-do 31080, Republic of Korea"
+    },
+    "query": "국립공주대학교 천안캠퍼스"
+  }
 }

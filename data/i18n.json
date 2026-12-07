@@ -1,16 +1,16 @@
 {
-  "_note": "Exact-string translation dictionary. Key = source text used in data/*.json, value = {ko,en}. Paper titles, author names and venue names are intentionally left untranslated. Translations are machine-drafted and should be reviewed by the lab.",
+  "_note": "Translations reviewed by Claude on 2026-12-07; not yet checked by a lab member. Personal names are left romanized where no Korean spelling was published.",
   "반도체특성화대학 캡스톤디자인 경진대회": {
     "ko": "반도체특성화대학 캡스톤디자인 경진대회",
     "en": "Semiconductor Specialized University Capstone Design Competition"
   },
   "연구실 소속 인원과 반도체 복수 전공 인원들로 구성된 3개의 조 본선 진행": {
-    "ko": "연구실 소속 인원과 반도체 복수 전공 인원들로 구성된 3개의 조 본선 진행",
+    "ko": "연구실 소속 인원과 반도체 복수 전공 인원으로 구성된 3개 조 본선 진출",
     "en": "Three teams of lab members and semiconductor double-majors advanced to the finals"
   },
   "2개의 조가 대상과 최우수상 수상": {
     "ko": "2개의 조가 대상과 최우수상 수상",
-    "en": "Two teams won the Grand Prize and the Excellence Prize"
+    "en": "Two teams won the Grand Prize and the Top Excellence Prize"
   },
   "대상: 상변화열전달 기반 에너지 하베스팅 전자 냉각 시스템 구현": {
     "ko": "대상: 상변화열전달 기반 에너지 하베스팅 전자 냉각 시스템 구현",
@@ -18,7 +18,7 @@
   },
   "최우수상: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템": {
     "ko": "최우수상: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템",
-    "en": "Excellence Prize: Passive cooling system with paraffin heat transfer enhanced by porous metal"
+    "en": "Top Excellence Prize: Passive cooling system with paraffin heat transfer enhanced by porous metal"
   },
   "학회명: 한국전기전자재료학회": {
     "ko": "학회명: 한국전기전자재료학회",
@@ -30,7 +30,7 @@
   },
   "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업 관련 설명 및 각 연구실 연구 내용·성과 설명회 실시": {
     "ko": "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업 관련 설명 및 각 연구실 연구 내용·성과 설명회 실시",
-    "en": "Held a briefing on the Regional Energy Innovation Research Center project, co-planned by our lab and the research teams of Profs. 표재범 and 김중배 (Dept. of Mechanical & Automotive Engineering), with presentations of each lab's research and achievements"
+    "en": "Held a briefing on the Regional Energy Innovation Research Center project, co-planned by our lab and the research teams of Profs. Jae-Bum Pyo and Joongbae Kim (Dept. of Mechanical & Automotive Engineering), with presentations of each lab's research and achievements"
   },
   "센터명: AI 기반 수소 모빌리티 부품 지역에너지혁신연구센터": {
     "ko": "센터명: AI 기반 수소 모빌리티 부품 지역에너지혁신연구센터",
@@ -70,23 +70,23 @@
   },
   "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업이 최종 선정되었습니다. (주무부처: 기후에너지환경부, 전문기관: 한국에너지기술평가원)": {
     "ko": "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업이 최종 선정되었습니다. (주무부처: 기후에너지환경부, 전문기관: 한국에너지기술평가원)",
-    "en": "The Regional Energy Innovation Research Center project, co-planned by our lab and the research teams of Profs. 표재범 and 김중배 (Dept. of Mechanical & Automotive Engineering), has been finally selected. (Lead ministry: Ministry of Climate, Energy and Environment; managing agency: Korea Institute of Energy Technology Evaluation and Planning)"
+    "en": "The Regional Energy Innovation Research Center project, co-planned by our lab and the research teams of Profs. Jae-Bum Pyo and Joongbae Kim (Dept. of Mechanical & Automotive Engineering), has been finally selected. (Lead ministry: Ministry of Climate, Energy and Environment; managing agency: Korea Institute of Energy Technology Evaluation and Planning)"
   },
   "보도: 매일일보, 뉴시스, 데일리한국 등": {
     "ko": "보도: 매일일보, 뉴시스, 데일리한국 등",
-    "en": "Press coverage: Maeil Ilbo, Newsis, Daily Korea, etc."
+    "en": "Press coverage: Maeil Ilbo, Newsis, Daily Hankook, etc."
   },
   "'BK21' 사업 참여": {
     "ko": "'BK21' 사업 참여",
     "en": "Joined the 'BK21' program"
   },
   "우리 연구실이 교육부 BK 21 사업에 참여하게 되었습니다.": {
-    "ko": "우리 연구실이 교육부 BK 21 사업에 참여하게 되었습니다.",
+    "ko": "우리 연구실이 교육부 BK21 사업에 참여하게 되었습니다.",
     "en": "Our lab has joined the BK21 program of the Ministry of Education."
   },
   "사업단명: 친환경 미래자동차 소재부품공정 창의인재양성 사업단": {
     "ko": "사업단명: 친환경 미래자동차 소재부품공정 창의인재양성 사업단",
-    "en": "Program team: Creative Talent Development Team for Materials, Parts and Processes of Eco-friendly Future Vehicles"
+    "en": "Project group: Creative Talent Development Group for Materials, Parts and Processes of Eco-friendly Future Vehicles"
   },
   "New paper — Korean Journal of Chemical Engineering": {
     "ko": "논문 게재 — Korean Journal of Chemical Engineering",
@@ -94,7 +94,7 @@
   },
   "Merit prize (KIEEME)": {
     "ko": "장려상 (KIEEME)",
-    "en": "Merit prize (KIEEME)"
+    "en": "Merit Prize (KIEEME)"
   },
   "Woojoong was awarded the Merit Prize by the KIEEME": {
     "ko": "Woojoong 학생이 한국전기전자재료학회(KIEEME)에서 장려상을 수상했습니다.",
@@ -102,11 +102,11 @@
   },
   "Title: Evaporation based thermal management device with electricity generation capability": {
     "ko": "제목: 전력 생산이 가능한 증발 기반 열관리 장치",
-    "en": "Title: Evaporation based thermal management device with electricity generation capability"
+    "en": "Title: Evaporation-based thermal management device with electricity generation capability"
   },
   "Excellence prize (KIEEME)": {
     "ko": "우수상 (KIEEME)",
-    "en": "Excellence prize (KIEEME)"
+    "en": "Excellence Prize (KIEEME)"
   },
   "Seongjun and Jiwon were awarded the Excellence Prize by the KIEEME": {
     "ko": "Seongjun, Jiwon 학생이 한국전기전자재료학회(KIEEME)에서 우수상을 수상했습니다.",
@@ -118,7 +118,7 @@
   },
   "Bronze prize": {
     "ko": "동상",
-    "en": "Bronze prize"
+    "en": "Bronze Prize"
   },
   "Woojoong was awarded the Bronze Prize in the school contest.": {
     "ko": "Woojoong 학생이 교내 경진대회에서 동상을 수상했습니다.",
@@ -126,11 +126,11 @@
   },
   "Encouragement prize": {
     "ko": "장려상",
-    "en": "Encouragement prize"
+    "en": "Encouragement Prize"
   },
   "Seongjung was awarded the Encouragement prize in the school contest.": {
     "ko": "Seongjung 학생이 교내 경진대회에서 장려상을 수상했습니다.",
-    "en": "Seongjung was awarded the Encouragement prize in the school contest."
+    "en": "Seongjung was awarded the Encouragement Prize in the school contest."
   },
   "Title: Liquid Metal-Based Thermal Management Materials for Semiconductors": {
     "ko": "제목: 반도체용 액체금속 기반 열관리 소재",
@@ -173,7 +173,7 @@
     "en": "[Welcome] Seongjun and Seongjung joined our group as undergraduate research assistants"
   },
   "New position": {
-    "ko": "새 직위",
+    "ko": "부임",
     "en": "New position"
   },
   "Please congratulate Dr. Oh on his new position at Kongju National University": {
@@ -186,7 +186,7 @@
   },
   "Please congratulate Dr. Oh on his new position at University of Illinois at Urbana-Champaign": {
     "ko": "오승태 박사의 일리노이 대학교 어바나-섐페인(UIUC) 박사후연구원 부임을 축하해 주세요.",
-    "en": "Please congratulate Dr. Oh on the new position at the University of Illinois at Urbana-Champaign"
+    "en": "Please congratulate Dr. Oh on the new position as a postdoctoral researcher at the University of Illinois at Urbana-Champaign"
   },
   "New paper — Science of the Total Environment": {
     "ko": "논문 게재 — Science of the Total Environment",
@@ -198,7 +198,7 @@
   },
   "Dr. Oh gives a talk to the research groups of Prof. Mingi Choi at the Seoul National University of Science and Technology": {
     "ko": "오승태 박사가 서울과학기술대학교 Mingi Choi 교수 연구팀을 대상으로 강연했습니다.",
-    "en": "Dr. Oh gives a talk to the research groups of Prof. Mingi Choi at the Seoul National University of Science and Technology"
+    "en": "Dr. Oh gives a talk to the research group of Prof. Mingi Choi at Seoul National University of Science and Technology"
   },
   "New paper — Small": {
     "ko": "논문 게재 — Small",
@@ -206,7 +206,7 @@
   },
   "Dr. Oh gives a talk to the research groups of Prof. Jaeman Song and Prof. Wonjong Yu at the Kyung Hee University": {
     "ko": "오승태 박사가 경희대학교 Jaeman Song, Wonjong Yu 교수 연구팀을 대상으로 강연했습니다.",
-    "en": "Dr. Oh gives a talk to the research groups of Prof. Jaeman Song and Prof. Wonjong Yu at the Kyung Hee University"
+    "en": "Dr. Oh gives a talk to the research groups of Prof. Jaeman Song and Prof. Wonjong Yu at Kyung Hee University"
   },
   "Talk": {
     "ko": "강연",
@@ -222,7 +222,7 @@
   },
   "Dr. Oh receives a prestigious research fellowship (Sejong Science Fellowship) granted from Ministry of Science and ICT, which is awarded to outstanding young investigators in Korea.": {
     "ko": "오승태 박사가 과학기술정보통신부의 세종과학펠로우십(국내 우수 젊은 연구자 대상 연구 펠로우십)에 선정되었습니다.",
-    "en": "Dr. Oh receives a prestigious research fellowship (Sejong Science Fellowship) granted from Ministry of Science and ICT, which is awarded to outstanding young investigators in Korea."
+    "en": "Dr. Oh receives the Sejong Science Fellowship, a prestigious research fellowship awarded by the Ministry of Science and ICT to outstanding young investigators in Korea."
   },
   "Dr. Oh will be supported by the fellowship for up to five years.": {
     "ko": "최대 5년간 펠로우십을 지원받습니다.",
@@ -250,7 +250,7 @@
   },
   "Dr. Oh is awarded the best doctoral thesis.": {
     "ko": "오승태 박사가 우수 박사학위논문상을 수상했습니다.",
-    "en": "Dr. Oh is awarded the best doctoral thesis."
+    "en": "Dr. Oh receives the Best Doctoral Thesis Award."
   },
   "Topic: Nano-engineered Surfaces with Tailored Wetting and Optical Properties for Clean Energy Applications.": {
     "ko": "주제: 청정에너지 응용을 위한 젖음성 및 광학 특성이 설계된 나노 구조 표면",
@@ -261,12 +261,12 @@
     "en": "New paper — ACS Applied Materials & Interfaces"
   },
   "New job": {
-    "ko": "새 직장",
+    "ko": "새 소속",
     "en": "New job"
   },
   "Dr. Oh join the Carbon Neutral R&D Department in Korea Institute of Industrial Technology": {
-    "ko": "오승태 박사가 한국생산기술연구원 탄소중립연구부문에 합류했습니다.",
-    "en": "Dr. Oh joins the Carbon Neutral R&D Department of the Korea Institute of Industrial Technology"
+    "ko": "오승태 박사가 한국생산기술연구원 탄소중립기술연구부문에 합류했습니다.",
+    "en": "Dr. Oh joins the Carbon Neutral Technology R&D Department of the Korea Institute of Industrial Technology"
   },
   "Graduation ceremony": {
     "ko": "졸업식",
@@ -278,10 +278,10 @@
   },
   "Dr. Oh is awarded the best paper.": {
     "ko": "오승태 박사가 우수논문상을 수상했습니다.",
-    "en": "Dr. Oh is awarded the best paper."
+    "en": "Dr. Oh receives the Best Paper Award."
   },
   "Topic: Penetration Dynamics of Water Droplet on Janus Mesh": {
-    "ko": "주제: 자누스 메쉬 위 물방울의 침투 동역학",
+    "ko": "주제: 자누스 메시 위 물방울의 침투 동역학",
     "en": "Topic: Penetration Dynamics of Water Droplet on Janus Mesh"
   },
   "New paper — Colloids and Surfaces A": {
@@ -334,11 +334,11 @@
   },
   "Seungtae present at PRTEC 2016, Hawaii's Big Island, USA, March 13-17, 2016": {
     "ko": "Seungtae가 2016년 3월 13–17일 미국 하와이 빅아일랜드에서 열린 PRTEC 2016에서 발표했습니다.",
-    "en": "Seungtae presented at PRTEC 2016, Hawaii's Big Island, USA, March 13–17, 2016"
+    "en": "Seungtae presented at PRTEC 2016, held on Hawaii's Big Island, USA, March 13–17, 2016."
   },
   "반도체특성화대학 캡스톤디자인 경진대회 본선 — 대상, 최우수상": {
     "ko": "반도체특성화대학 캡스톤디자인 경진대회 본선 — 대상, 최우수상",
-    "en": "Semiconductor Specialized University Capstone Design Competition, final round — Grand Prize, Excellence Prize"
+    "en": "Semiconductor Specialized University Capstone Design Competition, final round — Grand Prize, Top Excellence Prize"
   },
   "한국전기전자재료학회": {
     "ko": "한국전기전자재료학회",
@@ -346,7 +346,7 @@
   },
   "대상: 상변화열전달 기반 에너지 하베스팅 전자 냉각 시스템 구현 / 최우수상: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템": {
     "ko": "대상: 상변화열전달 기반 에너지 하베스팅 전자 냉각 시스템 구현 / 최우수상: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템",
-    "en": "Grand Prize: Energy-harvesting electronics cooling system based on phase-change heat transfer / Excellence Prize: Passive cooling system with paraffin heat transfer enhanced by porous metal"
+    "en": "Grand Prize: Energy-harvesting electronics cooling system based on phase-change heat transfer / Top Excellence Prize: Passive cooling system with paraffin heat transfer enhanced by porous metal"
   },
   "반도체특성화대학 캡스톤 디자인 경진대회 예선 — 대상, 금상": {
     "ko": "반도체특성화대학 캡스톤 디자인 경진대회 예선 — 대상, 금상",
@@ -362,7 +362,7 @@
   },
   "Woojoong — Evaporation based thermal management device with electricity generation capability": {
     "ko": "Woojoong — 전력 생산이 가능한 증발 기반 열관리 장치",
-    "en": "Woojoong — Evaporation based thermal management device with electricity generation capability"
+    "en": "Woojoong — Evaporation-based thermal management device with electricity generation capability"
   },
   "Excellence Prize (KIEEME)": {
     "ko": "우수상 (KIEEME)",
@@ -378,7 +378,7 @@
   },
   "Woojoong (Bronze) — Evaporation based thermal management device with electricity generation capability / Seongjun and Jiwon (Bronze) — Porous Passive Cooling Solution Using Paraffin / Seongjung (Encouragement) — Liquid Metal-Based Thermal Management Materials for Semiconductors": {
     "ko": "Woojoong (동상) — 전력 생산이 가능한 증발 기반 열관리 장치 / Seongjun, Jiwon (동상) — 파라핀을 이용한 다공성 패시브 냉각 솔루션 / Seongjung (장려상) — 반도체용 액체금속 기반 열관리 소재",
-    "en": "Woojoong (Bronze) — Evaporation based thermal management device with electricity generation capability / Seongjun and Jiwon (Bronze) — Porous Passive Cooling Solution Using Paraffin / Seongjung (Encouragement) — Liquid Metal-Based Thermal Management Materials for Semiconductors"
+    "en": "Woojoong (Bronze) — Evaporation-based thermal management device with electricity generation capability / Seongjun and Jiwon (Bronze) — Porous Passive Cooling Solution Using Paraffin / Seongjung (Encouragement) — Liquid Metal-Based Thermal Management Materials for Semiconductors"
   },
   "Best Thesis Award": {
     "ko": "우수 학위논문상",
@@ -386,7 +386,7 @@
   },
   "The Korea Society of Mechanical Engineers": {
     "ko": "대한기계학회",
-    "en": "The Korea Society of Mechanical Engineers"
+    "en": "The Korean Society of Mechanical Engineers"
   },
   "Seungtae Oh — Nano-engineered Surfaces with Tailored Wetting and Optical Properties for Clean Energy Applications": {
     "ko": "Seungtae Oh — 청정에너지 응용을 위한 젖음성 및 광학 특성이 설계된 나노 구조 표면",
@@ -397,7 +397,7 @@
     "en": "Best Paper Award"
   },
   "Seungtae Oh — Penetration Dynamics of Water Droplet on Janus Mesh": {
-    "ko": "Seungtae Oh — 자누스 메쉬 위 물방울의 침투 동역학",
+    "ko": "Seungtae Oh — 자누스 메시 위 물방울의 침투 동역학",
     "en": "Seungtae Oh — Penetration Dynamics of Water Droplet on Janus Mesh"
   },
   "능동 기체 생성을 이용한 능동 방오표면의 방오성능 향상 방법": {
@@ -638,7 +638,7 @@
   },
   "Electro device cooling": {
     "ko": "전자소자 냉각",
-    "en": "Electro device cooling"
+    "en": "Electronic device cooling"
   },
   "Capstone Design course student": {
     "ko": "캡스톤디자인 수강생",
@@ -650,7 +650,7 @@
   },
   "Air-Guided Weapon Control System Maintenance Specialist": {
     "ko": "유도무기 통제체계 정비 담당",
-    "en": "Air-Guided Weapon Control System Maintenance Specialist"
+    "en": "Guided Weapon Control System Maintenance Specialist"
   },
   "Lab gathering": {
     "ko": "연구실 모임",
@@ -670,7 +670,7 @@
   },
   "Exploration Fair for Freshmen": {
     "ko": "신입생 전공탐색 박람회",
-    "en": "Exploration Fair for Freshmen"
+    "en": "Major Exploration Fair for Freshmen"
   },
   "New Faculty Appointment Ceremony with University President": {
     "ko": "신임교원 임용식 (총장과 함께)",
@@ -693,7 +693,7 @@
     "en": "Press: Prof. Youngsuk Nam's group at KAIST"
   },
   "Featured in European Coatings": {
-    "ko": "European Coatings 소개",
+    "ko": "European Coatings지 소개",
     "en": "Featured in European Coatings"
   },
   "Heat Transfer (열전달)": {
@@ -725,7 +725,7 @@
     "en": "Phase Change Heat Transfer"
   },
   "Micro/Nano-engineered surface": {
-    "ko": "마이크로·나노 공학 표면",
+    "ko": "마이크로·나노 구조 표면",
     "en": "Micro/Nano-engineered surface"
   },
   "Interfacial & Transport physics": {
@@ -734,15 +734,15 @@
   },
   "Special wettable surface": {
     "ko": "특수 젖음성 표면",
-    "en": "Special wettable surface"
+    "en": "Surfaces with special wettability"
   },
   "Dropwise condensation": {
-    "ko": "적하 응축",
+    "ko": "적상 응축",
     "en": "Dropwise condensation"
   },
   "LM semiconductor cooling": {
     "ko": "액체금속 반도체 냉각",
-    "en": "LM semiconductor cooling"
+    "en": "Liquid metal semiconductor cooling"
   },
   "Robust water-repellent surface": {
     "ko": "내구성 발수 표면",
@@ -761,11 +761,11 @@
     "en": "Anti-oil-fouling"
   },
   "Jumping-droplet condensation": {
-    "ko": "액적 점핑 응축",
+    "ko": "액적 도약 응축",
     "en": "Jumping-droplet condensation"
   },
   "Anti-icing/De-icing": {
-    "ko": "방빙·제빙",
+    "ko": "방결빙·제빙",
     "en": "Anti-icing/De-icing"
   },
   "Interfacial Science": {

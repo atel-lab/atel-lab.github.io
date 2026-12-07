@@ -184,3 +184,16 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (e.key === "ArrowRight") step(1);
   });
 })();
+
+// ---- Equipment detail dialogs (facility page) ----
+(() => {
+  document.querySelectorAll("[data-equip]").forEach((btn) => {
+    const dlg = document.getElementById("equip-" + btn.dataset.equip);
+    btn.addEventListener("click", () => { dlg.showModal(); dlg.scrollTop = 0; root.classList.add("lightbox-open"); });
+  });
+  document.querySelectorAll(".equip-dialog").forEach((dlg) => {
+    dlg.querySelector(".equip-close").addEventListener("click", () => dlg.close());
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener("close", () => root.classList.remove("lightbox-open"));
+  });
+})();

@@ -116,7 +116,7 @@ ${splashHtml}
 ${body}
 </main>
 <footer class="site-footer">
-  <div><div class="logo-plate logo-plate-sm"><img src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215" loading="lazy"></div><p>${esc(site.fullName)}<br>${t(site.affiliation)}</p></div>
+  <div><div class="logo-plate logo-plate-sm"><img src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215" loading="lazy"></div><p>${esc(site.fullName)}<br>${t(site.affiliation)}<br>${t(site.location.address)}<br>${t(site.location.room)}</p></div>
   <p><a href="mailto:${esc(site.email)}">${esc(site.email)}</a><br><a href="${esc(site.scholar)}" target="_blank" rel="noopener">Google Scholar ↗</a></p>
   <span class="copyright">© ATEL · ${t(site.university)}</span>
 </footer>
@@ -197,7 +197,7 @@ pages["index.html"] = layout({
 
 <div class="marquee" aria-hidden="true"><div class="marquee-track">${[...research.topics, ...research.topics, ...research.topics].map((x, i) => `<span class="m-${COLORS[i % 4]}">${tr(x)}</span>`).join("")}</div></div>
 
-${stats([[journals.length, { ko: "국제 저널 논문", en: "Journal articles" }, "a"], [patents.length, { ko: "등록 특허", en: "Registered patents" }, "t"], [projects.ongoing.length + projects.completed.length, { ko: "연구 과제", en: "Projects" }, "e"], [members, { ko: "연구원", en: "Members" }, "l"]])}
+${stats([[journals.length, { ko: "저널 논문", en: "Journal articles" }, "a"], [patents.length, { ko: "등록 특허", en: "Registered patents" }, "t"], [projects.ongoing.length + projects.completed.length, { ko: "연구 과제", en: "Projects" }, "e"], [members, { ko: "구성원", en: "Members" }, "l"]])}
 
 <section class="section-wrap reveal">
   <div class="section-heading"><div>${kicker("01", "WHAT WE STUDY")}<h2>${L("연구", "Research")}</h2></div><a class="arrow-link" href="research.html">${L("전체 보기", "See all")} ↗</a></div>
@@ -254,7 +254,7 @@ pages["people.html"] = layout({
       <div><h2>${t(people.pi.name)}</h2><p class="role">${t(people.pi.title)}</p><p class="venue">${t(site.affiliation)}</p>
       <p class="links"><a class="chip-link" href="mailto:${esc(site.email)}">${esc(site.email)}</a>${link(site.scholar, "Google Scholar")}</p>
       <div class="chips">${people.pi.keywords.map((x, i) => `<span class="chip chip-${COLORS[i % 4]}">${tr(x)}</span>`).join("")}</div></div></div>
-    <div class="pi-cols"><div><h3>${L("경력", "Professional Experiences")}</h3>${timeline(people.pi.experience)}</div><div><h3>${L("학력", "Education")}</h3>${timeline(people.pi.education)}</div></div>
+    <div class="pi-cols"><div><h3>${L("경력", "Professional Experience")}</h3>${timeline(people.pi.experience)}</div><div><h3>${L("학력", "Education")}</h3>${timeline(people.pi.education)}</div></div>
   </div>
 </section>
 <section class="section-wrap reveal">
@@ -272,7 +272,7 @@ pages["publications.html"] = layout({
   file: "publications.html",
   title: "Publications",
   body: `${pageHero("ACHIEVEMENTS / ATEL", { ko: "논문", en: "Publications" })}
-${stats([[journals.length, { ko: "저널 논문", en: "Journal articles" }, "a"], [patents.length, { ko: "특허", en: "Patents" }, "t"], [new Set(journals.map((p) => p.year)).size, { ko: "게재 연도 수", en: "Active years" }, "e"]])}
+${stats([[journals.length, { ko: "저널 논문", en: "Journal articles" }, "a"], [patents.length, { ko: "특허", en: "Patents" }, "t"], [new Set(journals.map((p) => p.year)).size, { ko: "게재 연도 수", en: "Publication years" }, "e"]])}
 <section class="section-wrap"><p class="note">${L("† 제1저자 · * 교신저자", "† First author · * Corresponding author")}</p>${accordion(groupBy(journals, yearOf), pubItem, { unit: { ko: "편", en: "papers" } })}</section>`
 });
 
@@ -327,6 +327,25 @@ pages["lectures.html"] = layout({
   )}</section>`
 });
 
+const loc = site.location;
+const q = encodeURIComponent(loc.query);
+const locationBlock = `<section class="section-wrap location reveal" id="location">
+  ${kicker("→", "LOCATION")}
+  <h2 class="sub">${L("찾아오는 길", "How to find us")}</h2>
+  <div class="map-card">
+    <div class="map-frame"><iframe src="https://maps.google.com/maps?q=${q}&amp;hl=ko&amp;z=16&amp;output=embed" title="${esc(loc.name.ko)} 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    <div class="map-info">
+      <span class="map-pin" aria-hidden="true"></span>
+      <p><strong>${t(loc.name)}${loc.room.ko ? " " + t(loc.room) : ""}</strong><span>${t(loc.address)}</span></p>
+      <div class="map-buttons">
+        <a href="https://map.naver.com/p/search/${q}" target="_blank" rel="noopener">${L("네이버 지도", "Naver Map")} ↗</a>
+        <a href="https://map.kakao.com/?q=${q}" target="_blank" rel="noopener">${L("카카오맵", "Kakao Map")} ↗</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=${q}" target="_blank" rel="noopener">${L("Google 지도", "Google Maps")} ↗</a>
+      </div>
+    </div>
+  </div>
+</section>`;
+
 const contactRow = (label, html) => `<div class="contact-row"><span>${t(label)}</span><div>${html}</div></div>`;
 const contactList = [
   ...people.graduate.map((p) => ({ ...p, kind: "Graduate Student" })),
@@ -344,11 +363,13 @@ pages["contact.html"] = layout({
     ${contactRow({ ko: "지도교수", en: "Principal Investigator" }, `${t(people.pi.name)} · ${t(people.pi.title)}`)}
     ${contactRow({ ko: "이메일", en: "E-mail" }, `<a class="chip-link big" href="mailto:${esc(site.email)}">${esc(site.email)}</a>`)}
     ${contactRow({ ko: "논문 목록", en: "Publications" }, link(site.scholar, "Google Scholar"))}
+    ${contactRow({ ko: "주소", en: "Address" }, `${t(site.location.address)}<br>${t(site.location.room)}<br><a class="text-link" href="#location">${L("찾아오는 길", "How to find us")} ↓</a>`)}
     <p class="note">${t(site.recruitingDetail)}</p>
   </div>
   <h2 class="sub">${L("연구실 구성원 연락처", "Lab member contacts")}</h2>
   <div class="contact-list">${contactList.map((p) => `<div class="contact-item"><b>${esc(p.name)}</b><span>${tr(p.kind)}</span>${mail(p.email)}</div>`).join("")}</div>
-</section>`
+</section>
+${locationBlock}`
 });
 
 // Gallery: year accordions; photos open in a lightbox, entries without a photo show a caption tile
@@ -363,15 +384,37 @@ pages["gallery.html"] = layout({
 <section class="section-wrap">${accordion(galleryGroups, (g) => galleryTile(g), { openCount: 2, unit: { ko: "건", en: "entries" }, grid: true })}</section>`
 });
 
+const val = (v) => (typeof v === "string" ? esc(v) : t(v));
+const equipCard = (e) => `<button type="button" class="equip" data-equip="${e.id}" aria-haspopup="dialog">
+  <span class="equip-photo"><img src="${esc(e.photo)}" alt="" loading="lazy"></span>
+  <span class="equip-body"><span class="equip-type">${t(e.type)}</span><b>${esc(e.name)}</b><span class="equip-more">${e.specs ? L("특징·사양 보기", "Features & specs") : L("사진 크게 보기", "View photo")} →</span></span>
+</button>`;
+const BASIS = { lab: { ko: "연구실 기존 홈페이지", en: "Lab's previous website" }, maker: { ko: "제조사 자료", en: "Manufacturer document" }, reseller: { ko: "판매처 자료", en: "Distributor listing" } };
+const equipSource = (e) => (e.source ? `<p class="equip-source">${L("출처", "Source")}: <a href="${esc(e.source)}" target="_blank" rel="noopener">${t(BASIS[e.basis])} ↗</a></p>` : "");
+const equipDialog = (e) => `<dialog class="equip-dialog" id="equip-${e.id}" aria-label="${esc(e.name)}">
+  <button type="button" class="equip-close" aria-label="Close">×</button>
+  <div class="equip-detail${e.specs ? "" : " is-photo"}">
+    <figure><img src="${esc(e.photo)}" alt="${esc(e.name)}" loading="lazy"></figure>
+    <div class="equip-text">
+      <p class="equip-type">${t(e.type)}</p>
+      <h2>${esc(e.name)}</h2>
+      ${e.features ? `<h3>${L("특징", "Features")}</h3><ul>${e.features.map((x) => `<li>${t(x)}</li>`).join("")}</ul>` : ""}
+      ${e.specs ? `<h3>${L("사양", "Specifications")}</h3><dl>${e.specs.map((r) => `<div><dt>${t(r.label)}</dt><dd>${val(r.value)}</dd></div>`).join("")}</dl>` : `<p class="note">${L("상세 사양은 준비 중입니다.", "Detailed specifications are coming soon.")}</p>`}
+      ${equipSource(e)}
+    </div>
+  </div>
+</dialog>`;
 pages["facility.html"] = layout({
   file: "facility.html",
   title: "Facility",
-  body: `${pageHero("FACILITY / ATEL", { ko: "연구 시설", en: "Facility" })}
-<section class="section-wrap">${accordion(
-    facility.map((g) => ({ label: g.title, items: g.photos })),
-    (src) => `<a class="shot shot-sq" href="${esc(src)}" data-gallery="facility" data-caption="Facility"><img src="${esc(src)}" alt="Lab equipment" loading="lazy"></a>`,
-    { openCount: 2, unit: { ko: "장", en: "photos" }, grid: true }
-  )}</section>`
+  body: `${pageHero("FACILITY / ATEL", { ko: "연구 시설", en: "Facilities" })}
+<nav class="section-wrap equip-tabs" aria-label="Equipment categories">${facility.map((g) => `<a href="#${g.key}">${t(g.title)}<i>${g.items.length}</i></a>`).join("")}</nav>
+${facility.map((g, i) => `<section class="section-wrap equip-group" id="${g.key}">
+  ${kicker(String(i + 1).padStart(2, "0"), g.key.toUpperCase())}
+  <h2 class="sub">${t(g.title)}</h2>
+  <div class="equip-grid">${g.items.map(equipCard).join("")}</div>
+</section>`).join("")}
+${facility.flatMap((g) => g.items).map(equipDialog).join("")}`
 });
 
 // ---------- write ----------

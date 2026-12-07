@@ -1,47 +1,1791 @@
 [
   {
+    "key": "fabrication",
     "title": {
       "ko": "제작 장비",
-      "en": "Fabrication equipments"
+      "en": "Fabrication"
     },
-    "photos": [
-      "assets/facility/02.jpg",
-      "assets/facility/03.jpg",
-      "assets/facility/04.jpg",
-      "assets/facility/05.jpg",
-      "assets/facility/06.jpg",
-      "assets/facility/07.jpg",
-      "assets/facility/08.jpg"
+    "items": [
+      {
+        "id": "vcx750",
+        "photo": "assets/facility/02.jpg",
+        "name": "VCX750",
+        "type": {
+          "ko": "초음파 분쇄기",
+          "en": "Ultrasonic processor"
+        },
+        "basis": "maker",
+        "source": "https://www.richmondscientific.com/wp-content/uploads/2025/02/Sonics-VCX-750-Data-Sheet.pdf",
+        "features": [
+          {
+            "ko": "마이크로프로세서 기반 프로그램 제어",
+            "en": "Microprocessor-based programmable control"
+          },
+          {
+            "ko": "출력 가변 조절과 펄스 모드",
+            "en": "Variable output control and pulse mode"
+          },
+          {
+            "ko": "출력·에너지 표시 및 에너지 설정",
+            "en": "Power and energy display with energy set-point"
+          },
+          {
+            "ko": "온도 모니터링",
+            "en": "Temperature monitoring"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "최대 출력",
+              "en": "Max power"
+            },
+            "value": "750 W"
+          },
+          {
+            "label": {
+              "ko": "주파수",
+              "en": "Frequency"
+            },
+            "value": "20 kHz"
+          },
+          {
+            "label": {
+              "ko": "처리 용량",
+              "en": "Processing volume"
+            },
+            "value": {
+              "ko": "200 µL – 1 L (프로브에 따라 다름)",
+              "en": "200 µL – 1 L (probe dependent)"
+            }
+          },
+          {
+            "label": {
+              "ko": "타이머",
+              "en": "Timer"
+            },
+            "value": {
+              "ko": "최대 10시간",
+              "en": "Up to 10 h"
+            }
+          },
+          {
+            "label": {
+              "ko": "표준 프로브",
+              "en": "Standard probe"
+            },
+            "value": "Ø13 mm, Ti-6Al-4V"
+          },
+          {
+            "label": {
+              "ko": "본체 크기 (H×W×D)",
+              "en": "Generator size (H×W×D)"
+            },
+            "value": "235 × 190 × 340 mm"
+          }
+        ]
+      },
+      {
+        "id": "ms-h380pro",
+        "photo": "assets/facility/03.jpg",
+        "name": "DLAB MS-H380pro",
+        "type": {
+          "ko": "디지털 가열 자력 교반기",
+          "en": "LCD digital heated magnetic stirrer"
+        },
+        "basis": "reseller",
+        "source": "https://www.drawellanalytical.com/wp-content/uploads/2023/07/MS-H380-Pro-Brochure.pdf",
+        "features": [
+          {
+            "ko": "실측 온도·속도를 표시하는 LCD",
+            "en": "LCD showing actual temperature and speed"
+          },
+          {
+            "ko": "브러시리스 DC 모터",
+            "en": "Brushless DC motor"
+          },
+          {
+            "ko": "세라믹 코팅 알루미늄 상판",
+            "en": "Ceramic-coated aluminium plate"
+          },
+          {
+            "ko": "외부 PT1000 센서 제어",
+            "en": "External PT1000 sensor control"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "최고 가열 온도",
+              "en": "Max temperature"
+            },
+            "value": "380 ℃"
+          },
+          {
+            "label": {
+              "ko": "교반 속도",
+              "en": "Stirring speed"
+            },
+            "value": "200 – 1500 rpm"
+          },
+          {
+            "label": {
+              "ko": "최대 교반량 (물)",
+              "en": "Max stirring volume (water)"
+            },
+            "value": "5 L"
+          },
+          {
+            "label": {
+              "ko": "상판 크기",
+              "en": "Plate size"
+            },
+            "value": "140 × 140 mm"
+          },
+          {
+            "label": {
+              "ko": "과열 보호",
+              "en": "Over-temperature protection"
+            },
+            "value": "420 ℃"
+          },
+          {
+            "label": {
+              "ko": "전원",
+              "en": "Power supply"
+            },
+            "value": "100–120 / 200–240 V, 50/60 Hz"
+          },
+          {
+            "label": {
+              "ko": "크기",
+              "en": "Dimensions"
+            },
+            "value": "320 × 180 × 108 mm"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "2.2 kg"
+          }
+        ]
+      },
+      {
+        "id": "dm0412s",
+        "photo": "assets/facility/04.jpg",
+        "name": "DLAB DM0412S",
+        "type": {
+          "ko": "원심분리기",
+          "en": "Centrifuge"
+        },
+        "source": "https://sites.google.com/view/drseungtaeoh/facility/dlab-dm0412s",
+        "features": [
+          {
+            "ko": "보기 쉽고 조작이 간편한 디스플레이",
+            "en": "Easy-to-read, easy-to-operate display"
+          },
+          {
+            "ko": "회전 속도와 원심력 표시 전환 기능",
+            "en": "Switchable rotation speed / centrifugal force display"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "속도 범위",
+              "en": "Speed range"
+            },
+            "value": "300–5400 rpm (100 rpm)"
+          },
+          {
+            "label": {
+              "ko": "최대 상대원심력",
+              "en": "Max RCF"
+            },
+            "value": "2490 × g"
+          },
+          {
+            "label": {
+              "ko": "속도 정확도",
+              "en": "Speed accuracy"
+            },
+            "value": "±20 rpm"
+          },
+          {
+            "label": {
+              "ko": "타이머",
+              "en": "Timer"
+            },
+            "value": {
+              "ko": "1초–99분",
+              "en": "1 s – 99 min"
+            }
+          },
+          {
+            "label": {
+              "ko": "모터",
+              "en": "Motor"
+            },
+            "value": {
+              "ko": "브러시 모터",
+              "en": "Brush motor"
+            }
+          },
+          {
+            "label": {
+              "ko": "표시부",
+              "en": "Display"
+            },
+            "value": "LED"
+          },
+          {
+            "label": {
+              "ko": "안전 기능",
+              "en": "Safety"
+            },
+            "value": {
+              "ko": "도어 인터록, 과속 감지",
+              "en": "Door interlock, overspeed detection"
+            }
+          },
+          {
+            "label": {
+              "ko": "가속 / 감속",
+              "en": "Acceleration / deceleration"
+            },
+            "value": "40 s / 50 s"
+          },
+          {
+            "label": {
+              "ko": "전원",
+              "en": "Power supply"
+            },
+            "value": "AC 100 V, 50/60 Hz, 3 A"
+          },
+          {
+            "label": {
+              "ko": "크기 (W×D×H)",
+              "en": "Dimensions (W×D×H)"
+            },
+            "value": "301 × 354 × 217 mm"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "6 kg"
+          },
+          {
+            "label": {
+              "ko": "기타",
+              "en": "Additional"
+            },
+            "value": {
+              "ko": "알람 기능",
+              "en": "Alarm function"
+            }
+          }
+        ],
+        "basis": "lab"
+      },
+      {
+        "id": "toga-gs01",
+        "photo": "assets/facility/05.jpg",
+        "name": "GT SCIEN TOGA-GS01",
+        "type": {
+          "ko": "밀폐형 시약장",
+          "en": "Completely sealed reagent cabinet"
+        },
+        "source": "https://sites.google.com/view/drseungtaeoh/facility/gt-scien-toga-gs01",
+        "features": [
+          {
+            "ko": "자외선 차단 폴리카보네이트 창",
+            "en": "UV-blocking polycarbonate windows"
+          },
+          {
+            "ko": "사용이 편리한 긴 손잡이",
+            "en": "Long handle for user convenience"
+          },
+          {
+            "ko": "시약 낙하 방지 바와 높이 조절식 슬라이딩 선반",
+            "en": "Drop-prevention bar and sliding height-adjustable shelves"
+          },
+          {
+            "ko": "이동이 자유로운 캐스터",
+            "en": "Free-moving casters"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "외부 크기",
+              "en": "External size"
+            },
+            "value": "W 800 × D 540 × H 1950 mm"
+          },
+          {
+            "label": {
+              "ko": "내부 크기",
+              "en": "Internal size"
+            },
+            "value": "W 690 × D 500 × H 1580 mm"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "150 kg"
+          },
+          {
+            "label": {
+              "ko": "수납 용량",
+              "en": "Capacity"
+            },
+            "value": {
+              "ko": "1 L 병 120개",
+              "en": "120 bottles of 1 L"
+            }
+          },
+          {
+            "label": {
+              "ko": "조작부",
+              "en": "Control panel"
+            },
+            "value": {
+              "ko": "디스플레이",
+              "en": "Display"
+            }
+          },
+          {
+            "label": {
+              "ko": "필터 교체 주기(권장)",
+              "en": "Filter replacement (recommended)"
+            },
+            "value": {
+              "ko": "1년 (폐기물 종류·양·농도에 따라 다름)",
+              "en": "1 year (depends on type, quantity and concentration of waste)"
+            }
+          },
+          {
+            "label": {
+              "ko": "소음",
+              "en": "Noise level"
+            },
+            "value": "< 50 dB"
+          },
+          {
+            "label": {
+              "ko": "전원 / 소비전력",
+              "en": "Power / consumption"
+            },
+            "value": "220 V, 50/60 Hz / 20 W"
+          },
+          {
+            "label": {
+              "ko": "선반",
+              "en": "Shelves"
+            },
+            "value": {
+              "ko": "5단",
+              "en": "5 shelves"
+            }
+          }
+        ],
+        "basis": "lab"
+      },
+      {
+        "id": "kwgl-125b",
+        "photo": "assets/facility/06.jpg",
+        "name": "Bio Konvision KWGL-125B",
+        "type": {
+          "ko": "강제순환 건조 오븐",
+          "en": "Forced-convection drying oven"
+        },
+        "source": "https://sites.google.com/view/drseungtaeoh/facility/bio-konvision-kwgl-125b",
+        "features": [
+          {
+            "ko": "2024년형 최신 디스플레이",
+            "en": "Latest display (2024 model)"
+          },
+          {
+            "ko": "팬 속도 조절 기능",
+            "en": "Fan speed control"
+          },
+          {
+            "ko": "독립 디지털 과열 방지 장치",
+            "en": "Independent digital overheat protection"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "용량",
+              "en": "Volume"
+            },
+            "value": "125 L"
+          },
+          {
+            "label": {
+              "ko": "전원",
+              "en": "Power"
+            },
+            "value": "AC 220 V, 2.3 kW"
+          },
+          {
+            "label": {
+              "ko": "온도 범위",
+              "en": "Temperature range"
+            },
+            "value": {
+              "ko": "실온+10 – 220 ℃",
+              "en": "RT+10 – 220 ℃"
+            }
+          },
+          {
+            "label": {
+              "ko": "팬 속도",
+              "en": "Fan speed"
+            },
+            "value": {
+              "ko": "3단 (강·중·약)",
+              "en": "3 speeds (high, medium, low)"
+            }
+          }
+        ],
+        "basis": "lab"
+      },
+      {
+        "id": "fume-hood",
+        "photo": "assets/facility/07.jpg",
+        "name": "Fume Hood",
+        "type": {
+          "ko": "흄 후드",
+          "en": "Fume hood"
+        }
+      },
+      {
+        "id": "kvo-24b",
+        "photo": "assets/facility/08.jpg",
+        "name": "KVO-24B",
+        "type": {
+          "ko": "진공 건조 오븐",
+          "en": "Vacuum drying oven"
+        },
+        "basis": "reseller",
+        "source": "https://used.biokonvision.co.kr/product/detail.html?product_no=26279&cate_no=96&display_group=1",
+        "features": [
+          {
+            "ko": "감압 상태에서 시료 건조",
+            "en": "Drying of samples under reduced pressure"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "용량",
+              "en": "Volume"
+            },
+            "value": {
+              "ko": "약 24 L",
+              "en": "approx. 24 L"
+            }
+          },
+          {
+            "label": {
+              "ko": "온도 범위",
+              "en": "Temperature range"
+            },
+            "value": {
+              "ko": "실온+10 – 250 ℃",
+              "en": "RT+10 – 250 ℃"
+            }
+          },
+          {
+            "label": {
+              "ko": "진공도",
+              "en": "Vacuum level"
+            },
+            "value": {
+              "ko": "133 Pa 미만",
+              "en": "below 133 Pa"
+            }
+          },
+          {
+            "label": {
+              "ko": "내부 크기 (W×D×H)",
+              "en": "Internal size (W×D×H)"
+            },
+            "value": "290 × 280 × 265 mm"
+          },
+          {
+            "label": {
+              "ko": "외부 크기 (W×D×H)",
+              "en": "External size (W×D×H)"
+            },
+            "value": "460 × 490 × 605 mm"
+          },
+          {
+            "label": {
+              "ko": "전원",
+              "en": "Power"
+            },
+            "value": "AC 220 V, 60 Hz, 0.8 kW"
+          }
+        ]
+      }
     ]
   },
   {
+    "key": "analysis",
     "title": {
       "ko": "분석 장비",
-      "en": "Analysis equipments"
+      "en": "Analysis"
     },
-    "photos": [
-      "assets/facility/09.jpg",
-      "assets/facility/10.jpg",
-      "assets/facility/11.jpg",
-      "assets/facility/12.jpg",
-      "assets/facility/13.jpg",
-      "assets/facility/14.jpg",
-      "assets/facility/15.jpg"
+    "items": [
+      {
+        "id": "ni-9213",
+        "photo": "assets/facility/09.jpg",
+        "name": "NI-9213",
+        "type": {
+          "ko": "열전대 입력 모듈",
+          "en": "Thermocouple input module"
+        },
+        "basis": "maker",
+        "source": "https://www.ni.com/en/shop/hardware/temperature/model-ni-9213",
+        "features": [
+          {
+            "ko": "열전대 단선 감지",
+            "en": "Open-thermocouple detection"
+          },
+          {
+            "ko": "냉접점 보상(CJC)과 자동 영점 채널 내장",
+            "en": "Built-in cold-junction compensation and autozero channels"
+          },
+          {
+            "ko": "50/60 Hz 노이즈 제거",
+            "en": "50/60 Hz noise rejection"
+          },
+          {
+            "ko": "J, K, T, E, N, B, R, S형 열전대 지원",
+            "en": "Supports J, K, T, E, N, B, R, S thermocouples"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "채널 수",
+              "en": "Channels"
+            },
+            "value": "16"
+          },
+          {
+            "label": {
+              "ko": "분해능",
+              "en": "Resolution"
+            },
+            "value": "24-bit"
+          },
+          {
+            "label": {
+              "ko": "입력 범위",
+              "en": "Input range"
+            },
+            "value": "±78.125 mV"
+          },
+          {
+            "label": {
+              "ko": "샘플링 속도 (전체)",
+              "en": "Sample rate (aggregate)"
+            },
+            "value": {
+              "ko": "75 S/s (고속), 1 S/s (고분해능)",
+              "en": "75 S/s (high-speed), 1 S/s (high-resolution)"
+            }
+          },
+          {
+            "label": {
+              "ko": "감도",
+              "en": "Sensitivity"
+            },
+            "value": {
+              "ko": "0.02 ℃ 미만 (고분해능, J/K/T/E/N형)",
+              "en": "< 0.02 ℃ (high-resolution, J/K/T/E/N)"
+            }
+          },
+          {
+            "label": {
+              "ko": "냉접점 보상 정확도",
+              "en": "CJC accuracy"
+            },
+            "value": {
+              "ko": "0.8 ℃ (대표값), 1.7 ℃ (최대)",
+              "en": "0.8 ℃ typ, 1.7 ℃ max"
+            }
+          },
+          {
+            "label": {
+              "ko": "사용 온도",
+              "en": "Operating temperature"
+            },
+            "value": "−40 – 70 ℃"
+          }
+        ]
+      },
+      {
+        "id": "ni-9174",
+        "photo": "assets/facility/10.jpg",
+        "name": "NI-9174",
+        "type": {
+          "ko": "데이터 수집 장치 (cDAQ)",
+          "en": "cDAQ chassis"
+        },
+        "basis": "maker",
+        "source": "https://www.ni.com/en/shop/hardware/compactdaq-chassis/model-cdaq-9174",
+        "features": [
+          {
+            "ko": "C 시리즈 모듈 장착",
+            "en": "Accepts C Series modules"
+          },
+          {
+            "ko": "32비트 카운터/타이머 4개",
+            "en": "Four 32-bit counters/timers"
+          },
+          {
+            "ko": "모듈 PFI 단자를 통한 디지털 트리거",
+            "en": "Digital triggering through module PFI terminals"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "슬롯 수",
+              "en": "Slots"
+            },
+            "value": "4"
+          },
+          {
+            "label": {
+              "ko": "인터페이스",
+              "en": "Interface"
+            },
+            "value": "USB 2.0 Hi-Speed"
+          },
+          {
+            "label": {
+              "ko": "타이밍 정확도",
+              "en": "Timing accuracy"
+            },
+            "value": {
+              "ko": "샘플링 속도의 50 ppm",
+              "en": "50 ppm of sample rate"
+            }
+          },
+          {
+            "label": {
+              "ko": "타이밍 분해능",
+              "en": "Timing resolution"
+            },
+            "value": "12.5 ns"
+          },
+          {
+            "label": {
+              "ko": "입력 전원",
+              "en": "Power input"
+            },
+            "value": {
+              "ko": "9 – 30 V, 최대 15 W",
+              "en": "9 – 30 V, 15 W max"
+            }
+          },
+          {
+            "label": {
+              "ko": "크기",
+              "en": "Dimensions"
+            },
+            "value": "159.5 × 88.1 × 58.9 mm"
+          },
+          {
+            "label": {
+              "ko": "무게 (모듈 제외)",
+              "en": "Weight (unloaded)"
+            },
+            "value": {
+              "ko": "약 574 g",
+              "en": "approx. 574 g"
+            }
+          }
+        ]
+      },
+      {
+        "id": "keithley-2400",
+        "photo": "assets/facility/11.jpg",
+        "name": "Keithley 2400",
+        "type": {
+          "ko": "소스미터",
+          "en": "Source meter"
+        },
+        "basis": "maker",
+        "source": "https://xdevs.com/doc/Keithley/2400/SPEC-2400%20%28LV%20and%20C%29%28L%20-%20May%202013%29.pdf",
+        "features": [
+          {
+            "ko": "4상한 전원 공급·흡수",
+            "en": "Four-quadrant source and sink"
+          },
+          {
+            "ko": "전압·전류 공급 및 측정, 저항 측정",
+            "en": "Sources and measures voltage and current; measures resistance"
+          },
+          {
+            "ko": "6선식 저항 측정",
+            "en": "6-wire ohms measurement"
+          },
+          {
+            "ko": "GPIB·RS-232 통신",
+            "en": "GPIB and RS-232 interfaces"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "최대 출력",
+              "en": "Max power"
+            },
+            "value": "22 W"
+          },
+          {
+            "label": {
+              "ko": "출력 범위",
+              "en": "Source limits"
+            },
+            "value": "±21 V @ ±1.05 A, ±210 V @ ±105 mA"
+          },
+          {
+            "label": {
+              "ko": "기본 정확도",
+              "en": "Basic accuracy"
+            },
+            "value": "0.012 %"
+          },
+          {
+            "label": {
+              "ko": "표시 자릿수",
+              "en": "Resolution"
+            },
+            "value": {
+              "ko": "5½ 자리",
+              "en": "5½ digits"
+            }
+          },
+          {
+            "label": {
+              "ko": "데이터 버퍼",
+              "en": "Reading buffer"
+            },
+            "value": {
+              "ko": "5,000개",
+              "en": "5,000 readings"
+            }
+          },
+          {
+            "label": {
+              "ko": "전원",
+              "en": "Power supply"
+            },
+            "value": "100 – 240 V, 50–60 Hz"
+          },
+          {
+            "label": {
+              "ko": "크기 (H×W×D)",
+              "en": "Dimensions (H×W×D)"
+            },
+            "value": "89 × 213 × 370 mm"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "3.21 kg"
+          }
+        ]
+      },
+      {
+        "id": "tcm-100gv",
+        "photo": "assets/facility/12.jpg",
+        "name": "TCM-100GV",
+        "type": {
+          "ko": "열전도도 측정기",
+          "en": "Thermal conductivity meter"
+        },
+        "basis": "reseller",
+        "source": "https://nanotechnologysolutions.com.au/instruments/seo-tcm-100gv/",
+        "features": [
+          {
+            "ko": "ASTM D5470 방식의 두께 방향 열전도도·열저항 측정",
+            "en": "Through-plane conductivity and thermal resistance (ASTM D5470)"
+          },
+          {
+            "ko": "펠티어 냉각 내장 (외부 순환기 불필요)",
+            "en": "Built-in Peltier cooling (no external circulator)"
+          },
+          {
+            "ko": "시편 간격·압력 자동 제어",
+            "en": "Automatic gap and pressure control"
+          },
+          {
+            "ko": "USB 연결 PC 제어",
+            "en": "PC control via USB"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "열전도도 측정 범위",
+              "en": "Conductivity range"
+            },
+            "value": "0.1 – 80 W/m·K"
+          },
+          {
+            "label": {
+              "ko": "측정 온도",
+              "en": "Temperature"
+            },
+            "value": "40 – 100 ℃"
+          },
+          {
+            "label": {
+              "ko": "온도 분해능",
+              "en": "Temperature resolution"
+            },
+            "value": "±0.01 ℃"
+          },
+          {
+            "label": {
+              "ko": "시편 두께",
+              "en": "Sample thickness"
+            },
+            "value": "0.01 – 10 mm"
+          },
+          {
+            "label": {
+              "ko": "시편 크기",
+              "en": "Sample size"
+            },
+            "value": {
+              "ko": "지름 25 mm 원형 (사각형 선택)",
+              "en": "25 mm circle (square optional)"
+            }
+          },
+          {
+            "label": {
+              "ko": "가압 범위",
+              "en": "Pressure"
+            },
+            "value": "10 – 500 psi"
+          },
+          {
+            "label": {
+              "ko": "전원",
+              "en": "Power"
+            },
+            "value": "110/220 V, 50/60 Hz, 100 W"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "30 kg"
+          }
+        ]
+      },
+      {
+        "id": "veo-e-310l",
+        "photo": "assets/facility/13.jpg",
+        "name": "PHANTOM VEO E-310L",
+        "type": {
+          "ko": "초고속 카메라",
+          "en": "High-speed camera"
+        },
+        "basis": "maker",
+        "source": "https://w-technika.cz/cdn/shop/files/veo-e20340l.pdf",
+        "features": [
+          {
+            "ko": "글로벌 셔터 CMOS 센서",
+            "en": "Global-shutter CMOS sensor"
+          },
+          {
+            "ko": "영상 기반 자동 트리거",
+            "en": "Image-based auto trigger"
+          },
+          {
+            "ko": "PIV용 셔터 오프 모드",
+            "en": "Shutter-off mode for PIV"
+          },
+          {
+            "ko": "HDMI·3G HD-SDI 모니터 출력",
+            "en": "HDMI and 3G HD-SDI monitoring"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "해상도",
+              "en": "Resolution"
+            },
+            "value": "1280 × 800"
+          },
+          {
+            "label": {
+              "ko": "픽셀 크기",
+              "en": "Pixel size"
+            },
+            "value": "20 µm"
+          },
+          {
+            "label": {
+              "ko": "비트 심도",
+              "en": "Bit depth"
+            },
+            "value": "12-bit"
+          },
+          {
+            "label": {
+              "ko": "최대 속도 (전체 해상도)",
+              "en": "Max speed (full resolution)"
+            },
+            "value": "3,200 fps"
+          },
+          {
+            "label": {
+              "ko": "최대 속도 (64 × 8)",
+              "en": "Max speed (64 × 8)"
+            },
+            "value": "650,000 fps"
+          },
+          {
+            "label": {
+              "ko": "최소 노출 시간",
+              "en": "Min exposure"
+            },
+            "value": "1 µs"
+          },
+          {
+            "label": {
+              "ko": "크기",
+              "en": "Dimensions"
+            },
+            "value": "127 × 127 × 108 mm"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "1.8 kg"
+          }
+        ]
+      },
+      {
+        "id": "a7900cu201e",
+        "photo": "assets/facility/14.jpg",
+        "name": "iRAYPLE A7900CU201E",
+        "type": {
+          "ko": "CMOS 카메라",
+          "en": "CMOS camera"
+        },
+        "basis": "reseller",
+        "source": "https://www.1win.com.tw/product/a7900cu201e",
+        "features": [
+          {
+            "ko": "글로벌 셔터 컬러 CMOS",
+            "en": "Global-shutter color CMOS"
+          },
+          {
+            "ko": "C 마운트",
+            "en": "C-mount"
+          },
+          {
+            "ko": "USB 3.0 인터페이스",
+            "en": "USB 3.0 interface"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "센서",
+              "en": "Sensor"
+            },
+            "value": "Sony IMX267, 1\""
+          },
+          {
+            "label": {
+              "ko": "해상도",
+              "en": "Resolution"
+            },
+            "value": "4096 × 2160"
+          },
+          {
+            "label": {
+              "ko": "픽셀 크기",
+              "en": "Pixel size"
+            },
+            "value": "3.45 µm"
+          },
+          {
+            "label": {
+              "ko": "프레임 속도",
+              "en": "Frame rate"
+            },
+            "value": "32 fps"
+          },
+          {
+            "label": {
+              "ko": "비트 심도",
+              "en": "Bit depth"
+            },
+            "value": "12-bit"
+          },
+          {
+            "label": {
+              "ko": "크기 (마운트 제외)",
+              "en": "Dimensions (without mount)"
+            },
+            "value": "29 × 44 × 58 mm"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "91 g"
+          }
+        ]
+      },
+      {
+        "id": "samyang-100",
+        "photo": "assets/facility/15.jpg",
+        "name": "SAMYANG 100 mm F2.8",
+        "type": {
+          "ko": "망원 매크로 렌즈",
+          "en": "Telephoto macro lens"
+        },
+        "basis": "maker",
+        "source": "https://lksamyang.com/en/product/product-view.php?seq=331",
+        "features": [
+          {
+            "ko": "1:1 등배 접사",
+            "en": "1:1 magnification"
+          },
+          {
+            "ko": "풀프레임 대응",
+            "en": "Full-frame coverage"
+          },
+          {
+            "ko": "수동 초점",
+            "en": "Manual focus"
+          },
+          {
+            "ko": "탈착식 꽃잎형 후드",
+            "en": "Detachable petal hood"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "초점 거리",
+              "en": "Focal length"
+            },
+            "value": "100 mm"
+          },
+          {
+            "label": {
+              "ko": "조리개 범위",
+              "en": "Aperture"
+            },
+            "value": "F2.8 – F32"
+          },
+          {
+            "label": {
+              "ko": "렌즈 구성",
+              "en": "Optical design"
+            },
+            "value": {
+              "ko": "12군 15매",
+              "en": "15 elements in 12 groups"
+            }
+          },
+          {
+            "label": {
+              "ko": "최단 촬영 거리",
+              "en": "Minimum focus distance"
+            },
+            "value": "0.30 m"
+          },
+          {
+            "label": {
+              "ko": "조리개 날",
+              "en": "Aperture blades"
+            },
+            "value": {
+              "ko": "9매",
+              "en": "9"
+            }
+          },
+          {
+            "label": {
+              "ko": "필터 지름",
+              "en": "Filter size"
+            },
+            "value": "67 mm"
+          },
+          {
+            "label": {
+              "ko": "화각 (풀프레임)",
+              "en": "Angle of view (full frame)"
+            },
+            "value": "24.8°"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": {
+              "ko": "705 – 770 g (마운트에 따라)",
+              "en": "705 – 770 g (mount dependent)"
+            }
+          }
+        ]
+      }
     ]
   },
   {
+    "key": "other",
     "title": {
       "ko": "기타 장비",
-      "en": "Other equipments"
+      "en": "Others"
     },
-    "photos": [
-      "assets/facility/16.jpg",
-      "assets/facility/17.jpg",
-      "assets/facility/18.jpg",
-      "assets/facility/19.jpg",
-      "assets/facility/20.jpg",
-      "assets/facility/21.jpg",
-      "assets/facility/22.jpg"
+    "items": [
+      {
+        "id": "hg-007",
+        "photo": "assets/facility/16.jpg",
+        "name": "HG 007",
+        "type": {
+          "ko": "국소배기장치",
+          "en": "Local exhaust system"
+        }
+      },
+      {
+        "id": "mp1505d",
+        "photo": "assets/facility/17.jpg",
+        "name": "MAISHENG MP1505D",
+        "type": {
+          "ko": "직류 전원공급기",
+          "en": "DC power supply"
+        },
+        "source": "https://sites.google.com/view/drseungtaeoh/facility/mp150d",
+        "features": [
+          {
+            "ko": "고정밀 4자리 디지털 표시",
+            "en": "High-precision 4-digit digital display"
+          },
+          {
+            "ko": "넓은 조절 범위",
+            "en": "Wide adjustable range"
+          },
+          {
+            "ko": "고출력",
+            "en": "High power output"
+          },
+          {
+            "ko": "미세 조정 기능",
+            "en": "Fine-tuning capability"
+          },
+          {
+            "ko": "보호 기능 내장",
+            "en": "Built-in protection features"
+          },
+          {
+            "ko": "10 A 대전류 출력 케이블 포함",
+            "en": "Includes 10 A high-current output cable"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "크기",
+              "en": "Dimensions"
+            },
+            "value": "280 × 200 × 160 mm"
+          },
+          {
+            "label": {
+              "ko": "입력 전압",
+              "en": "Input voltage"
+            },
+            "value": "220 V"
+          },
+          {
+            "label": {
+              "ko": "전압 조절 범위",
+              "en": "Voltage range"
+            },
+            "value": "0 – 150.0 V"
+          },
+          {
+            "label": {
+              "ko": "전류 조절 범위",
+              "en": "Current range"
+            },
+            "value": "0 – 5.000 A"
+          },
+          {
+            "label": {
+              "ko": "출력",
+              "en": "Output power"
+            },
+            "value": "750 W"
+          }
+        ],
+        "basis": "lab"
+      },
+      {
+        "id": "rw-0525g",
+        "photo": "assets/facility/18.jpg",
+        "name": "JeioTech RW-0525G",
+        "type": {
+          "ko": "냉각 순환 수조",
+          "en": "Refrigerated circulating bath"
+        },
+        "source": "https://sites.google.com/view/drseungtaeoh/facility/jeiotech-rw-0525g",
+        "features": [
+          {
+            "ko": "PID 제어로 정밀한 온도 조절",
+            "en": "Precise temperature control by PID"
+          },
+          {
+            "ko": "내부·외부 순환 가능",
+            "en": "Internal and external circulation"
+          },
+          {
+            "ko": "5단 펌프 제어로 다양한 용도에 적합",
+            "en": "5-stage pump control for various applications"
+          },
+          {
+            "ko": "흡입 펌프(옵션) 장착 시 순환 능력 향상",
+            "en": "More powerful circulation with optional suction pump"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "수조 용량",
+              "en": "Bath volume"
+            },
+            "value": "5 L"
+          },
+          {
+            "label": {
+              "ko": "사용 온도 범위",
+              "en": "Working temperature"
+            },
+            "value": "−25 – 150 ℃"
+          },
+          {
+            "label": {
+              "ko": "온도 안정성 (−10 ℃)",
+              "en": "Stability at −10 ℃"
+            },
+            "value": "±0.05 ℃"
+          },
+          {
+            "label": {
+              "ko": "냉각 능력 (20 / 0 / −20 ℃)",
+              "en": "Cooling capacity (20 / 0 / −20 ℃)"
+            },
+            "value": "320 / 230 / 30 W"
+          },
+          {
+            "label": {
+              "ko": "냉동기 / 냉매",
+              "en": "Refrigeration unit / refrigerant"
+            },
+            "value": "1/3 HP / R-507"
+          },
+          {
+            "label": {
+              "ko": "최대 유량 / 흡입 유량",
+              "en": "Max flow / suction flow"
+            },
+            "value": {
+              "ko": "28 / 10 L/min (옵션)",
+              "en": "28 / 10 L/min (option)"
+            }
+          },
+          {
+            "label": {
+              "ko": "최대 압력",
+              "en": "Max pressure"
+            },
+            "value": "0.4 bar (5.9 psi)"
+          },
+          {
+            "label": {
+              "ko": "수조 개구부 / 깊이",
+              "en": "Bath opening / depth"
+            },
+            "value": "150 × 99 mm / 160 mm"
+          },
+          {
+            "label": {
+              "ko": "외형 (W×D×H)",
+              "en": "Overall (W×D×H)"
+            },
+            "value": "302 × 438 × 690 mm"
+          },
+          {
+            "label": {
+              "ko": "순중량",
+              "en": "Net weight"
+            },
+            "value": "37 kg"
+          },
+          {
+            "label": {
+              "ko": "전기 사양",
+              "en": "Electrical"
+            },
+            "value": "220 V / 60 Hz, 6.8 A"
+          }
+        ],
+        "basis": "lab"
+      },
+      {
+        "id": "rocker-400",
+        "photo": "assets/facility/19.jpg",
+        "name": "ROCKER 400",
+        "type": {
+          "ko": "진공 펌프",
+          "en": "Vacuum pump"
+        },
+        "basis": "reseller",
+        "source": "https://www.interlab.co.nz/product/rocker-400-oil-free-vacuum-pump/",
+        "features": [
+          {
+            "ko": "오일을 쓰지 않는 방식 (오일 미스트 없음)",
+            "en": "Oil-free (no oil mist)"
+          },
+          {
+            "ko": "액체 유입 방지 장치",
+            "en": "Protection against liquid ingress"
+          },
+          {
+            "ko": "진공 게이지와 압력 조절기",
+            "en": "Vacuum gauge and regulator"
+          },
+          {
+            "ko": "과열 보호",
+            "en": "Thermal protection"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "최대 진공 (절대압)",
+              "en": "Ultimate vacuum (abs.)"
+            },
+            "value": "99 mbar"
+          },
+          {
+            "label": {
+              "ko": "최대 유량",
+              "en": "Max flow rate"
+            },
+            "value": "37 L/min (60 Hz), 34 L/min (50 Hz)"
+          },
+          {
+            "label": {
+              "ko": "모터",
+              "en": "Motor"
+            },
+            "value": "1/6 HP"
+          },
+          {
+            "label": {
+              "ko": "소음",
+              "en": "Noise level"
+            },
+            "value": "52 dB"
+          },
+          {
+            "label": {
+              "ko": "호스 연결 (내경)",
+              "en": "Hose barb (ID)"
+            },
+            "value": "8 mm"
+          },
+          {
+            "label": {
+              "ko": "크기 (L×W×H)",
+              "en": "Dimensions (L×W×H)"
+            },
+            "value": "310 × 140 × 200 mm"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "5.2 kg"
+          }
+        ]
+      },
+      {
+        "id": "doa-p704-ac",
+        "photo": "assets/facility/20.jpg",
+        "name": "GAST DOA-P704-AC",
+        "type": {
+          "ko": "진공 펌프",
+          "en": "Vacuum pump"
+        },
+        "source": "https://sites.google.com/view/drseungtaeoh/facility/doa-p704-ac",
+        "features": [
+          {
+            "ko": "무급유 다이어프램 방식",
+            "en": "Oil-less diaphragm design"
+          },
+          {
+            "ko": "진공·가압 겸용",
+            "en": "Dual vacuum and pressure"
+          },
+          {
+            "ko": "중간 수준의 유량",
+            "en": "Moderate flow rate"
+          },
+          {
+            "ko": "저소음·저진동",
+            "en": "Quiet, low-vibration operation"
+          },
+          {
+            "ko": "작고 가벼움",
+            "en": "Compact and lightweight"
+          },
+          {
+            "ko": "열 보호 기능을 갖춘 팬 냉각식 셰이딩 코일 모터",
+            "en": "Fan-cooled shaded-pole motor with thermal protection"
+          },
+          {
+            "ko": "100 % 연속 운전",
+            "en": "Continuous-duty rating (100 %)"
+          },
+          {
+            "ko": "간편한 유지보수",
+            "en": "Easy field maintenance"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "유량",
+              "en": "Flow rate"
+            },
+            "value": {
+              "ko": "약 1.1 CFM (31 L/min)",
+              "en": "~1.1 CFM (31 L/min)"
+            }
+          },
+          {
+            "label": {
+              "ko": "최대 압력",
+              "en": "Max pressure"
+            },
+            "value": "60 psi (4.14 bar)"
+          },
+          {
+            "label": {
+              "ko": "최대 진공",
+              "en": "Max vacuum"
+            },
+            "value": "25.5 inHg (863 mbar)"
+          },
+          {
+            "label": {
+              "ko": "소음",
+              "en": "Noise level"
+            },
+            "value": "68–70 dB"
+          },
+          {
+            "label": {
+              "ko": "전압",
+              "en": "Voltage"
+            },
+            "value": "AC 115 V"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "~14.5 lb (6.6 kg)"
+          },
+          {
+            "label": {
+              "ko": "모터",
+              "en": "Motor"
+            },
+            "value": "1/8 HP, shaded-pole, fan-cooled"
+          },
+          {
+            "label": {
+              "ko": "보호 장치",
+              "en": "Protection"
+            },
+            "value": {
+              "ko": "열 과부하 스위치",
+              "en": "Thermal overload switch"
+            }
+          },
+          {
+            "label": {
+              "ko": "인증",
+              "en": "Certifications"
+            },
+            "value": "cURus, CSA, CE, UL"
+          }
+        ],
+        "basis": "lab"
+      },
+      {
+        "id": "pw-350m",
+        "photo": "assets/facility/21.jpg",
+        "name": "Wilo PW-350M",
+        "type": {
+          "ko": "워터 펌프",
+          "en": "Water pump"
+        },
+        "basis": "maker",
+        "source": "http://m.wilo-pumps.com/data/skin/pet_sweet/catalog_down/catalog_01.pdf",
+        "features": [
+          {
+            "ko": "자흡식 가압·급수 펌프 (비자동형)",
+            "en": "Self-priming booster / water supply pump (non-automatic)"
+          },
+          {
+            "ko": "전폐형 모터",
+            "en": "Totally enclosed motor"
+          },
+          {
+            "ko": "방열핀과 냉각팬",
+            "en": "Finned motor frame with cooling fan"
+          },
+          {
+            "ko": "분해·조립이 쉬운 구조",
+            "en": "Easy to disassemble and reassemble"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "전원",
+              "en": "Power supply"
+            },
+            "value": {
+              "ko": "단상 220 V, 60 Hz",
+              "en": "Single phase 220 V, 60 Hz"
+            }
+          },
+          {
+            "label": {
+              "ko": "출력",
+              "en": "Power"
+            },
+            "value": "350 W"
+          },
+          {
+            "label": {
+              "ko": "전양정",
+              "en": "Total head"
+            },
+            "value": "32 m"
+          },
+          {
+            "label": {
+              "ko": "흡상 / 압상 양정",
+              "en": "Suction / delivery head"
+            },
+            "value": "8 m / 24 m"
+          },
+          {
+            "label": {
+              "ko": "최대 양수량 (흡상 6 m)",
+              "en": "Max flow (6 m suction)"
+            },
+            "value": "28 L/min"
+          },
+          {
+            "label": {
+              "ko": "구경",
+              "en": "Port size"
+            },
+            "value": "25 mm"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": "13 kg"
+          }
+        ]
+      },
+      {
+        "id": "ne-1000",
+        "photo": "assets/facility/22.jpg",
+        "name": "New Era NE-1000",
+        "type": {
+          "ko": "프로그래머블 실린지 펌프",
+          "en": "Programmable syringe pump"
+        },
+        "source": "https://sites.google.com/view/drseungtaeoh/facility/ne-1000",
+        "features": [
+          {
+            "ko": "완전 프로그래밍·자동화 가능",
+            "en": "Fully programmable, automation capable"
+          },
+          {
+            "ko": "단독 또는 컴퓨터 연동 운전",
+            "en": "Stand-alone or computer operation"
+          },
+          {
+            "ko": "주입과 흡입",
+            "en": "Infusion and withdrawal"
+          },
+          {
+            "ko": "펌핑 속도·토출량 단일 설정",
+            "en": "Single pumping rate and/or dispensing volume"
+          },
+          {
+            "ko": "최대 41단계 펌핑 프로그램 (속도, 토출량, 일시정지, 외부 신호, 부저)",
+            "en": "Up to 41 pumping phases (rate, volume, pause, external signals, buzzer)"
+          },
+          {
+            "ko": "컴퓨터 1대로 펌프 100대까지 제어",
+            "en": "Control up to 100 pumps from one computer"
+          },
+          {
+            "ko": "12 V DC 전원 어댑터 포함",
+            "en": "Includes 12 V DC power supply"
+          },
+          {
+            "ko": "모터 정지 감지",
+            "en": "Motor stall detection"
+          },
+          {
+            "ko": "토출 정확도 ±1 %",
+            "en": "Dispensing accuracy ±1 %"
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "ko": "채널",
+              "en": "Channel"
+            },
+            "value": {
+              "ko": "단일 실린지 (1채널)",
+              "en": "Single syringe (1 channel)"
+            }
+          },
+          {
+            "label": {
+              "ko": "실린지 크기",
+              "en": "Syringe sizes"
+            },
+            "value": {
+              "ko": "1 μL 미만 – 60 mL (장착 140 mL, 구동 120 mL까지)",
+              "en": "< 1 μL – 60 mL (holds up to 140 mL, functional to 120 mL)"
+            }
+          },
+          {
+            "label": {
+              "ko": "유량 범위",
+              "en": "Flow rate"
+            },
+            "value": {
+              "ko": "0.001 μL/h (0.5 μL 실린지) – 2120 mL/h (60 mL 실린지)",
+              "en": "0.001 μL/h (0.5 μL syringe) – 2120 mL/h (60 mL syringe)"
+            }
+          },
+          {
+            "label": {
+              "ko": "정확도 / 재현성",
+              "en": "Accuracy / reproducibility"
+            },
+            "value": "±1 % / ±0.1 %"
+          },
+          {
+            "label": {
+              "ko": "최대 힘 / 압력",
+              "en": "Max force / pressure"
+            },
+            "value": {
+              "ko": "15–35 lbf (속도에 따라) / 30 psi (60 mL 실린지)",
+              "en": "15–35 lbf (speed dependent) / 30 psi (60 mL syringe)"
+            }
+          },
+          {
+            "label": {
+              "ko": "제어",
+              "en": "Control"
+            },
+            "value": {
+              "ko": "키패드, PC (RS-232, TTL I/O)",
+              "en": "Keypad, PC (RS-232, TTL I/O)"
+            }
+          },
+          {
+            "label": {
+              "ko": "네트워크",
+              "en": "Networking"
+            },
+            "value": {
+              "ko": "RS-232로 최대 100대 연결",
+              "en": "Up to 100 pumps via RS-232"
+            }
+          },
+          {
+            "label": {
+              "ko": "크기",
+              "en": "Dimensions"
+            },
+            "value": "229 × 146 × 114 mm"
+          },
+          {
+            "label": {
+              "ko": "무게",
+              "en": "Weight"
+            },
+            "value": {
+              "ko": "약 1.6 kg",
+              "en": "~1.6 kg"
+            }
+          },
+          {
+            "label": {
+              "ko": "전원",
+              "en": "Power supply"
+            },
+            "value": "12 V DC, 750 mA"
+          }
+        ],
+        "basis": "lab"
+      }
     ]
   }
 ]
