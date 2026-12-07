@@ -80,6 +80,9 @@ function layout({ file, title, body, splash = false }) {
         : `<a href="${n.href}"${cur(n)}>${t(n.label)}</a>`
     )
     .join("");
+  // On narrow screens the dropdowns are replaced by a tab row for the current group
+  const group = site.nav.find((n) => (n.sub || []).some((s) => s.href === file));
+  const subTabs = group ? `<nav class="sub-tabs" aria-label="Section">${group.sub.map((s) => `<a href="${s.href}"${s.href === file ? ' aria-current="page"' : ""}>${t(s.label)}</a>`).join("")}</nav>` : "";
   const splashHtml = splash
     ? `<div class="splash" id="splash" aria-label="Start screen">
     <div class="splash-glow" aria-hidden="true"></div>
@@ -109,8 +112,8 @@ ${splashHtml}
 <a class="skip-link" href="#main">${L("본문 바로가기", "Skip to content")}</a>
 <header class="site-header">
   <a class="brand" href="index.html" aria-label="ATEL home"><img class="brand-logo" src="${site.logo}" alt="${esc(site.fullName)} (ATEL) · BK21 FOUR" width="1294" height="215"></a>
-  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">${L("메뉴", "Menu")}</button>
   <nav id="site-nav" class="site-nav" aria-label="Main">${nav}</nav>
+  ${subTabs}
 </header>
 <main id="main">
 ${body}
