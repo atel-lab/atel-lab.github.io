@@ -319,13 +319,27 @@ pages["news.html"] = layout({
 <section class="section-wrap">${accordion(groupBy(sortedNews, yearOf), newsItem, { openCount: 1 })}</section>`
 });
 
+// Lectures: semester accordion > one dropdown per course > file links
+const fileLink = (url, label) => `<a class="file-link" href="${esc(url)}" target="_blank" rel="noopener">${label} <i aria-hidden="true">PDF ↗</i></a>`;
+const lectureRow = (i) => {
+  const body = i.links.length === 0
+    ? `<span class="file-none">${tr(i.title)} <i>${L("자료 없음", "No file")}</i></span>`
+    : i.links.length === 1
+      ? fileLink(i.links[0].url, tr(i.title))
+      : `<span class="file-title">${tr(i.title)}</span><span class="file-chips">${i.links.map((l) => fileLink(l.url, t(l.label))).join("")}</span>`;
+  return `<li>${body}</li>`;
+};
+const courseBlock = (c) => `<details class="course">
+  <summary><h3>${tr(c.name)}</h3><span class="course-count">${c.sections.reduce((n, s) => n + s.items.reduce((m, i) => m + i.links.length, 0), 0)} ${L("개 자료", "files")}</span></summary>
+  <div class="course-body">${c.sections.map((s) => `<section><h4>${t(s.title)}</h4><ul>${s.items.map(lectureRow).join("")}</ul></section>`).join("")}</div>
+</details>`;
 pages["lectures.html"] = layout({
   file: "lectures.html",
   title: "Lectures",
   body: `${pageHero("LECTURES / ATEL", { ko: "강의", en: "Lectures" })}
 <section class="section-wrap">${accordion(
     groupBy(lectures, yearOf),
-    (l) => `<article class="item"><span class="item-no">${tr(l.term)}</span><div class="item-main"><ul class="plain">${l.courses.map((c) => `<li><h3>${tr(c)}</h3></li>`).join("")}</ul></div></article>`,
+    (l) => `<div class="term"><p class="item-no">${tr(l.term)}</p>${l.courses.map(courseBlock).join("")}</div>`,
     { openCount: 1, unit: { ko: "학기", en: "term" } }
   )}</section>`
 });

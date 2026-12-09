@@ -443,3 +443,25 @@ html.lightbox-open { overflow: hidden; }
 .contact-card .contact-row:first-child { border-top: 0; }
 .contact-card { max-width: none; }
 .section-wrap.contact { padding-bottom: 0; }
+
+/* ---------- lectures: course dropdowns and file links ---------- */
+.term { padding: 18px 0 6px; border-top: 1px solid var(--line); }
+.term > .item-no { display: block; margin: 0 0 12px; }
+.course { margin-bottom: 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.course summary { display: flex; align-items: center; gap: 12px; padding: 16px 18px; cursor: pointer; list-style: none; }
+.course summary::-webkit-details-marker { display: none; }
+.course summary h3 { margin: 0; font-size: 17px; }
+.course-count { margin-left: auto; font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.course summary::after { content: ""; width: 8px; height: 8px; margin-top: -4px; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); transition: transform .3s var(--ease); }
+.course[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+.course-body { padding: 0 18px 12px; }
+.course-body h4 { margin: 14px 0 4px; font-size: 13px; color: var(--t); }
+.course-body ul { margin: 0; padding: 0; list-style: none; }
+.course-body li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; border-top: 1px solid var(--line); font-size: 14px; }
+.course-body li > .file-link, .course-body li > .file-none { display: flex; justify-content: space-between; gap: 12px; width: 100%; padding: 11px 0; }
+.course-body li > .file-title { padding: 11px 0; margin-right: auto; }
+.file-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 6px 0; }
+.file-chips .file-link { padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; }
+.file-link i, .file-none i { font-style: normal; font-size: 11px; font-weight: 700; color: var(--muted); white-space: nowrap; }
+.file-link:hover { color: var(--t); }
+.file-none { color: var(--muted); }
