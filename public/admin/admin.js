@@ -45,17 +45,39 @@ async function readJson(name, ref) {
   return JSON.parse(new TextDecoder().decode(bytes));
 }
 const toBase64 = (blob) => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result.split(",")[1]); r.onerror = rej; r.readAsDataURL(blob); });
+// Files uploaded through the editor that this change stops using, and that no other data file uses.
+// Only assets/uploads is ever removed: the photos the site was built with stay.
+const uploadsIn = (data) => new Set(JSON.stringify(data).match(/assets\/uploads\/[^"\\?#]+/g) || []);
+async function unused(name, before, data, ref) {
+  const now = uploadsIn(data);
+  let gone = [...before].filter((p) => !now.has(p));
+  if (!gone.length) return [];
+  for (const f of await gh(`/contents/data?ref=${ref}`)) {
+    const other = f.name.replace(/\.json$/, "");
+    if (other === name || other === f.name) continue;
+    const used = uploadsIn(await readJson(other, ref));
+    gone = gone.filter((p) => !used.has(p));
+  }
+  const found = [];
+  for (const p of gone) {
+    try { await gh(`/contents/public/${p}?ref=${ref}`); found.push(p); } // removing a missing file would fail the commit
+    catch (e) { if (e.status !== 404) throw e; }
+  }
+  return found;
+}
 // Apply `change` to the newest copy of the file, so edits made elsewhere are not overwritten.
 async function commit(name, change, uploads, message) {
   for (let attempt = 0; ; attempt++) {
     const parent = await headSha();
     const data = await readJson(name, parent);
+    const before = uploadsIn(data);
     change(data);
     const tree = [{ path: `data/${name}.json`, mode: "100644", type: "blob", content: JSON.stringify(data, null, 2) + "\n" }];
     for (const u of uploads) {
       const blob = await gh("/git/blobs", { content: await toBase64(u.blob), encoding: "base64" });
       tree.push({ path: "public" + u.path, mode: "100644", type: "blob", sha: blob.sha });
     }
+    for (const p of await unused(name, before, data, parent)) tree.push({ path: "public/" + p, mode: "100644", type: "blob", sha: null });
     const base = (await gh(`/git/commits/${parent}`)).tree.sha;
     const newTree = await gh("/git/trees", { base_tree: base, tree });
     const c = await gh("/git/commits", { message, tree: newTree.sha, parents: [parent] });
@@ -592,7 +614,8 @@ $("#list").addEventListener("click", (e) => {
     form.scrollIntoView({ behavior: "smooth" });
   } else if (b.dataset.del !== undefined) {
     const original = clone(items[b.dataset.del]);
-    if (!confirm(`"${def().row(original).title}" 항목을 삭제할까요?`)) return;
+    if (!confirm(`"${def().row(original).title}" 항목을 삭제할까요?
+관리 화면에서 올린 사진·파일도 함께 지워집니다.`)) return;
     save((data) => { const list = listOf(data); list.splice(indexIn(list, original), 1); }, [], `관리 화면: ${tab} 삭제`, "삭제했습니다. 1~2분 뒤 반영됩니다.");
   } else if (b.dataset.move) {
     const original = clone(items[b.dataset.i]), step = Number(b.dataset.move);
