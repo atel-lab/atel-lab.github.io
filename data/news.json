@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-09",
+    "tag": "news",
+    "title": {
+      "ko": "[시험] 관리 화면 업로드 확인"
+    },
+    "lines": [
+      {
+        "ko": "곧 삭제되는 시험 글입니다."
+      }
+    ],
+    "images": [
+      "/assets/uploads/upload-test.png"
+    ],
+    "links": []
+  },
+  {
     "date": "2026-06-26",
     "tag": "award",
     "title": {
