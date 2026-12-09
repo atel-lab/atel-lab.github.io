@@ -1,10 +1,16 @@
 [
   {
     "year": 2026,
-    "term": "2nd Semester",
+    "term": {
+      "ko": "2학기",
+      "en": "2nd Semester"
+    },
     "courses": [
       {
-        "name": "Heat Transfer (열전달)",
+        "name": {
+          "ko": "열전달",
+          "en": "Heat Transfer"
+        },
         "sections": [
           {
             "title": {
@@ -35,7 +41,9 @@
                 ]
               },
               {
-                "title": "Lecture 2",
+                "title": {
+                  "ko": "Lecture 2"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/6m9wvygd5r6nydgr3jwgn/Heat-transfer_Lecture_Ch.1.pdf?rlkey=w5ikyxtakhg88m5tqh6spg85o&dl=0"
@@ -43,7 +51,9 @@
                 ]
               },
               {
-                "title": "Lecture 3",
+                "title": {
+                  "ko": "Lecture 3"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/vr2r6ufivirjszj4xqikh/Heat-transfer_Lecture_Ch.2_modified.pdf?rlkey=yyida4xzq58e464byccp80zkm&dl=0"
@@ -51,7 +61,9 @@
                 ]
               },
               {
-                "title": "Lecture 4",
+                "title": {
+                  "ko": "Lecture 4"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/asb1nlvvv891168dol78l/Heat-transfer_Lecture_Ch.-3.pdf?rlkey=tl9xcfmhzrezxhc6bavwjq14r&dl=0"
@@ -59,7 +71,9 @@
                 ]
               },
               {
-                "title": "Lecture 5 (Ch. 4)",
+                "title": {
+                  "ko": "Lecture 5 (Ch. 4)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/t0k1bhbt4nn75jbguyjxp/Heat-transfer_Lecture_Ch.4.pdf?rlkey=zbz0s2t9ed677xo79oqr8vuwo&dl=0",
@@ -78,7 +92,9 @@
                 ]
               },
               {
-                "title": "Lecture 6 (Ch. 6)",
+                "title": {
+                  "ko": "Lecture 6 (Ch. 6)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/0ajlcb3eort31t39t9y8p/Heat-transfer_Lecture_Ch.-6_ver2.pdf?rlkey=ni869udez3lqaa0mvyk0qioj8&dl=0",
@@ -97,7 +113,9 @@
                 ]
               },
               {
-                "title": "Lecture 7 (Ch. 7) - External forced convection",
+                "title": {
+                  "ko": "Lecture 7 (Ch. 7) - External forced convection"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/f4gjki7wen269g1nyok56/Heat-transfer_Lecture-7_Ver3_student.pdf?rlkey=hrskjkgujil0tlk0lweyg78en&st=7l7maenh&dl=0"
@@ -116,7 +134,9 @@
                 ]
               },
               {
-                "title": "Lecture 8 (Ch. 8) - Internal forced convection",
+                "title": {
+                  "ko": "Lecture 8 (Ch. 8) - Internal forced convection"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/td0hn4mcvf9gwnxtceudp/Heat-transfer_Lecture-8_Ver2.pdf?rlkey=ogtzkxed4yatil34r2a4kqkwt&st=0jt72d76&dl=0"
@@ -143,7 +163,9 @@
             },
             "items": [
               {
-                "title": "Ch. 1",
+                "title": {
+                  "ko": "Ch. 1"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/go9690e40n6r70bpb21hf/HW-Ch.1_solutions.pdf?rlkey=0kbm4fyu8swg79ztti4mzmn63&dl=0"
@@ -151,7 +173,9 @@
                 ]
               },
               {
-                "title": "Ch. 2",
+                "title": {
+                  "ko": "Ch. 2"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/1fvknqf6qfwcmkc58rp3g/HW-2_solution_.pdf?rlkey=t4aqwcw0a6zh6dyhlvtlf1tcn&dl=0"
@@ -159,7 +183,9 @@
                 ]
               },
               {
-                "title": "Ch. 3",
+                "title": {
+                  "ko": "Ch. 3"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/47ul2rhzv0ss79hjvk58d/HW-3_solution_.pdf?rlkey=llt2kxfolkyc5aufbtahykkz5&dl=0"
@@ -167,7 +193,9 @@
                 ]
               },
               {
-                "title": "Ch. 4",
+                "title": {
+                  "ko": "Ch. 4"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/689m0xekycwgazgryrob6/Practice-Problems-Ch.-4.pdf?rlkey=ztv5k4bsa6n4ojo4ynrznyp8l&st=7sw22fng&dl=0"
@@ -175,7 +203,9 @@
                 ]
               },
               {
-                "title": "Ch. 6",
+                "title": {
+                  "ko": "Ch. 6"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/euxi7icweu7thvxe6wjfv/Practice-Problems-Ch.-6.pdf?rlkey=ku07e0ef1e1jno8suh5jhsc6v&st=w5rlwfbb&dl=0"
@@ -183,7 +213,9 @@
                 ]
               },
               {
-                "title": "Ch. 8",
+                "title": {
+                  "ko": "Ch. 8"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/a4be2zy3g35jm5wy7asr0/Practice-Problems-Ch.-8.pdf?rlkey=r6tigo621awf16cjiy14ktlps&st=xt2z5cgm&dl=0"
@@ -214,7 +246,10 @@
         ]
       },
       {
-        "name": "Thermodynamics II (응용열역학)",
+        "name": {
+          "ko": "응용열역학",
+          "en": "Thermodynamics II"
+        },
         "sections": [
           {
             "title": {
@@ -223,7 +258,9 @@
             },
             "items": [
               {
-                "title": "Lecture 1 (Syllabus)",
+                "title": {
+                  "ko": "Lecture 1 (Syllabus)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/jrpsdwh6izzxhvto50suq/Thermodynamics-II_OT.pdf?rlkey=bv76hd2x7r7580lzumulbcndx&st=f08kgvfl&dl=0"
@@ -231,7 +268,9 @@
                 ]
               },
               {
-                "title": "Lecture 2",
+                "title": {
+                  "ko": "Lecture 2"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/yml8bvrr1fkhm0iqhtw3t/Thermodynamics_Ch1-3_Review_Lecture-2_student.pdf?rlkey=di20f4xrx811u3thy0cqvm2gq&dl=0"
@@ -239,7 +278,9 @@
                 ]
               },
               {
-                "title": "Lecture 3",
+                "title": {
+                  "ko": "Lecture 3"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/ndy4s623tddw94gxgnsuy/Thermodynamics_Ch4-5_Review_Lecture-3.pdf?rlkey=xk7wd3o4vg4z0a4h0fs997o9p&st=z1tk30wd&dl=0"
@@ -247,7 +288,9 @@
                 ]
               },
               {
-                "title": "Lecture 4",
+                "title": {
+                  "ko": "Lecture 4"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/hgpefyp3kha6lhfx5mwwx/Thermodynamics_Ch6_Review_Lecture-4.pdf?rlkey=wu13i8clxjxq3t7qsxj8cyl46&dl=0"
@@ -255,7 +298,9 @@
                 ]
               },
               {
-                "title": "Lecture 5",
+                "title": {
+                  "ko": "Lecture 5"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/btyasfeprmhok9y30sjg6/Thermodynamics_Ch7_Review_Lecture-5.pdf?rlkey=0prg9zf000yxe1y5xi1yifj8i&dl=0"
@@ -263,7 +308,9 @@
                 ]
               },
               {
-                "title": "Lecture 6 (Ch. 8)",
+                "title": {
+                  "ko": "Lecture 6 (Ch. 8)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/ldb45lw908v53tk856b5v/Thermodynamics_Ch8_ver4_student.pdf?rlkey=5ws90keqwhbtlvdye4jdab1hg&dl=0"
@@ -271,7 +318,9 @@
                 ]
               },
               {
-                "title": "Lecture 7 (Ch. 9)",
+                "title": {
+                  "ko": "Lecture 7 (Ch. 9)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/zpwiueq36fbejkgzkjmmr/Thermodynamics_Ch9_Exergy_Student.pdf?rlkey=60mggor81lunueqnbzujpfa3r&dl=0"
@@ -279,7 +328,9 @@
                 ]
               },
               {
-                "title": "Lecture 8 (Ch. 10)",
+                "title": {
+                  "ko": "Lecture 8 (Ch. 10)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/p0n98n5psee3v0sjpbuxe/Thermodynamics_Ch10_-_student.pdf?rlkey=rk8eab4uh7w5o8is43c59gyo0&dl=0"
@@ -287,7 +338,9 @@
                 ]
               },
               {
-                "title": "Lecture 8 (Ch. 10_Ver2)",
+                "title": {
+                  "ko": "Lecture 8 (Ch. 10_Ver2)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/wa3ho1m6ss34zkos60tlj/Thermodynamics_Ch10_-_studnet_ver2.pdf?rlkey=nm37k0d4jj7jl3eivryftexbl&dl=0"
@@ -295,7 +348,9 @@
                 ]
               },
               {
-                "title": "Lecture 9 (Ch. 11)",
+                "title": {
+                  "ko": "Lecture 9 (Ch. 11)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/t36qliiwvq3odolx8prdn/Thermodynamics_Ch11_-_student_ver3.pdf?rlkey=s2unwq1rpqyvjcecf5vil09n4&dl=0"
@@ -303,7 +358,9 @@
                 ]
               },
               {
-                "title": "Lecture 10 (Ch. 12)",
+                "title": {
+                  "ko": "Lecture 10 (Ch. 12)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/9cnjqvcim96bo9g1stq6o/Thermodynamics_Ch12_-_student_ver4.pdf?rlkey=zseyuacv1gc10nqclyqu0owpl&st=7kv0umbr&dl=0"
@@ -319,7 +376,9 @@
             },
             "items": [
               {
-                "title": "Ch.4",
+                "title": {
+                  "ko": "Ch.4"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/4tf50g8ylgljm40wbuozj/Ch.4-Solutions.pdf?rlkey=t2ja5w8ssuhjihdzvjbevmmrc&dl=0"
@@ -327,7 +386,9 @@
                 ]
               },
               {
-                "title": "Ch.5",
+                "title": {
+                  "ko": "Ch.5"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/98rxlgs5bfj33rlh1ila6/Ch.5-Solutions.pdf?rlkey=gsj158x3skng5tibfar2s4lft&dl=0"
@@ -335,7 +396,9 @@
                 ]
               },
               {
-                "title": "Ch.6",
+                "title": {
+                  "ko": "Ch.6"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/2z8tfzfdgwuyw6fk09psg/Ch.6-Solutions.pdf?rlkey=fzbapqou9rfysp2hujlbw8fbz&dl=0"
@@ -343,7 +406,9 @@
                 ]
               },
               {
-                "title": "Ch.7",
+                "title": {
+                  "ko": "Ch.7"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/t5ph8bweacaoxt8tpcjzl/Ch.7-Solutions.pdf?rlkey=qr163gr701q8tclqm1cyo14n8&dl=0"
@@ -374,7 +439,10 @@
         ]
       },
       {
-        "name": "Statics (정역학)",
+        "name": {
+          "ko": "정역학",
+          "en": "Statics"
+        },
         "sections": [
           {
             "title": {
@@ -383,7 +451,9 @@
             },
             "items": [
               {
-                "title": "Lecture 1 (Syllabus)",
+                "title": {
+                  "ko": "Lecture 1 (Syllabus)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/os008jwcxpo6iu4kaab1s/Statics_Lecture_OT.pdf?rlkey=lzrm6fsvsvo39pj8nxoj43nmk&dl=0"
@@ -391,7 +461,9 @@
                 ]
               },
               {
-                "title": "Lecture 2 (Chapter 1 & Chapter 2)",
+                "title": {
+                  "ko": "Lecture 2 (Chapter 1 & Chapter 2)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/imatkt49ndarsrljlggz8/Statics_Lecture-2.pdf?rlkey=fctz2qarbnp0qugvv9rt0xjse&st=dh43hnbl&dl=0"
@@ -399,7 +471,9 @@
                 ]
               },
               {
-                "title": "Lecture 3 (Chapter 2)",
+                "title": {
+                  "ko": "Lecture 3 (Chapter 2)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/ztkcmo0i85a9yb0hqaatc/Statics_Lecture-3.pdf?rlkey=zfzkp6vzi02xvm11iqthedd1t&st=id0o4xwi&dl=0"
@@ -407,7 +481,9 @@
                 ]
               },
               {
-                "title": "Lecture 4 (Chapter 3)",
+                "title": {
+                  "ko": "Lecture 4 (Chapter 3)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/31wxap2cullh84qf98r5e/Statics_Lecture-4.pdf?rlkey=4ok6a905gqhbxxs5flbouzfsa&st=3rp95k36&dl=0"
@@ -415,7 +491,9 @@
                 ]
               },
               {
-                "title": "Lecture 5 (Chapter 4-Part 1)",
+                "title": {
+                  "ko": "Lecture 5 (Chapter 4-Part 1)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/6tvvdjkl2a4muwd8sq8a7/Statics_Lecture-5_student.pdf?rlkey=reaecwo3b91c3d7binppg0lq4&dl=0"
@@ -423,7 +501,9 @@
                 ]
               },
               {
-                "title": "Lecture 6 (Chapter 4-Part 2)",
+                "title": {
+                  "ko": "Lecture 6 (Chapter 4-Part 2)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/3xa0dsc5qos9sf7jklqx7/Statics_Lecture-6_Ch.-4-2_student.pdf?rlkey=ztzhtesah9t3eoxzftl1y1eoa&dl=0"
@@ -431,7 +511,9 @@
                 ]
               },
               {
-                "title": "Lecture 7 (Chapter 5-Part 1 + Part2)",
+                "title": {
+                  "ko": "Lecture 7 (Chapter 5-Part 1 + Part2)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/ka8z7ydmgic42s9vbu6pb/Statics_Lecture-7.-Ch.5_student_ver2.pdf?rlkey=5ria7p0scvzh23x0tunuyj80v&dl=0"
@@ -439,7 +521,9 @@
                 ]
               },
               {
-                "title": "Lecture 8 (Chapter 6)",
+                "title": {
+                  "ko": "Lecture 8 (Chapter 6)"
+                },
                 "links": [
                   {
                     "url": "https://www.dropbox.com/scl/fi/8nkd2yq6etu8cx1cdgasq/Statics_Lecture-8.pdf?rlkey=nbg6nyul4n8c7813tglhe4k66&dl=0"
@@ -451,7 +535,10 @@
         ]
       },
       {
-        "name": "Capstone Design 2",
+        "name": {
+          "ko": "캡스톤디자인 2",
+          "en": "Capstone Design 2"
+        },
         "sections": [
           {
             "title": {
@@ -460,7 +547,9 @@
             },
             "items": [
               {
-                "title": "Lecture 1 (Syllabus)",
+                "title": {
+                  "ko": "Lecture 1 (Syllabus)"
+                },
                 "links": []
               }
             ]

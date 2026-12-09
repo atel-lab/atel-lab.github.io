@@ -9,111 +9,222 @@
       "en": "Assistant Professor / Ph.D."
     },
     "keywords": [
-      "Interfacial Science",
-      "Wettability",
-      "Nanocomposite",
-      "Renewable Energy",
-      "Heat Transfer"
+      {
+        "ko": "계면 과학",
+        "en": "Interfacial Science"
+      },
+      {
+        "ko": "젖음성",
+        "en": "Wettability"
+      },
+      {
+        "ko": "나노복합체",
+        "en": "Nanocomposite"
+      },
+      {
+        "ko": "신재생에너지",
+        "en": "Renewable Energy"
+      },
+      {
+        "ko": "열전달",
+        "en": "Heat Transfer"
+      }
     ],
     "experience": [
       {
-        "role": "Assistant Professor, Vice-chair, Admissions Officer",
-        "org": "Kongju National University, Department of Mechanical & Automotive Engineering",
-        "period": "Mar. 2024 ~ Present"
+        "role": {
+          "ko": "조교수, 부학부장, 입학사정관",
+          "en": "Assistant Professor, Vice-chair, Admissions Officer"
+        },
+        "org": {
+          "ko": "국립공주대학교 기계자동차공학부",
+          "en": "Kongju National University, Department of Mechanical & Automotive Engineering"
+        },
+        "period": {
+          "ko": "2024.03 ~ 현재",
+          "en": "Mar. 2024 ~ Present"
+        }
       },
       {
-        "role": "국가연구시설장비심의평가단",
-        "org": "국가연구시설장비심의위원회",
-        "period": "Jan. 2025 ~ Present"
+        "role": {
+          "ko": "국가연구시설장비심의평가단",
+          "en": "National Research Facilities and Equipment Review & Evaluation Group"
+        },
+        "org": {
+          "ko": "국가연구시설장비심의위원회",
+          "en": "National Research Facilities and Equipment Review Committee"
+        },
+        "period": {
+          "ko": "2025.01 ~ 현재",
+          "en": "Jan. 2025 ~ Present"
+        }
       },
       {
-        "role": "Postdoctoral Researcher",
-        "org": "University of Illinois at Urbana-Champaign, United States — Mechanical Science and Engineering (Adviser: Prof. Nenad Miljkovic)",
-        "period": "Jul. 2023 ~ Feb. 2024"
+        "role": {
+          "ko": "박사후연구원",
+          "en": "Postdoctoral Researcher"
+        },
+        "org": {
+          "ko": "미국 일리노이 대학교 어바나-섐페인 기계과학공학과 (지도교수: Nenad Miljkovic)",
+          "en": "University of Illinois at Urbana-Champaign, United States — Mechanical Science and Engineering (Adviser: Prof. Nenad Miljkovic)"
+        },
+        "period": {
+          "ko": "2023.07 ~ 2024.02",
+          "en": "Jul. 2023 ~ Feb. 2024"
+        }
       },
       {
-        "role": "Postdoctoral Researcher",
-        "org": "Korea Institute of Industrial Technology (KITECH), South Korea — Carbon Neutral Technology R&D Department",
-        "period": "Sep. 2021 ~ Apr. 2023"
+        "role": {
+          "ko": "박사후연구원",
+          "en": "Postdoctoral Researcher"
+        },
+        "org": {
+          "ko": "한국생산기술연구원(KITECH) 탄소중립기술연구부문",
+          "en": "Korea Institute of Industrial Technology (KITECH), South Korea — Carbon Neutral Technology R&D Department"
+        },
+        "period": {
+          "ko": "2021.09 ~ 2023.04",
+          "en": "Sep. 2021 ~ Apr. 2023"
+        }
       }
     ],
     "education": [
       {
-        "role": "Ph.D. in Mechanical Engineering",
-        "org": "Kyung Hee University, South Korea (Adviser: Prof. Youngsuk Nam, currently at KAIST)",
-        "period": "Mar. 2017 ~ Aug. 2021"
+        "role": {
+          "ko": "기계공학 박사",
+          "en": "Ph.D. in Mechanical Engineering"
+        },
+        "org": {
+          "ko": "경희대학교 (지도교수: 남영석, 현 KAIST)",
+          "en": "Kyung Hee University, South Korea (Adviser: Prof. Youngsuk Nam, currently at KAIST)"
+        },
+        "period": {
+          "ko": "2017.03 ~ 2021.08",
+          "en": "Mar. 2017 ~ Aug. 2021"
+        }
       },
       {
-        "role": "M.S. in Mechanical Engineering",
-        "org": "Kyung Hee University, South Korea (Adviser: Prof. Youngsuk Nam, currently at KAIST)",
-        "period": "Mar. 2015 ~ Feb. 2017"
+        "role": {
+          "ko": "기계공학 석사",
+          "en": "M.S. in Mechanical Engineering"
+        },
+        "org": {
+          "ko": "경희대학교 (지도교수: 남영석, 현 KAIST)",
+          "en": "Kyung Hee University, South Korea (Adviser: Prof. Youngsuk Nam, currently at KAIST)"
+        },
+        "period": {
+          "ko": "2015.03 ~ 2017.02",
+          "en": "Mar. 2015 ~ Feb. 2017"
+        }
       },
       {
-        "role": "B.S. in Mechanical Engineering",
-        "org": "Kyung Hee University, South Korea",
-        "period": "Mar. 2009 ~ Feb. 2015"
+        "role": {
+          "ko": "기계공학 학사",
+          "en": "B.S. in Mechanical Engineering"
+        },
+        "org": {
+          "ko": "경희대학교",
+          "en": "Kyung Hee University, South Korea"
+        },
+        "period": {
+          "ko": "2009.03 ~ 2015.02",
+          "en": "Mar. 2009 ~ Feb. 2015"
+        }
       }
     ],
-    "photo": "assets/people/seungtae-oh.jpg"
+    "photo": "/assets/people/seungtae-oh.jpg"
   },
   "graduate": [
     {
       "name": "Seongjung Lee",
-      "topic": "Liquid metal semiconductor cooling",
+      "topic": {
+        "ko": "액체금속 반도체 냉각",
+        "en": "Liquid metal semiconductor cooling"
+      },
       "email": "leesj123@smail.kongju.ac.kr",
-      "photo": "assets/people/seongjung-lee.jpg"
+      "photo": "/assets/people/seongjung-lee.jpg"
     },
     {
       "name": "Jiwon Song",
-      "topic": "PCM battery cooling",
+      "topic": {
+        "ko": "상변화물질(PCM) 배터리 냉각",
+        "en": "PCM battery cooling"
+      },
       "email": "thdwl0526@smail.kongju.ac.kr",
-      "photo": "assets/people/jiwon-song.jpg"
+      "photo": "/assets/people/jiwon-song.jpg"
     }
   ],
   "undergraduate": [
     {
       "name": "Jeonghwan Lee",
-      "topic": "Pyroelectric + cooling",
+      "topic": {
+        "ko": "초전 효과 + 냉각",
+        "en": "Pyroelectric + cooling"
+      },
       "email": "skdixe@smail.kongju.ac.kr",
-      "photo": "assets/people/jeonghwan-lee.jpg"
+      "photo": "/assets/people/jeonghwan-lee.jpg"
     },
     {
       "name": "Seunghyun Jin",
-      "topic": "Patterned Membrane for gas diffusion layer",
+      "topic": {
+        "ko": "가스확산층용 패턴 멤브레인",
+        "en": "Patterned Membrane for gas diffusion layer"
+      },
       "email": "202101645@smail.kongju.ac.kr",
-      "photo": "assets/people/seunghyun-jin.jpg"
+      "photo": "/assets/people/seunghyun-jin.jpg"
     },
     {
       "name": "Sangho Noh",
-      "topic": "Battery cooling",
+      "topic": {
+        "ko": "배터리 냉각",
+        "en": "Battery cooling"
+      },
       "email": "mosh0531@smail.kongju.ac.kr",
-      "photo": "assets/people/sangho-noh.jpg"
+      "photo": "/assets/people/sangho-noh.jpg"
     },
     {
       "name": "Yucheon Kim",
-      "topic": "Data center cooling",
+      "topic": {
+        "ko": "데이터센터 냉각",
+        "en": "Data center cooling"
+      },
       "email": "kimloke123@smail.kongju.ac.kr",
-      "photo": "assets/people/yucheon-kim.jpg"
+      "photo": "/assets/people/yucheon-kim.jpg"
     },
     {
       "name": "Dongju Noh",
-      "topic": "Data center cooling",
+      "topic": {
+        "ko": "데이터센터 냉각",
+        "en": "Data center cooling"
+      },
       "email": "shehdwn123@gmail.com",
-      "photo": "assets/people/dongju-noh.jpg"
+      "photo": "/assets/people/dongju-noh.jpg"
     },
     {
       "name": "Hyunsung Jo",
-      "topic": "Electro device cooling",
+      "topic": {
+        "ko": "전자소자 냉각",
+        "en": "Electronic device cooling"
+      },
       "email": "hyun050601@smail.kongju.ac.kr",
-      "photo": "assets/people/hyunsung-jo.jpg"
+      "photo": "/assets/people/hyunsung-jo.jpg"
     }
   ],
   "alumni": [
     {
       "name": "Mingjun Kang",
-      "note": "Capstone Design course student",
-      "affiliation": "ROK Army Logistics Command",
-      "position": "Air-Guided Weapon Control System Maintenance Specialist",
+      "note": {
+        "ko": "캡스톤디자인 수강생",
+        "en": "Capstone Design course student"
+      },
+      "affiliation": {
+        "ko": "육군 군수사령부",
+        "en": "ROK Army Logistics Command"
+      },
+      "position": {
+        "ko": "유도무기 통제체계 정비 담당",
+        "en": "Guided Weapon Control System Maintenance Specialist"
+      },
       "email": "minjun2173@naver.com"
     }
   ]

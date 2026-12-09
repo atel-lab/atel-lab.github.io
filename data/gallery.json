@@ -1,72 +1,114 @@
 [
   {
     "date": "2026-04-07",
-    "title": "Lab gathering",
-    "photo": "assets/gallery/2026-04-07.jpg"
+    "title": {
+      "ko": "연구실 모임",
+      "en": "Lab gathering"
+    },
+    "photo": "/assets/gallery/2026-04-07.jpg"
   },
   {
     "date": "2025-10-07",
-    "title": "Lab gathering",
-    "photo": "assets/gallery/2025-10-07.jpg"
+    "title": {
+      "ko": "연구실 모임",
+      "en": "Lab gathering"
+    },
+    "photo": "/assets/gallery/2025-10-07.jpg"
   },
   {
     "date": "2025-06-25",
-    "title": "KIEEME division summer conference",
-    "photo": "assets/gallery/2025-06-25.jpg"
+    "title": {
+      "ko": "KIEEME 부문 하계학술대회",
+      "en": "KIEEME division summer conference"
+    },
+    "photo": "/assets/gallery/2025-06-25.jpg"
   },
   {
     "date": "2025-05-09",
-    "title": "KSME IT convergence division spring conference",
-    "photo": "assets/gallery/2025-05-09.jpg"
+    "title": {
+      "ko": "KSME IT융합부문 춘계학술대회",
+      "en": "KSME IT convergence division spring conference"
+    },
+    "photo": "/assets/gallery/2025-05-09.jpg"
   },
   {
     "date": "2025-04-24",
-    "title": "KSME thermal engineering division spring conference",
-    "photo": "assets/gallery/2025-04-24.jpg"
+    "title": {
+      "ko": "KSME 열공학부문 춘계학술대회",
+      "en": "KSME thermal engineering division spring conference"
+    },
+    "photo": "/assets/gallery/2025-04-24.jpg"
   },
   {
     "date": "2025-04-03",
-    "title": "Lab gathering",
-    "photo": "assets/gallery/2025-04-03.jpg"
+    "title": {
+      "ko": "연구실 모임",
+      "en": "Lab gathering"
+    },
+    "photo": "/assets/gallery/2025-04-03.jpg"
   },
   {
     "date": "2025-02-13",
-    "title": "Exploration Fair for Freshmen",
-    "photo": "assets/gallery/2025-02-13.jpg"
+    "title": {
+      "ko": "신입생 전공탐색 박람회",
+      "en": "Major Exploration Fair for Freshmen"
+    },
+    "photo": "/assets/gallery/2025-02-13.jpg"
   },
   {
     "date": "2025-01-09",
-    "title": "Lab gathering",
-    "photo": "assets/gallery/2025-01-09.jpg"
+    "title": {
+      "ko": "연구실 모임",
+      "en": "Lab gathering"
+    },
+    "photo": "/assets/gallery/2025-01-09.jpg"
   },
   {
     "date": "2024-11-14",
-    "title": "Lab gathering",
-    "photo": "assets/gallery/2024-11-14.jpg"
+    "title": {
+      "ko": "연구실 모임",
+      "en": "Lab gathering"
+    },
+    "photo": "/assets/gallery/2024-11-14.jpg"
   },
   {
     "date": "2024-08-26",
-    "title": "Lab gathering",
-    "photo": "assets/gallery/2024-08-26.jpg"
+    "title": {
+      "ko": "연구실 모임",
+      "en": "Lab gathering"
+    },
+    "photo": "/assets/gallery/2024-08-26.jpg"
   },
   {
     "date": "2024-03-04",
-    "title": "New Faculty Appointment Ceremony with University President",
-    "photo": "assets/gallery/2024-03-04.jpg"
+    "title": {
+      "ko": "신임교원 임용식 (총장과 함께)",
+      "en": "New Faculty Appointment Ceremony with University President"
+    },
+    "photo": "/assets/gallery/2024-03-04.jpg"
   },
   {
     "date": "2024-01-19",
-    "title": "Meeting with my adviser, Prof. Nenad Miljkovic, and Arielle Gamboa at Nenad's office",
-    "photo": "assets/gallery/2024-01-19.jpg"
+    "title": {
+      "ko": "지도교수 Nenad Miljkovic 교수, Arielle Gamboa와 교수 연구실에서 만남",
+      "en": "Meeting with my adviser, Prof. Nenad Miljkovic, and Arielle Gamboa at Nenad's office"
+    },
+    "photo": "/assets/gallery/2024-01-19.jpg"
   },
   {
     "date": "2023-09-22",
-    "title": "Lab gathering at Illinois Grove",
-    "photo": "assets/gallery/2023-09-22.jpg"
+    "title": {
+      "ko": "일리노이 그로브에서의 연구실 모임",
+      "en": "Lab gathering at Illinois Grove"
+    },
+    "photo": "/assets/gallery/2023-09-22.jpg"
   },
   {
     "date": "2023-07-14",
-    "title": "First meeting with my adviser, Prof. Nenad Miljkovic, at Nenad's office",
-    "photo": "assets/gallery/2023-07-14.jpg"
+    "title": {
+      "ko": "지도교수 Nenad Miljkovic 교수 연구실에서의 첫 만남",
+      "en": "First meeting with my adviser, Prof. Nenad Miljkovic, at Nenad's office"
+    },
+    "photo": "/assets/gallery/2023-07-14.jpg"
   }
 ]

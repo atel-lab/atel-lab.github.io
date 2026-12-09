@@ -8,7 +8,7 @@
     "items": [
       {
         "id": "vcx750",
-        "photo": "assets/facility/02.jpg",
+        "photo": "/assets/facility/02.jpg",
         "name": "VCX750",
         "type": {
           "ko": "초음파 분쇄기",
@@ -40,14 +40,18 @@
               "ko": "최대 출력",
               "en": "Max power"
             },
-            "value": "750 W"
+            "value": {
+              "ko": "750 W"
+            }
           },
           {
             "label": {
               "ko": "주파수",
               "en": "Frequency"
             },
-            "value": "20 kHz"
+            "value": {
+              "ko": "20 kHz"
+            }
           },
           {
             "label": {
@@ -74,20 +78,24 @@
               "ko": "표준 프로브",
               "en": "Standard probe"
             },
-            "value": "Ø13 mm, Ti-6Al-4V"
+            "value": {
+              "ko": "Ø13 mm, Ti-6Al-4V"
+            }
           },
           {
             "label": {
               "ko": "본체 크기 (H×W×D)",
               "en": "Generator size (H×W×D)"
             },
-            "value": "235 × 190 × 340 mm"
+            "value": {
+              "ko": "235 × 190 × 340 mm"
+            }
           }
         ]
       },
       {
         "id": "ms-h380pro",
-        "photo": "assets/facility/03.jpg",
+        "photo": "/assets/facility/03.jpg",
         "name": "DLAB MS-H380pro",
         "type": {
           "ko": "디지털 가열 자력 교반기",
@@ -119,62 +127,78 @@
               "ko": "최고 가열 온도",
               "en": "Max temperature"
             },
-            "value": "380 ℃"
+            "value": {
+              "ko": "380 ℃"
+            }
           },
           {
             "label": {
               "ko": "교반 속도",
               "en": "Stirring speed"
             },
-            "value": "200 – 1500 rpm"
+            "value": {
+              "ko": "200 – 1500 rpm"
+            }
           },
           {
             "label": {
               "ko": "최대 교반량 (물)",
               "en": "Max stirring volume (water)"
             },
-            "value": "5 L"
+            "value": {
+              "ko": "5 L"
+            }
           },
           {
             "label": {
               "ko": "상판 크기",
               "en": "Plate size"
             },
-            "value": "140 × 140 mm"
+            "value": {
+              "ko": "140 × 140 mm"
+            }
           },
           {
             "label": {
               "ko": "과열 보호",
               "en": "Over-temperature protection"
             },
-            "value": "420 ℃"
+            "value": {
+              "ko": "420 ℃"
+            }
           },
           {
             "label": {
               "ko": "전원",
               "en": "Power supply"
             },
-            "value": "100–120 / 200–240 V, 50/60 Hz"
+            "value": {
+              "ko": "100–120 / 200–240 V, 50/60 Hz"
+            }
           },
           {
             "label": {
               "ko": "크기",
               "en": "Dimensions"
             },
-            "value": "320 × 180 × 108 mm"
+            "value": {
+              "ko": "320 × 180 × 108 mm"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "2.2 kg"
+            "value": {
+              "ko": "2.2 kg"
+            }
           }
         ]
       },
       {
         "id": "dm0412s",
-        "photo": "assets/facility/04.jpg",
+        "photo": "/assets/facility/04.jpg",
         "name": "DLAB DM0412S",
         "type": {
           "ko": "원심분리기",
@@ -197,21 +221,27 @@
               "ko": "속도 범위",
               "en": "Speed range"
             },
-            "value": "300–5400 rpm (100 rpm)"
+            "value": {
+              "ko": "300–5400 rpm (100 rpm)"
+            }
           },
           {
             "label": {
               "ko": "최대 상대원심력",
               "en": "Max RCF"
             },
-            "value": "2490 × g"
+            "value": {
+              "ko": "2490 × g"
+            }
           },
           {
             "label": {
               "ko": "속도 정확도",
               "en": "Speed accuracy"
             },
-            "value": "±20 rpm"
+            "value": {
+              "ko": "±20 rpm"
+            }
           },
           {
             "label": {
@@ -238,7 +268,9 @@
               "ko": "표시부",
               "en": "Display"
             },
-            "value": "LED"
+            "value": {
+              "ko": "LED"
+            }
           },
           {
             "label": {
@@ -255,28 +287,36 @@
               "ko": "가속 / 감속",
               "en": "Acceleration / deceleration"
             },
-            "value": "40 s / 50 s"
+            "value": {
+              "ko": "40 s / 50 s"
+            }
           },
           {
             "label": {
               "ko": "전원",
               "en": "Power supply"
             },
-            "value": "AC 100 V, 50/60 Hz, 3 A"
+            "value": {
+              "ko": "AC 100 V, 50/60 Hz, 3 A"
+            }
           },
           {
             "label": {
               "ko": "크기 (W×D×H)",
               "en": "Dimensions (W×D×H)"
             },
-            "value": "301 × 354 × 217 mm"
+            "value": {
+              "ko": "301 × 354 × 217 mm"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "6 kg"
+            "value": {
+              "ko": "6 kg"
+            }
           },
           {
             "label": {
@@ -293,7 +333,7 @@
       },
       {
         "id": "toga-gs01",
-        "photo": "assets/facility/05.jpg",
+        "photo": "/assets/facility/05.jpg",
         "name": "GT SCIEN TOGA-GS01",
         "type": {
           "ko": "밀폐형 시약장",
@@ -324,21 +364,27 @@
               "ko": "외부 크기",
               "en": "External size"
             },
-            "value": "W 800 × D 540 × H 1950 mm"
+            "value": {
+              "ko": "W 800 × D 540 × H 1950 mm"
+            }
           },
           {
             "label": {
               "ko": "내부 크기",
               "en": "Internal size"
             },
-            "value": "W 690 × D 500 × H 1580 mm"
+            "value": {
+              "ko": "W 690 × D 500 × H 1580 mm"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "150 kg"
+            "value": {
+              "ko": "150 kg"
+            }
           },
           {
             "label": {
@@ -375,14 +421,18 @@
               "ko": "소음",
               "en": "Noise level"
             },
-            "value": "< 50 dB"
+            "value": {
+              "ko": "< 50 dB"
+            }
           },
           {
             "label": {
               "ko": "전원 / 소비전력",
               "en": "Power / consumption"
             },
-            "value": "220 V, 50/60 Hz / 20 W"
+            "value": {
+              "ko": "220 V, 50/60 Hz / 20 W"
+            }
           },
           {
             "label": {
@@ -399,7 +449,7 @@
       },
       {
         "id": "kwgl-125b",
-        "photo": "assets/facility/06.jpg",
+        "photo": "/assets/facility/06.jpg",
         "name": "Bio Konvision KWGL-125B",
         "type": {
           "ko": "강제순환 건조 오븐",
@@ -426,14 +476,18 @@
               "ko": "용량",
               "en": "Volume"
             },
-            "value": "125 L"
+            "value": {
+              "ko": "125 L"
+            }
           },
           {
             "label": {
               "ko": "전원",
               "en": "Power"
             },
-            "value": "AC 220 V, 2.3 kW"
+            "value": {
+              "ko": "AC 220 V, 2.3 kW"
+            }
           },
           {
             "label": {
@@ -460,7 +514,7 @@
       },
       {
         "id": "fume-hood",
-        "photo": "assets/facility/07.jpg",
+        "photo": "/assets/facility/07.jpg",
         "name": "Fume Hood",
         "type": {
           "ko": "흄 후드",
@@ -469,7 +523,7 @@
       },
       {
         "id": "kvo-24b",
-        "photo": "assets/facility/08.jpg",
+        "photo": "/assets/facility/08.jpg",
         "name": "KVO-24B",
         "type": {
           "ko": "진공 건조 오븐",
@@ -519,21 +573,27 @@
               "ko": "내부 크기 (W×D×H)",
               "en": "Internal size (W×D×H)"
             },
-            "value": "290 × 280 × 265 mm"
+            "value": {
+              "ko": "290 × 280 × 265 mm"
+            }
           },
           {
             "label": {
               "ko": "외부 크기 (W×D×H)",
               "en": "External size (W×D×H)"
             },
-            "value": "460 × 490 × 605 mm"
+            "value": {
+              "ko": "460 × 490 × 605 mm"
+            }
           },
           {
             "label": {
               "ko": "전원",
               "en": "Power"
             },
-            "value": "AC 220 V, 60 Hz, 0.8 kW"
+            "value": {
+              "ko": "AC 220 V, 60 Hz, 0.8 kW"
+            }
           }
         ]
       }
@@ -548,7 +608,7 @@
     "items": [
       {
         "id": "ni-9213",
-        "photo": "assets/facility/09.jpg",
+        "photo": "/assets/facility/09.jpg",
         "name": "NI-9213",
         "type": {
           "ko": "열전대 입력 모듈",
@@ -580,21 +640,27 @@
               "ko": "채널 수",
               "en": "Channels"
             },
-            "value": "16"
+            "value": {
+              "ko": "16"
+            }
           },
           {
             "label": {
               "ko": "분해능",
               "en": "Resolution"
             },
-            "value": "24-bit"
+            "value": {
+              "ko": "24-bit"
+            }
           },
           {
             "label": {
               "ko": "입력 범위",
               "en": "Input range"
             },
-            "value": "±78.125 mV"
+            "value": {
+              "ko": "±78.125 mV"
+            }
           },
           {
             "label": {
@@ -631,13 +697,15 @@
               "ko": "사용 온도",
               "en": "Operating temperature"
             },
-            "value": "−40 – 70 ℃"
+            "value": {
+              "ko": "−40 – 70 ℃"
+            }
           }
         ]
       },
       {
         "id": "ni-9174",
-        "photo": "assets/facility/10.jpg",
+        "photo": "/assets/facility/10.jpg",
         "name": "NI-9174",
         "type": {
           "ko": "데이터 수집 장치 (cDAQ)",
@@ -665,14 +733,18 @@
               "ko": "슬롯 수",
               "en": "Slots"
             },
-            "value": "4"
+            "value": {
+              "ko": "4"
+            }
           },
           {
             "label": {
               "ko": "인터페이스",
               "en": "Interface"
             },
-            "value": "USB 2.0 Hi-Speed"
+            "value": {
+              "ko": "USB 2.0 Hi-Speed"
+            }
           },
           {
             "label": {
@@ -689,7 +761,9 @@
               "ko": "타이밍 분해능",
               "en": "Timing resolution"
             },
-            "value": "12.5 ns"
+            "value": {
+              "ko": "12.5 ns"
+            }
           },
           {
             "label": {
@@ -706,7 +780,9 @@
               "ko": "크기",
               "en": "Dimensions"
             },
-            "value": "159.5 × 88.1 × 58.9 mm"
+            "value": {
+              "ko": "159.5 × 88.1 × 58.9 mm"
+            }
           },
           {
             "label": {
@@ -722,7 +798,7 @@
       },
       {
         "id": "keithley-2400",
-        "photo": "assets/facility/11.jpg",
+        "photo": "/assets/facility/11.jpg",
         "name": "Keithley 2400",
         "type": {
           "ko": "소스미터",
@@ -754,21 +830,27 @@
               "ko": "최대 출력",
               "en": "Max power"
             },
-            "value": "22 W"
+            "value": {
+              "ko": "22 W"
+            }
           },
           {
             "label": {
               "ko": "출력 범위",
               "en": "Source limits"
             },
-            "value": "±21 V @ ±1.05 A, ±210 V @ ±105 mA"
+            "value": {
+              "ko": "±21 V @ ±1.05 A, ±210 V @ ±105 mA"
+            }
           },
           {
             "label": {
               "ko": "기본 정확도",
               "en": "Basic accuracy"
             },
-            "value": "0.012 %"
+            "value": {
+              "ko": "0.012 %"
+            }
           },
           {
             "label": {
@@ -795,27 +877,33 @@
               "ko": "전원",
               "en": "Power supply"
             },
-            "value": "100 – 240 V, 50–60 Hz"
+            "value": {
+              "ko": "100 – 240 V, 50–60 Hz"
+            }
           },
           {
             "label": {
               "ko": "크기 (H×W×D)",
               "en": "Dimensions (H×W×D)"
             },
-            "value": "89 × 213 × 370 mm"
+            "value": {
+              "ko": "89 × 213 × 370 mm"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "3.21 kg"
+            "value": {
+              "ko": "3.21 kg"
+            }
           }
         ]
       },
       {
         "id": "tcm-100gv",
-        "photo": "assets/facility/12.jpg",
+        "photo": "/assets/facility/12.jpg",
         "name": "TCM-100GV",
         "type": {
           "ko": "열전도도 측정기",
@@ -847,28 +935,36 @@
               "ko": "열전도도 측정 범위",
               "en": "Conductivity range"
             },
-            "value": "0.1 – 80 W/m·K"
+            "value": {
+              "ko": "0.1 – 80 W/m·K"
+            }
           },
           {
             "label": {
               "ko": "측정 온도",
               "en": "Temperature"
             },
-            "value": "40 – 100 ℃"
+            "value": {
+              "ko": "40 – 100 ℃"
+            }
           },
           {
             "label": {
               "ko": "온도 분해능",
               "en": "Temperature resolution"
             },
-            "value": "±0.01 ℃"
+            "value": {
+              "ko": "±0.01 ℃"
+            }
           },
           {
             "label": {
               "ko": "시편 두께",
               "en": "Sample thickness"
             },
-            "value": "0.01 – 10 mm"
+            "value": {
+              "ko": "0.01 – 10 mm"
+            }
           },
           {
             "label": {
@@ -885,27 +981,33 @@
               "ko": "가압 범위",
               "en": "Pressure"
             },
-            "value": "10 – 500 psi"
+            "value": {
+              "ko": "10 – 500 psi"
+            }
           },
           {
             "label": {
               "ko": "전원",
               "en": "Power"
             },
-            "value": "110/220 V, 50/60 Hz, 100 W"
+            "value": {
+              "ko": "110/220 V, 50/60 Hz, 100 W"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "30 kg"
+            "value": {
+              "ko": "30 kg"
+            }
           }
         ]
       },
       {
         "id": "veo-e-310l",
-        "photo": "assets/facility/13.jpg",
+        "photo": "/assets/facility/13.jpg",
         "name": "PHANTOM VEO E-310L",
         "type": {
           "ko": "초고속 카메라",
@@ -937,62 +1039,78 @@
               "ko": "해상도",
               "en": "Resolution"
             },
-            "value": "1280 × 800"
+            "value": {
+              "ko": "1280 × 800"
+            }
           },
           {
             "label": {
               "ko": "픽셀 크기",
               "en": "Pixel size"
             },
-            "value": "20 µm"
+            "value": {
+              "ko": "20 µm"
+            }
           },
           {
             "label": {
               "ko": "비트 심도",
               "en": "Bit depth"
             },
-            "value": "12-bit"
+            "value": {
+              "ko": "12-bit"
+            }
           },
           {
             "label": {
               "ko": "최대 속도 (전체 해상도)",
               "en": "Max speed (full resolution)"
             },
-            "value": "3,200 fps"
+            "value": {
+              "ko": "3,200 fps"
+            }
           },
           {
             "label": {
               "ko": "최대 속도 (64 × 8)",
               "en": "Max speed (64 × 8)"
             },
-            "value": "650,000 fps"
+            "value": {
+              "ko": "650,000 fps"
+            }
           },
           {
             "label": {
               "ko": "최소 노출 시간",
               "en": "Min exposure"
             },
-            "value": "1 µs"
+            "value": {
+              "ko": "1 µs"
+            }
           },
           {
             "label": {
               "ko": "크기",
               "en": "Dimensions"
             },
-            "value": "127 × 127 × 108 mm"
+            "value": {
+              "ko": "127 × 127 × 108 mm"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "1.8 kg"
+            "value": {
+              "ko": "1.8 kg"
+            }
           }
         ]
       },
       {
         "id": "a7900cu201e",
-        "photo": "assets/facility/14.jpg",
+        "photo": "/assets/facility/14.jpg",
         "name": "iRAYPLE A7900CU201E",
         "type": {
           "ko": "CMOS 카메라",
@@ -1020,55 +1138,69 @@
               "ko": "센서",
               "en": "Sensor"
             },
-            "value": "Sony IMX267, 1\""
+            "value": {
+              "ko": "Sony IMX267, 1\""
+            }
           },
           {
             "label": {
               "ko": "해상도",
               "en": "Resolution"
             },
-            "value": "4096 × 2160"
+            "value": {
+              "ko": "4096 × 2160"
+            }
           },
           {
             "label": {
               "ko": "픽셀 크기",
               "en": "Pixel size"
             },
-            "value": "3.45 µm"
+            "value": {
+              "ko": "3.45 µm"
+            }
           },
           {
             "label": {
               "ko": "프레임 속도",
               "en": "Frame rate"
             },
-            "value": "32 fps"
+            "value": {
+              "ko": "32 fps"
+            }
           },
           {
             "label": {
               "ko": "비트 심도",
               "en": "Bit depth"
             },
-            "value": "12-bit"
+            "value": {
+              "ko": "12-bit"
+            }
           },
           {
             "label": {
               "ko": "크기 (마운트 제외)",
               "en": "Dimensions (without mount)"
             },
-            "value": "29 × 44 × 58 mm"
+            "value": {
+              "ko": "29 × 44 × 58 mm"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "91 g"
+            "value": {
+              "ko": "91 g"
+            }
           }
         ]
       },
       {
         "id": "samyang-100",
-        "photo": "assets/facility/15.jpg",
+        "photo": "/assets/facility/15.jpg",
         "name": "SAMYANG 100 mm F2.8",
         "type": {
           "ko": "망원 매크로 렌즈",
@@ -1100,14 +1232,18 @@
               "ko": "초점 거리",
               "en": "Focal length"
             },
-            "value": "100 mm"
+            "value": {
+              "ko": "100 mm"
+            }
           },
           {
             "label": {
               "ko": "조리개 범위",
               "en": "Aperture"
             },
-            "value": "F2.8 – F32"
+            "value": {
+              "ko": "F2.8 – F32"
+            }
           },
           {
             "label": {
@@ -1124,7 +1260,9 @@
               "ko": "최단 촬영 거리",
               "en": "Minimum focus distance"
             },
-            "value": "0.30 m"
+            "value": {
+              "ko": "0.30 m"
+            }
           },
           {
             "label": {
@@ -1141,14 +1279,18 @@
               "ko": "필터 지름",
               "en": "Filter size"
             },
-            "value": "67 mm"
+            "value": {
+              "ko": "67 mm"
+            }
           },
           {
             "label": {
               "ko": "화각 (풀프레임)",
               "en": "Angle of view (full frame)"
             },
-            "value": "24.8°"
+            "value": {
+              "ko": "24.8°"
+            }
           },
           {
             "label": {
@@ -1173,7 +1315,7 @@
     "items": [
       {
         "id": "hg-007",
-        "photo": "assets/facility/16.jpg",
+        "photo": "/assets/facility/16.jpg",
         "name": "HG 007",
         "type": {
           "ko": "국소배기장치",
@@ -1182,7 +1324,7 @@
       },
       {
         "id": "mp1505d",
-        "photo": "assets/facility/17.jpg",
+        "photo": "/assets/facility/17.jpg",
         "name": "MAISHENG MP1505D",
         "type": {
           "ko": "직류 전원공급기",
@@ -1221,42 +1363,52 @@
               "ko": "크기",
               "en": "Dimensions"
             },
-            "value": "280 × 200 × 160 mm"
+            "value": {
+              "ko": "280 × 200 × 160 mm"
+            }
           },
           {
             "label": {
               "ko": "입력 전압",
               "en": "Input voltage"
             },
-            "value": "220 V"
+            "value": {
+              "ko": "220 V"
+            }
           },
           {
             "label": {
               "ko": "전압 조절 범위",
               "en": "Voltage range"
             },
-            "value": "0 – 150.0 V"
+            "value": {
+              "ko": "0 – 150.0 V"
+            }
           },
           {
             "label": {
               "ko": "전류 조절 범위",
               "en": "Current range"
             },
-            "value": "0 – 5.000 A"
+            "value": {
+              "ko": "0 – 5.000 A"
+            }
           },
           {
             "label": {
               "ko": "출력",
               "en": "Output power"
             },
-            "value": "750 W"
+            "value": {
+              "ko": "750 W"
+            }
           }
         ],
         "basis": "lab"
       },
       {
         "id": "rw-0525g",
-        "photo": "assets/facility/18.jpg",
+        "photo": "/assets/facility/18.jpg",
         "name": "JeioTech RW-0525G",
         "type": {
           "ko": "냉각 순환 수조",
@@ -1287,35 +1439,45 @@
               "ko": "수조 용량",
               "en": "Bath volume"
             },
-            "value": "5 L"
+            "value": {
+              "ko": "5 L"
+            }
           },
           {
             "label": {
               "ko": "사용 온도 범위",
               "en": "Working temperature"
             },
-            "value": "−25 – 150 ℃"
+            "value": {
+              "ko": "−25 – 150 ℃"
+            }
           },
           {
             "label": {
               "ko": "온도 안정성 (−10 ℃)",
               "en": "Stability at −10 ℃"
             },
-            "value": "±0.05 ℃"
+            "value": {
+              "ko": "±0.05 ℃"
+            }
           },
           {
             "label": {
               "ko": "냉각 능력 (20 / 0 / −20 ℃)",
               "en": "Cooling capacity (20 / 0 / −20 ℃)"
             },
-            "value": "320 / 230 / 30 W"
+            "value": {
+              "ko": "320 / 230 / 30 W"
+            }
           },
           {
             "label": {
               "ko": "냉동기 / 냉매",
               "en": "Refrigeration unit / refrigerant"
             },
-            "value": "1/3 HP / R-507"
+            "value": {
+              "ko": "1/3 HP / R-507"
+            }
           },
           {
             "label": {
@@ -1332,42 +1494,52 @@
               "ko": "최대 압력",
               "en": "Max pressure"
             },
-            "value": "0.4 bar (5.9 psi)"
+            "value": {
+              "ko": "0.4 bar (5.9 psi)"
+            }
           },
           {
             "label": {
               "ko": "수조 개구부 / 깊이",
               "en": "Bath opening / depth"
             },
-            "value": "150 × 99 mm / 160 mm"
+            "value": {
+              "ko": "150 × 99 mm / 160 mm"
+            }
           },
           {
             "label": {
               "ko": "외형 (W×D×H)",
               "en": "Overall (W×D×H)"
             },
-            "value": "302 × 438 × 690 mm"
+            "value": {
+              "ko": "302 × 438 × 690 mm"
+            }
           },
           {
             "label": {
               "ko": "순중량",
               "en": "Net weight"
             },
-            "value": "37 kg"
+            "value": {
+              "ko": "37 kg"
+            }
           },
           {
             "label": {
               "ko": "전기 사양",
               "en": "Electrical"
             },
-            "value": "220 V / 60 Hz, 6.8 A"
+            "value": {
+              "ko": "220 V / 60 Hz, 6.8 A"
+            }
           }
         ],
         "basis": "lab"
       },
       {
         "id": "rocker-400",
-        "photo": "assets/facility/19.jpg",
+        "photo": "/assets/facility/19.jpg",
         "name": "ROCKER 400",
         "type": {
           "ko": "진공 펌프",
@@ -1399,55 +1571,69 @@
               "ko": "최대 진공 (절대압)",
               "en": "Ultimate vacuum (abs.)"
             },
-            "value": "99 mbar"
+            "value": {
+              "ko": "99 mbar"
+            }
           },
           {
             "label": {
               "ko": "최대 유량",
               "en": "Max flow rate"
             },
-            "value": "37 L/min (60 Hz), 34 L/min (50 Hz)"
+            "value": {
+              "ko": "37 L/min (60 Hz), 34 L/min (50 Hz)"
+            }
           },
           {
             "label": {
               "ko": "모터",
               "en": "Motor"
             },
-            "value": "1/6 HP"
+            "value": {
+              "ko": "1/6 HP"
+            }
           },
           {
             "label": {
               "ko": "소음",
               "en": "Noise level"
             },
-            "value": "52 dB"
+            "value": {
+              "ko": "52 dB"
+            }
           },
           {
             "label": {
               "ko": "호스 연결 (내경)",
               "en": "Hose barb (ID)"
             },
-            "value": "8 mm"
+            "value": {
+              "ko": "8 mm"
+            }
           },
           {
             "label": {
               "ko": "크기 (L×W×H)",
               "en": "Dimensions (L×W×H)"
             },
-            "value": "310 × 140 × 200 mm"
+            "value": {
+              "ko": "310 × 140 × 200 mm"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "5.2 kg"
+            "value": {
+              "ko": "5.2 kg"
+            }
           }
         ]
       },
       {
         "id": "doa-p704-ac",
-        "photo": "assets/facility/20.jpg",
+        "photo": "/assets/facility/20.jpg",
         "name": "GAST DOA-P704-AC",
         "type": {
           "ko": "진공 펌프",
@@ -1504,42 +1690,54 @@
               "ko": "최대 압력",
               "en": "Max pressure"
             },
-            "value": "60 psi (4.14 bar)"
+            "value": {
+              "ko": "60 psi (4.14 bar)"
+            }
           },
           {
             "label": {
               "ko": "최대 진공",
               "en": "Max vacuum"
             },
-            "value": "25.5 inHg (863 mbar)"
+            "value": {
+              "ko": "25.5 inHg (863 mbar)"
+            }
           },
           {
             "label": {
               "ko": "소음",
               "en": "Noise level"
             },
-            "value": "68–70 dB"
+            "value": {
+              "ko": "68–70 dB"
+            }
           },
           {
             "label": {
               "ko": "전압",
               "en": "Voltage"
             },
-            "value": "AC 115 V"
+            "value": {
+              "ko": "AC 115 V"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "~14.5 lb (6.6 kg)"
+            "value": {
+              "ko": "~14.5 lb (6.6 kg)"
+            }
           },
           {
             "label": {
               "ko": "모터",
               "en": "Motor"
             },
-            "value": "1/8 HP, shaded-pole, fan-cooled"
+            "value": {
+              "ko": "1/8 HP, shaded-pole, fan-cooled"
+            }
           },
           {
             "label": {
@@ -1556,14 +1754,16 @@
               "ko": "인증",
               "en": "Certifications"
             },
-            "value": "cURus, CSA, CE, UL"
+            "value": {
+              "ko": "cURus, CSA, CE, UL"
+            }
           }
         ],
         "basis": "lab"
       },
       {
         "id": "pw-350m",
-        "photo": "assets/facility/21.jpg",
+        "photo": "/assets/facility/21.jpg",
         "name": "Wilo PW-350M",
         "type": {
           "ko": "워터 펌프",
@@ -1605,48 +1805,60 @@
               "ko": "출력",
               "en": "Power"
             },
-            "value": "350 W"
+            "value": {
+              "ko": "350 W"
+            }
           },
           {
             "label": {
               "ko": "전양정",
               "en": "Total head"
             },
-            "value": "32 m"
+            "value": {
+              "ko": "32 m"
+            }
           },
           {
             "label": {
               "ko": "흡상 / 압상 양정",
               "en": "Suction / delivery head"
             },
-            "value": "8 m / 24 m"
+            "value": {
+              "ko": "8 m / 24 m"
+            }
           },
           {
             "label": {
               "ko": "최대 양수량 (흡상 6 m)",
               "en": "Max flow (6 m suction)"
             },
-            "value": "28 L/min"
+            "value": {
+              "ko": "28 L/min"
+            }
           },
           {
             "label": {
               "ko": "구경",
               "en": "Port size"
             },
-            "value": "25 mm"
+            "value": {
+              "ko": "25 mm"
+            }
           },
           {
             "label": {
               "ko": "무게",
               "en": "Weight"
             },
-            "value": "13 kg"
+            "value": {
+              "ko": "13 kg"
+            }
           }
         ]
       },
       {
         "id": "ne-1000",
-        "photo": "assets/facility/22.jpg",
+        "photo": "/assets/facility/22.jpg",
         "name": "New Era NE-1000",
         "type": {
           "ko": "프로그래머블 실린지 펌프",
@@ -1727,7 +1939,9 @@
               "ko": "정확도 / 재현성",
               "en": "Accuracy / reproducibility"
             },
-            "value": "±1 % / ±0.1 %"
+            "value": {
+              "ko": "±1 % / ±0.1 %"
+            }
           },
           {
             "label": {
@@ -1764,7 +1978,9 @@
               "ko": "크기",
               "en": "Dimensions"
             },
-            "value": "229 × 146 × 114 mm"
+            "value": {
+              "ko": "229 × 146 × 114 mm"
+            }
           },
           {
             "label": {
@@ -1781,7 +1997,9 @@
               "ko": "전원",
               "en": "Power supply"
             },
-            "value": "12 V DC, 750 mA"
+            "value": {
+              "ko": "12 V DC, 750 mA"
+            }
           }
         ],
         "basis": "lab"

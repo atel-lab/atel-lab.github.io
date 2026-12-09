@@ -6,9 +6,11 @@
     "title": "Char Contribution as Heterogeneous Reaction To NO Reduction During Rice Husk Reburning in a Drop Tube Furnace",
     "authors": "Seungtae Oh*, Jin Ki Lee, Myung Chul Shin, Ji Wan Kim, Hyuk Jin Jang & Seong-Ju Kim*",
     "venue": "Korean Journal of Chemical Engineering",
-    "metric": "IF 3.4 · Q2",
+    "metric": {
+      "en": "IF 3.4 · Q2"
+    },
     "url": "https://link.springer.com/article/10.1007/s11814-025-00639-2",
-    "figure": "assets/pubs/journal-20.jpg"
+    "figure": "/assets/pubs/journal-20.jpg"
   },
   {
     "no": 19,
@@ -17,9 +19,11 @@
     "title": "High-powered superhydrophobic pyroelectric generator via droplet impact",
     "authors": "Jeonghoon Han, Seongjong Shin, Seungtae Oh, Hee Jae Hwang, Dukhyun Choi, Choongyeop Lee* and Youngsuk Nam*",
     "venue": "Nano Energy",
-    "metric": "IF 16.8 · JCR Top 5.3%",
+    "metric": {
+      "en": "IF 16.8 · JCR Top 5.3%"
+    },
     "url": "https://www.sciencedirect.com/science/article/pii/S2211285524004300?via%3Dihub",
-    "figure": "assets/pubs/journal-19.jpg"
+    "figure": "/assets/pubs/journal-19.jpg"
   },
   {
     "no": 18,
@@ -28,9 +32,11 @@
     "title": "Effect of superhydrophilic surface on the cavitation behaviors of rotating blades",
     "authors": "Hongseok Choi, Seungtae Oh, Choongyeop Lee, Haecheon Choi, Hyungmin Park*",
     "venue": "Physics of Fluids",
-    "metric": "IF 4.6 · JCR Top 4.4%",
+    "metric": {
+      "en": "IF 4.6 · JCR Top 4.4%"
+    },
     "url": "https://pubs.aip.org/aip/pof/article/35/11/113316/2921537/Effect-of-superhydrophilic-surface-on-the",
-    "figure": "assets/pubs/journal-18.jpg"
+    "figure": "/assets/pubs/journal-18.jpg"
   },
   {
     "no": 17,
@@ -39,7 +45,9 @@
     "title": "Scalable, solvent-free transparent film-based air filter with high particulate matter 2.5 filtration efficiency",
     "authors": "Woo Jin Lee†, Seungtae Oh†, Jong-Eun Park, Jungho Hwang*, Hyeonjin Eom*",
     "venue": "Science of the Total Environment",
-    "metric": "IF 9.8 · JCR Top 9.6%",
+    "metric": {
+      "en": "IF 9.8 · JCR Top 9.6%"
+    },
     "url": "https://www.sciencedirect.com/science/article/abs/pii/S0048969723038202"
   },
   {
@@ -49,7 +57,9 @@
     "title": "Chirality-Induced Spin Selectivity of Chiral 2D Perovskite Enabling Efficient Spin-Dependent Oxygen Evolution Reaction",
     "authors": "Hyungsoo Lee†, Sunihl Ma†, Seungtae Oh†, Jeiwan Tan, Chan Uk Lee, Jaehyun Son, Young Sun Park, Juwon Yun, Gyumin Jang, Jooho Moon*",
     "venue": "Small",
-    "metric": "IF 15.153 · JCR Top 6.5%",
+    "metric": {
+      "en": "IF 15.153 · JCR Top 6.5%"
+    },
     "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202304166"
   },
   {
@@ -59,7 +69,9 @@
     "title": "Long-lasting ceria-based anti-frosting surfaces",
     "authors": "Jaehwan Shim, Seungtae Oh, Seungwoo Kim, Donghyun Seo, Subeen Shin, Haeseung Lee, Younghwan Ko and Youngsuk Nam*",
     "venue": "International Communications in Heat and Mass Transfer",
-    "metric": "IF 6.782 · JCR Top 3.9%",
+    "metric": {
+      "en": "IF 6.782 · JCR Top 3.9%"
+    },
     "url": "https://www.sciencedirect.com/science/article/pii/S0735193322006728"
   },
   {
@@ -69,7 +81,9 @@
     "title": "An energy-efficient battery thermal management system incorporating a porous metal-based multiscale flow manifold",
     "authors": "Seokkan Ki, Jooyoung Lee, Seungwoo Kim, Jeongmo Seong, Jaehwan Shim, Seungtae Oh, Sumin Cho, Soosik Bang, Donghyun Seo, Joongnyon Kim and Youngsuk Nam*",
     "venue": "Energy Conversion and Management",
-    "metric": "IF 11.53 · JCR Top 1.8%",
+    "metric": {
+      "en": "IF 11.53 · JCR Top 1.8%"
+    },
     "url": "https://www.sciencedirect.com/science/article/pii/S019689042200930X"
   },
   {
@@ -79,11 +93,16 @@
     "title": "A Scalable Haze-Free Antireflective Hierarchical Surface with Self-Cleaning Capability (Editor's choice)",
     "authors": "Seungtae Oh, Jin-Woo Cho, Jihun Lee, Jeonghoon Han, Sun-Kyung Kim*, and Youngsuk Nam*",
     "venue": "Advanced Science",
-    "metric": "IF 17.5 · JCR Top 5.9%",
+    "metric": {
+      "en": "IF 17.5 · JCR Top 5.9%"
+    },
     "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/advs.202202781",
     "press": [
       {
-        "label": "KAIST 남영석 교수 연구팀 보도",
+        "label": {
+          "ko": "KAIST 남영석 교수 연구팀 보도",
+          "en": "Press: Prof. Youngsuk Nam's group at KAIST"
+        },
         "url": "https://me.kaist.ac.kr/news/news_020100.html?bmain=view&uid=527"
       }
     ]
@@ -95,11 +114,16 @@
     "title": "Organic/inorganic hybrid cerium oxide-based superhydrophobic surface with enhanced weather resistance and self-recovery",
     "authors": "Seungtae Oh, Jaehwan Shim, Donghyun Seo, Myung Jin Shim, Sang Chul Han, Choongyeop Lee*, Youngsuk Nam*",
     "venue": "Progress in Organic Coatings",
-    "metric": "IF 6.2 · JCR Top 7.8%",
+    "metric": {
+      "en": "IF 6.2 · JCR Top 7.8%"
+    },
     "url": "https://www.sciencedirect.com/science/article/pii/S0300944022002958",
     "press": [
       {
-        "label": "Featured in European Coatings",
+        "label": {
+          "ko": "European Coatings지 소개",
+          "en": "Featured in European Coatings"
+        },
         "url": "https://www.european-coatings.com/articles/2022/09/superhydrophobic-surface-with-enhanced-weather-resistance"
       }
     ]
@@ -111,7 +135,9 @@
     "title": "High-Temperature Carbonized Ceria Thermophotovoltaic Emitter beyond Tungsten",
     "authors": "Seungtae Oh, Jin-Woo Cho, Dasol Jeong, Kyungjun Lee, Eun-Joo Lee, Seongjong Shin, Sun-Kyung Kim*, Youngsuk Nam*",
     "venue": "ACS Applied Materials & Interfaces",
-    "metric": "IF 10.4 · JCR Top 14.0%",
+    "metric": {
+      "en": "IF 10.4 · JCR Top 14.0%"
+    },
     "url": "https://pubs.acs.org/doi/abs/10.1021/acsami.1c10451"
   },
   {
@@ -121,7 +147,9 @@
     "title": "Gallium-based liquid metal alloy incorporating oxide-free copper nanoparticle clusters for high-performance thermal interface materials",
     "authors": "Seokkan Ki, Jaehwan Shim, Seungtae Oh, Eunjoo Koh, Donghyun Seo, Seunggeol Ryu, Jaechoon Kim, Youngsuk Nam*",
     "venue": "International Journal of Heat and Mass Transfer",
-    "metric": "",
+    "metric": {
+      "en": ""
+    },
     "url": "https://www.sciencedirect.com/science/article/pii/S0017931021001150"
   },
   {
@@ -131,7 +159,9 @@
     "title": "Reducing surface fouling against emulsified oils using CuO nanostructured surfaces",
     "authors": "Seungtae Oh, Jooyoung Lee, Donghyun Seo, Myung Chul Shin, Jin Ki Lee, Choongyeop Lee*, Youngsuk Nam*",
     "venue": "Colloids and Surfaces A: Physicochemical and Engineering Aspects",
-    "metric": "IF 5.5 · JCR Top 37.0%",
+    "metric": {
+      "en": "IF 5.5 · JCR Top 37.0%"
+    },
     "url": "https://www.sciencedirect.com/science/article/pii/S0927775720315843"
   },
   {
@@ -141,7 +171,9 @@
     "title": "Switching of heating and cooling modes using thermal radiation films",
     "authors": "Jin-Woo Cho, Soo-Kyung Chang, Sung-Jun Park, Seungtae Oh, Youngsuk Nam, Sun-Kyung Kim*",
     "venue": "Current Applied Physics",
-    "metric": "",
+    "metric": {
+      "en": ""
+    },
     "url": "https://www.sciencedirect.com/science/article/pii/S1567173920301504"
   },
   {
@@ -151,7 +183,9 @@
     "title": "Evaluation of icephobic and dissipation performance on coating materials for preventing overhead transmission line from ice/snow damages",
     "authors": "Hyongjoon Lee, You Sub Kim, Hui Jae Cho, Seungtae Oh, Jaehwan Shim, Youngsuk Nam, Song Ho Sohn, Yong Chan Jung, Sang Chul Han, Soo Yeol Lee",
     "venue": "Polymer (Korea)",
-    "metric": "",
+    "metric": {
+      "en": ""
+    },
     "url": "http://polymer-korea.or.kr/journal/archive/view/4007"
   },
   {
@@ -161,7 +195,9 @@
     "title": "Water penetration dynamics through a Janus mesh during drop impact",
     "authors": "Changwoo Bae, Seungtae Oh, Jeonghoon Han, Youngsuk Nam, Choongyeop Lee*",
     "venue": "Soft Matter",
-    "metric": "",
+    "metric": {
+      "en": ""
+    },
     "url": "https://pubs.rsc.org/en/content/articlehtml/2020/sm/d0sm00567c"
   },
   {
@@ -171,7 +207,9 @@
     "title": "Characteristics analysis of the developed surface modification technologies to improve the anti-corrosion performances for offshore equipments",
     "authors": "Jae-Won Oh, Jung-Yeul Jung*, Kyounghwan Song, Youngsuk Nam, Ki-Young Sung, Seungtae Oh, Jaehwan Shim",
     "venue": "Journal of Mechanical Science and Technology",
-    "metric": "",
+    "metric": {
+      "en": ""
+    },
     "url": "https://link.springer.com/article/10.1007/s12206-019-0742-y"
   },
   {
@@ -181,7 +219,9 @@
     "title": "Performance Analysis of Gravity-Driven Oil–Water Separation Using Membranes with Special Wettability",
     "authors": "Seungtae Oh, Seokkan Ki, Seunggeol Ryu, Myung Chul Shin, Jinki Lee, Choongyeop Lee*, Youngsuk Nam*",
     "venue": "Langmuir",
-    "metric": "IF 4.3 · JCR Top 39.8%",
+    "metric": {
+      "en": "IF 4.3 · JCR Top 39.8%"
+    },
     "url": "https://pubs.acs.org/doi/abs/10.1021/acs.langmuir.9b00993"
   },
   {
@@ -191,7 +231,9 @@
     "title": "Influence of lubricant-mediated droplet coalescence on frosting delay on lubricant impregnated surfaces",
     "authors": "Donghyun Seo, Seungtae Oh, Byungyun Moon, Hyunsik Kim, Juhyok Kim, Choongyeop Lee*, Youngsuk Nam*",
     "venue": "International Journal of Heat and Mass Transfer",
-    "metric": "",
+    "metric": {
+      "en": ""
+    },
     "url": "https://scholar.google.co.kr/citations?view_op=view_citation&hl=ko&user=6Q8PDdgAAAAJ&sortby=pubdate&citation_for_view=6Q8PDdgAAAAJ:KlAtU1dfN6UC"
   },
   {
@@ -201,7 +243,9 @@
     "title": "Condensation heat-transfer performance of thermally stable superhydrophobic cerium-oxide surfaces",
     "authors": "Jaehwan Shim, Donghyun Seo, Seungtae Oh, Jinki Lee, Youngsuk Nam*",
     "venue": "ACS Applied Materials & Interfaces",
-    "metric": "",
+    "metric": {
+      "en": ""
+    },
     "url": "https://pubs.acs.org/doi/abs/10.1021/acsami.8b09597"
   },
   {
@@ -211,7 +255,9 @@
     "title": "Dynamic heat transfer analysis of condensed droplets growing and coalescing on water repellent surfaces",
     "authors": "Donghyun Seo, Seungtae Oh, Seungwon Shin, Youngsuk Nam*",
     "venue": "International Journal of Heat and Mass Transfer",
-    "metric": "",
+    "metric": {
+      "en": ""
+    },
     "url": "https://www.sciencedirect.com/science/article/pii/S0017931017311420"
   },
   {
@@ -220,7 +266,10 @@
     "title": "Temperature-independent anti-oil-fouling performance of lubricant impregnated nanostructured surfaces",
     "authors": "Seungtae Oh",
     "venue": "KSME Fall Conference, Gangwon",
-    "metric": "1 talk"
+    "metric": {
+      "ko": "발표 1건",
+      "en": "1 talk"
+    }
   },
   {
     "year": 2018,
@@ -228,7 +277,10 @@
     "title": "Prediction Model for Oil-water Separation Based on Membranes with Special Wettability",
     "authors": "Seungtae Oh",
     "venue": "Surfcoat Korea 2018, Songdo Convensia",
-    "metric": "1 talk"
+    "metric": {
+      "ko": "발표 1건",
+      "en": "1 talk"
+    }
   },
   {
     "year": 2017,
@@ -236,7 +288,9 @@
     "title": "Performance Analysis of Membrane-based Oil-Water Separation",
     "authors": "Seungtae Oh",
     "venue": "KSME Conference, Bexco",
-    "metric": ""
+    "metric": {
+      "en": ""
+    }
   },
   {
     "year": 2016,
@@ -244,6 +298,8 @@
     "title": "Presentation at PRTEC 2016",
     "authors": "Seungtae Oh",
     "venue": "PRTEC 2016, Hawaii's Big Island, USA (March 13–17, 2016)",
-    "metric": ""
+    "metric": {
+      "en": ""
+    }
   }
 ]

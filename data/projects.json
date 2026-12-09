@@ -1,16 +1,151 @@
 {
   "ongoing": [
-    { "title": "Sejong Science Fellowship", "sponsor": "한국연구재단 (NRF)", "period": "Mar. 2023 ~ Feb. 2028", "pi": true, "note": "$500,000 / 5 years" },
-    { "title": "반도체특성화대학지원사업", "sponsor": "교육부", "period": "Mar. 2024 ~ Feb. 2028" }
+    {
+      "title": {
+        "ko": "세종과학펠로우십",
+        "en": "Sejong Science Fellowship"
+      },
+      "sponsor": {
+        "ko": "한국연구재단 (NRF)",
+        "en": "National Research Foundation of Korea (NRF)"
+      },
+      "period": {
+        "ko": "2023.03 ~ 2028.02",
+        "en": "Mar. 2023 ~ Feb. 2028"
+      },
+      "pi": true,
+      "note": {
+        "ko": "50만 달러 / 5년",
+        "en": "$500,000 / 5 years"
+      }
+    },
+    {
+      "title": {
+        "ko": "반도체특성화대학지원사업",
+        "en": "Semiconductor Specialized University Support Program"
+      },
+      "sponsor": {
+        "ko": "교육부",
+        "en": "Ministry of Education"
+      },
+      "period": {
+        "ko": "2024.03 ~ 2028.02",
+        "en": "Mar. 2024 ~ Feb. 2028"
+      }
+    }
   ],
   "completed": [
-    { "title": "Reduction of air pollutants and enhanced heat transfer of electronic device for carbon neutrality", "sponsor": "국립공주대학교 산학협력단", "period": "Apr. 2024 ~ Feb. 2025" },
-    { "title": "Surface engineering for high heat transfer and Anti-freezing Performance", "sponsor": "LG Electronics (LG 전자)", "period": "Jul. 2020 ~ Jun. 2021" },
-    { "title": "Anti-reflection and self-cleaning surface coatings for high efficiency solar cells", "sponsor": "Doosan Heavy Industries & Construction (두산에너빌리티)", "period": "Sep. 2019 ~ Apr. 2020" },
-    { "title": "Anti-fouling & self-cleaning coatings for electrical insulators", "sponsor": "KEPCO (한국전력공사)", "period": "Jan. 2018 ~ Mar. 2020" },
-    { "title": "Nano-engineered high efficiency energy conversion systems", "sponsor": "BK+21", "period": "Mar. 2015 ~ Aug. 2020" },
-    { "title": "Advanced power plant condensers with high heat transfer performance", "sponsor": "Doosan Heavy Industries & Construction (두산에너빌리티)", "period": "Apr. 2015 ~ Apr. 2017" },
-    { "title": "Development of bio oil gas turbine combustion system for a distributed power generation", "sponsor": "KETEP (에너지기술평가원)", "period": "Dec. 2015 ~ May 2018" },
-    { "title": "Advanced Heat Exchangers with High Heat Transfer and Anti-Freezing Performances", "sponsor": "LG Electronics (LG 전자)", "period": "2014 ~ 2015" }
+    {
+      "title": {
+        "ko": "탄소중립을 위한 대기오염물질 저감 및 전자기기 열전달 향상",
+        "en": "Reduction of air pollutants and enhanced heat transfer of electronic device for carbon neutrality"
+      },
+      "sponsor": {
+        "ko": "국립공주대학교 산학협력단",
+        "en": "Kongju National University Industry-Academic Cooperation Foundation"
+      },
+      "period": {
+        "ko": "2024.04 ~ 2025.02",
+        "en": "Apr. 2024 ~ Feb. 2025"
+      }
+    },
+    {
+      "title": {
+        "ko": "고열전달 및 방결빙 성능을 위한 표면 공학",
+        "en": "Surface engineering for high heat transfer and Anti-freezing Performance"
+      },
+      "sponsor": {
+        "ko": "LG 전자",
+        "en": "LG Electronics"
+      },
+      "period": {
+        "ko": "2020.07 ~ 2021.06",
+        "en": "Jul. 2020 ~ Jun. 2021"
+      }
+    },
+    {
+      "title": {
+        "ko": "고효율 태양전지를 위한 반사방지 및 자기세정 표면 코팅",
+        "en": "Anti-reflection and self-cleaning surface coatings for high efficiency solar cells"
+      },
+      "sponsor": {
+        "ko": "두산에너빌리티",
+        "en": "Doosan Heavy Industries & Construction (Doosan Enerbility)"
+      },
+      "period": {
+        "ko": "2019.09 ~ 2020.04",
+        "en": "Sep. 2019 ~ Apr. 2020"
+      }
+    },
+    {
+      "title": {
+        "ko": "전력용 애자를 위한 방오·자기세정 코팅",
+        "en": "Anti-fouling & self-cleaning coatings for electrical insulators"
+      },
+      "sponsor": {
+        "ko": "한국전력공사 (KEPCO)",
+        "en": "Korea Electric Power Corporation (KEPCO)"
+      },
+      "period": {
+        "ko": "2018.01 ~ 2020.03",
+        "en": "Jan. 2018 ~ Mar. 2020"
+      }
+    },
+    {
+      "title": {
+        "ko": "나노 공학 기반 고효율 에너지 변환 시스템",
+        "en": "Nano-engineered high efficiency energy conversion systems"
+      },
+      "sponsor": {
+        "ko": "BK21 플러스",
+        "en": "BK21 Plus"
+      },
+      "period": {
+        "ko": "2015.03 ~ 2020.08",
+        "en": "Mar. 2015 ~ Aug. 2020"
+      }
+    },
+    {
+      "title": {
+        "ko": "고열전달 성능의 첨단 발전소 응축기",
+        "en": "Advanced power plant condensers with high heat transfer performance"
+      },
+      "sponsor": {
+        "ko": "두산에너빌리티",
+        "en": "Doosan Heavy Industries & Construction (Doosan Enerbility)"
+      },
+      "period": {
+        "ko": "2015.04 ~ 2017.04",
+        "en": "Apr. 2015 ~ Apr. 2017"
+      }
+    },
+    {
+      "title": {
+        "ko": "분산발전용 바이오오일 가스터빈 연소 시스템 개발",
+        "en": "Development of bio oil gas turbine combustion system for a distributed power generation"
+      },
+      "sponsor": {
+        "ko": "한국에너지기술평가원 (KETEP)",
+        "en": "Korea Institute of Energy Technology Evaluation and Planning (KETEP)"
+      },
+      "period": {
+        "ko": "2015.12 ~ 2018.05",
+        "en": "Dec. 2015 ~ May 2018"
+      }
+    },
+    {
+      "title": {
+        "ko": "고열전달 및 방결빙 성능의 첨단 열교환기",
+        "en": "Advanced Heat Exchangers with High Heat Transfer and Anti-Freezing Performances"
+      },
+      "sponsor": {
+        "ko": "LG 전자",
+        "en": "LG Electronics"
+      },
+      "period": {
+        "ko": "2014 ~ 2015",
+        "en": "2014 ~ 2015"
+      }
+    }
   ]
 }

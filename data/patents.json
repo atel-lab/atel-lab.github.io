@@ -1,7 +1,47 @@
 [
-  { "year": 2020, "country": "United States", "title": "Heat Transfer Tube Having Superhydrophobic Surface And Method For Manufacturing The Same", "number": "10,633,237 B2" },
-  { "year": 2020, "country": "Japan", "title": "Heat Transfer Pipe With Ultra Water Repellent Surface, And Manufacturing Method Thereof", "number": "6708680" },
-  { "year": 2020, "country": "South Korea", "title": "능동 기체 생성을 이용한 능동 방오표면의 방오성능 향상 방법", "number": "10-2120781" },
-  { "year": 2020, "country": "South Korea", "title": "전열성능이 향상된 전열관 코팅액 조성물, 이를 이용한 전열관 제조방법 및 전열관", "number": "10-2249875" },
-  { "year": 2019, "country": "South Korea", "title": "초발수 표면이 구현된 전열관 및 이의 제조방법", "number": "10-1953966" }
+  {
+    "year": 2020,
+    "country": "United States",
+    "title": {
+      "ko": "초발수 표면을 갖는 전열관 및 그 제조방법",
+      "en": "Heat Transfer Tube Having Superhydrophobic Surface And Method For Manufacturing The Same"
+    },
+    "number": "10,633,237 B2"
+  },
+  {
+    "year": 2020,
+    "country": "Japan",
+    "title": {
+      "ko": "초발수 표면을 갖는 전열관 및 그 제조방법",
+      "en": "Heat Transfer Pipe With Ultra Water Repellent Surface, And Manufacturing Method Thereof"
+    },
+    "number": "6708680"
+  },
+  {
+    "year": 2020,
+    "country": "South Korea",
+    "title": {
+      "ko": "능동 기체 생성을 이용한 능동 방오표면의 방오성능 향상 방법",
+      "en": "Method for improving antifouling performance of an active antifouling surface using active gas generation"
+    },
+    "number": "10-2120781"
+  },
+  {
+    "year": 2020,
+    "country": "South Korea",
+    "title": {
+      "ko": "전열성능이 향상된 전열관 코팅액 조성물, 이를 이용한 전열관 제조방법 및 전열관",
+      "en": "Coating liquid composition for heat transfer tubes with improved heat transfer performance, and heat transfer tube manufacturing method and tube using the same"
+    },
+    "number": "10-2249875"
+  },
+  {
+    "year": 2019,
+    "country": "South Korea",
+    "title": {
+      "ko": "초발수 표면이 구현된 전열관 및 이의 제조방법",
+      "en": "Heat transfer tube with a superhydrophobic surface and manufacturing method thereof"
+    },
+    "number": "10-1953966"
+  }
 ]

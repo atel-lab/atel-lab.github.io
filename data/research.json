@@ -1,63 +1,114 @@
 {
   "topics": [
-    "Advanced Thermal Management",
-    "Phase Change Heat Transfer",
-    "Micro/Nano-engineered surface",
-    "Interfacial & Transport physics",
-    "Special wettable surface",
-    "Dropwise condensation"
+    {
+      "ko": "첨단 열관리",
+      "en": "Advanced Thermal Management"
+    },
+    {
+      "ko": "상변화 열전달",
+      "en": "Phase Change Heat Transfer"
+    },
+    {
+      "ko": "마이크로·나노 구조 표면",
+      "en": "Micro/Nano-engineered surface"
+    },
+    {
+      "ko": "계면 및 수송 물리",
+      "en": "Interfacial & Transport physics"
+    },
+    {
+      "ko": "특수 젖음성 표면",
+      "en": "Surfaces with special wettability"
+    },
+    {
+      "ko": "적상 응축",
+      "en": "Dropwise condensation"
+    }
   ],
   "ongoing": [
-    "LM semiconductor cooling",
-    "PCM battery cooling",
-    "Pyroelectric + cooling"
+    {
+      "ko": "액체금속 반도체 냉각",
+      "en": "Liquid metal semiconductor cooling"
+    },
+    {
+      "ko": "상변화물질(PCM) 배터리 냉각",
+      "en": "PCM battery cooling"
+    },
+    {
+      "ko": "초전 효과 + 냉각",
+      "en": "Pyroelectric + cooling"
+    }
   ],
   "previous": [
     {
-      "group": "Special wettable surface",
-      "image": "assets/research/02.jpg",
+      "group": {
+        "ko": "특수 젖음성 표면",
+        "en": "Surfaces with special wettability"
+      },
+      "image": "/assets/research/02.jpg",
       "items": [
         {
-          "name": "Robust water-repellent surface",
+          "name": {
+            "ko": "내구성 발수 표면",
+            "en": "Robust water-repellent surface"
+          },
           "images": [
-            "assets/research/03.jpg"
+            "/assets/research/03.jpg"
           ]
         },
         {
-          "name": "Scalable water-repellent surface",
+          "name": {
+            "ko": "대면적 발수 표면",
+            "en": "Scalable water-repellent surface"
+          },
           "images": [
-            "assets/research/04.jpg",
-            "assets/research/05.jpg"
+            "/assets/research/04.jpg",
+            "/assets/research/05.jpg"
           ]
         },
         {
-          "name": "Self-cleaning",
+          "name": {
+            "ko": "자기 세정",
+            "en": "Self-cleaning"
+          },
           "images": [
-            "assets/research/06.jpg"
+            "/assets/research/06.jpg"
           ]
         },
         {
-          "name": "Anti-oil-fouling",
+          "name": {
+            "ko": "오일 방오",
+            "en": "Anti-oil-fouling"
+          },
           "images": [
-            "assets/research/07.jpg"
+            "/assets/research/07.jpg"
           ]
         }
       ]
     },
     {
-      "group": "Dropwise condensation",
-      "image": "assets/research/08.jpg",
+      "group": {
+        "ko": "적상 응축",
+        "en": "Dropwise condensation"
+      },
+      "image": "/assets/research/08.jpg",
       "items": [
         {
-          "name": "Jumping-droplet condensation",
+          "name": {
+            "ko": "액적 도약 응축",
+            "en": "Jumping-droplet condensation"
+          },
           "images": [
-            "assets/research/09.jpg"
+            "/assets/research/09.jpg"
           ]
         },
         {
-          "name": "Anti-icing/De-icing",
+          "name": {
+            "ko": "방결빙·제빙",
+            "en": "Anti-icing/De-icing"
+          },
           "images": [
-            "assets/research/10.jpg"
+            "/assets/research/10.jpg"
           ]
         }
       ]

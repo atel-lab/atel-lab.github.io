@@ -1,0 +1,1762 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "atel-lab/atel-lab.github.io",
+    "branch": "main",
+    "auth_methods": [
+      "token"
+    ]
+  },
+  "site_url": "https://atel-lab.github.io",
+  "media_folder": "public/assets/uploads",
+  "public_folder": "/assets/uploads",
+  "media_libraries": {
+    "all": {
+      "transformations": {
+        "raster_image": {
+          "format": "webp",
+          "quality": 85,
+          "width": 1600,
+          "height": 1600
+        }
+      }
+    }
+  },
+  "editor": {
+    "preview": false
+  },
+  "collections": [
+    {
+      "name": "content",
+      "label": "홈페이지 내용",
+      "files": [
+        {
+          "name": "news",
+          "label": "소식",
+          "file": "data/news.json",
+          "fields": [
+            {
+              "name": "news",
+              "label": "소식 (날짜순으로 자동 정렬)",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "date",
+                  "label": "날짜",
+                  "widget": "string",
+                  "hint": "예: 2026-12-09",
+                  "pattern": [
+                    "^\\d{4}-\\d{2}-\\d{2}$",
+                    "예: 2026-12-09"
+                  ]
+                },
+                {
+                  "name": "tag",
+                  "label": "분류",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "value": "news",
+                      "label": "소식"
+                    },
+                    {
+                      "value": "paper",
+                      "label": "논문"
+                    },
+                    {
+                      "value": "award",
+                      "label": "수상"
+                    },
+                    {
+                      "value": "grant",
+                      "label": "연구비"
+                    },
+                    {
+                      "value": "member",
+                      "label": "구성원"
+                    },
+                    {
+                      "value": "talk",
+                      "label": "강연"
+                    },
+                    {
+                      "value": "conference",
+                      "label": "학회"
+                    },
+                    {
+                      "value": "position",
+                      "label": "직위"
+                    }
+                  ],
+                  "default": "news"
+                },
+                {
+                  "name": "title",
+                  "label": "제목",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "lines",
+                  "label": "내용 (한 줄씩)",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ],
+                  "collapsed": true,
+                  "required": false,
+                  "summary": "{{fields.ko}} {{fields.en}}"
+                },
+                {
+                  "name": "images",
+                  "label": "사진",
+                  "widget": "image",
+                  "multiple": true,
+                  "required": false
+                },
+                {
+                  "name": "links",
+                  "label": "링크",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "label",
+                      "label": "버튼 이름",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "url",
+                      "label": "주소",
+                      "widget": "string"
+                    }
+                  ],
+                  "collapsed": true,
+                  "required": false
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "root": true,
+              "summary": "{{fields.date}} {{fields.title.ko}}",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "gallery",
+          "label": "갤러리",
+          "file": "data/gallery.json",
+          "fields": [
+            {
+              "name": "gallery",
+              "label": "사진 (날짜순으로 자동 정렬)",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "date",
+                  "label": "날짜",
+                  "widget": "string",
+                  "hint": "예: 2026-12-09",
+                  "pattern": [
+                    "^\\d{4}-\\d{2}-\\d{2}$",
+                    "예: 2026-12-09"
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "설명",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "required": false,
+                  "name": "photo",
+                  "label": "사진",
+                  "widget": "image"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "root": true,
+              "summary": "{{fields.date}} {{fields.title.ko}}",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "people",
+          "label": "구성원",
+          "file": "data/people.json",
+          "fields": [
+            {
+              "name": "graduate",
+              "label": "대학원생",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "이름 (영문)",
+                  "widget": "string"
+                },
+                {
+                  "name": "topic",
+                  "label": "연구 주제",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "required": false,
+                  "name": "email",
+                  "label": "이메일",
+                  "widget": "string"
+                },
+                {
+                  "required": false,
+                  "name": "photo",
+                  "label": "사진",
+                  "widget": "image"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "summary": "{{fields.name}}"
+            },
+            {
+              "name": "undergraduate",
+              "label": "학부연구생",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "이름 (영문)",
+                  "widget": "string"
+                },
+                {
+                  "name": "topic",
+                  "label": "연구 주제",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "required": false,
+                  "name": "email",
+                  "label": "이메일",
+                  "widget": "string"
+                },
+                {
+                  "required": false,
+                  "name": "photo",
+                  "label": "사진",
+                  "widget": "image"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "summary": "{{fields.name}}"
+            },
+            {
+              "name": "alumni",
+              "label": "졸업생",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "이름 (영문)",
+                  "widget": "string"
+                },
+                {
+                  "name": "note",
+                  "label": "과정",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "affiliation",
+                  "label": "현 소속",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "position",
+                  "label": "직책",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "required": false,
+                  "name": "email",
+                  "label": "이메일",
+                  "widget": "string"
+                },
+                {
+                  "required": false,
+                  "name": "photo",
+                  "label": "사진",
+                  "widget": "image"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "summary": "{{fields.name}}"
+            },
+            {
+              "name": "pi",
+              "label": "지도교수",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "이름",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "직함",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "keywords",
+                  "label": "연구 키워드",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ],
+                  "collapsed": true,
+                  "required": false,
+                  "summary": "{{fields.ko}} {{fields.en}}"
+                },
+                {
+                  "name": "experience",
+                  "label": "경력",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "period",
+                      "label": "기간",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "role",
+                      "label": "직책·학위",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "org",
+                      "label": "기관",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    }
+                  ],
+                  "collapsed": true,
+                  "required": false,
+                  "summary": "{{fields.period.ko}} {{fields.role.ko}}"
+                },
+                {
+                  "name": "education",
+                  "label": "학력",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "period",
+                      "label": "기간",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "role",
+                      "label": "직책·학위",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "org",
+                      "label": "기관",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    }
+                  ],
+                  "collapsed": true,
+                  "required": false,
+                  "summary": "{{fields.period.ko}} {{fields.role.ko}}"
+                },
+                {
+                  "required": false,
+                  "name": "photo",
+                  "label": "사진",
+                  "widget": "image"
+                }
+              ],
+              "collapsed": true
+            }
+          ]
+        },
+        {
+          "name": "publications",
+          "label": "논문·학회발표",
+          "file": "data/publications.json",
+          "fields": [
+            {
+              "name": "publications",
+              "label": "논문·학회발표",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "type",
+                  "label": "구분",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "value": "journal",
+                      "label": "저널 논문"
+                    },
+                    {
+                      "value": "conference",
+                      "label": "학회 발표"
+                    }
+                  ],
+                  "default": "journal"
+                },
+                {
+                  "required": false,
+                  "name": "no",
+                  "label": "번호",
+                  "widget": "number",
+                  "value_type": "int"
+                },
+                {
+                  "name": "year",
+                  "label": "연도",
+                  "widget": "number",
+                  "value_type": "int"
+                },
+                {
+                  "name": "title",
+                  "label": "제목",
+                  "widget": "string"
+                },
+                {
+                  "name": "authors",
+                  "label": "저자",
+                  "widget": "string",
+                  "hint": "† 제1저자, * 교신저자"
+                },
+                {
+                  "name": "venue",
+                  "label": "저널·학회명",
+                  "widget": "string"
+                },
+                {
+                  "name": "metric",
+                  "label": "지표 (IF 등)",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "required": false,
+                  "name": "url",
+                  "label": "논문 주소",
+                  "widget": "string"
+                },
+                {
+                  "required": false,
+                  "name": "figure",
+                  "label": "대표 그림",
+                  "widget": "image"
+                },
+                {
+                  "name": "press",
+                  "label": "보도 링크",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "label",
+                      "label": "버튼 이름",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "url",
+                      "label": "주소",
+                      "widget": "string"
+                    }
+                  ],
+                  "collapsed": true,
+                  "required": false
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "root": true,
+              "summary": "{{fields.year}} {{fields.title}}",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "awards",
+          "label": "수상",
+          "file": "data/awards.json",
+          "fields": [
+            {
+              "name": "awards",
+              "label": "수상",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "date",
+                  "label": "연월",
+                  "widget": "string",
+                  "hint": "예: 2026-12",
+                  "pattern": [
+                    "^\\d{4}-\\d{2}(-\\d{2})?$",
+                    "예: 2026-12"
+                  ]
+                },
+                {
+                  "name": "title",
+                  "label": "수상명",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "org",
+                  "label": "수여 기관",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "detail",
+                  "label": "상세",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "text"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "text"
+                    }
+                  ]
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "root": true,
+              "summary": "{{fields.date}} {{fields.title.ko}}",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "patents",
+          "label": "특허",
+          "file": "data/patents.json",
+          "fields": [
+            {
+              "name": "patents",
+              "label": "특허",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "year",
+                  "label": "연도",
+                  "widget": "number",
+                  "value_type": "int"
+                },
+                {
+                  "name": "country",
+                  "label": "국가",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "value": "South Korea",
+                      "label": "대한민국"
+                    },
+                    {
+                      "value": "United States",
+                      "label": "미국"
+                    },
+                    {
+                      "value": "Japan",
+                      "label": "일본"
+                    }
+                  ],
+                  "default": "South Korea"
+                },
+                {
+                  "name": "title",
+                  "label": "발명 명칭",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "number",
+                  "label": "등록번호",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "root": true,
+              "summary": "{{fields.year}} {{fields.title.ko}}",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "projects",
+          "label": "연구 과제",
+          "file": "data/projects.json",
+          "fields": [
+            {
+              "name": "ongoing",
+              "label": "진행 중",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "과제명",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "sponsor",
+                  "label": "지원 기관",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "period",
+                  "label": "기간",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "note",
+                  "label": "비고(금액 등)",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "pi",
+                  "label": "연구책임자(PI)",
+                  "widget": "boolean",
+                  "default": false,
+                  "required": false
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "summary": "{{fields.title.ko}}",
+              "add_to_top": true
+            },
+            {
+              "name": "completed",
+              "label": "완료",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "과제명",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "sponsor",
+                  "label": "지원 기관",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "period",
+                  "label": "기간",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "note",
+                  "label": "비고(금액 등)",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "pi",
+                  "label": "연구책임자(PI)",
+                  "widget": "boolean",
+                  "default": false,
+                  "required": false
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "summary": "{{fields.title.ko}}",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "lectures",
+          "label": "강의 자료",
+          "file": "data/lectures.json",
+          "fields": [
+            {
+              "name": "lectures",
+              "label": "학기",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "year",
+                  "label": "연도",
+                  "widget": "number",
+                  "value_type": "int"
+                },
+                {
+                  "name": "term",
+                  "label": "학기",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "courses",
+                  "label": "강의",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "name",
+                      "label": "강의명",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "sections",
+                      "label": "묶음 (강의노트·풀이·부록)",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "title",
+                          "label": "묶음 이름",
+                          "widget": "object",
+                          "fields": [
+                            {
+                              "required": false,
+                              "name": "ko",
+                              "label": "한국어",
+                              "widget": "string"
+                            },
+                            {
+                              "required": false,
+                              "name": "en",
+                              "label": "English",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "items",
+                          "label": "자료",
+                          "widget": "list",
+                          "fields": [
+                            {
+                              "name": "title",
+                              "label": "자료 이름",
+                              "widget": "object",
+                              "fields": [
+                                {
+                                  "required": false,
+                                  "name": "ko",
+                                  "label": "한국어",
+                                  "widget": "string"
+                                },
+                                {
+                                  "required": false,
+                                  "name": "en",
+                                  "label": "English",
+                                  "widget": "string"
+                                }
+                              ]
+                            },
+                            {
+                              "name": "links",
+                              "label": "파일 링크",
+                              "widget": "list",
+                              "fields": [
+                                {
+                                  "name": "url",
+                                  "label": "주소 (Dropbox 등)",
+                                  "widget": "string"
+                                },
+                                {
+                                  "name": "label",
+                                  "label": "버튼 이름 (링크가 2개 이상일 때만)",
+                                  "widget": "object",
+                                  "fields": [
+                                    {
+                                      "required": false,
+                                      "name": "ko",
+                                      "label": "한국어",
+                                      "widget": "string"
+                                    },
+                                    {
+                                      "required": false,
+                                      "name": "en",
+                                      "label": "English",
+                                      "widget": "string"
+                                    }
+                                  ],
+                                  "collapsed": true
+                                }
+                              ],
+                              "collapsed": true,
+                              "required": false
+                            }
+                          ],
+                          "collapsed": true,
+                          "required": false,
+                          "summary": "{{fields.title.ko}}{{fields.title.en}}"
+                        }
+                      ],
+                      "collapsed": true,
+                      "required": false,
+                      "summary": "{{fields.title.ko}}"
+                    }
+                  ],
+                  "collapsed": true,
+                  "required": false,
+                  "summary": "{{fields.name.ko}}"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "root": true,
+              "summary": "{{fields.year}} {{fields.term.ko}}",
+              "add_to_top": true
+            }
+          ]
+        },
+        {
+          "name": "facility",
+          "label": "연구 장비",
+          "file": "data/facility.json",
+          "fields": [
+            {
+              "name": "facility",
+              "label": "장비 분류",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "key",
+                  "label": "분류 ID (바꾸지 마세요)",
+                  "widget": "string"
+                },
+                {
+                  "name": "title",
+                  "label": "분류 이름",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "items",
+                  "label": "장비",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "id",
+                      "label": "장비 ID (자동)",
+                      "widget": "uuid"
+                    },
+                    {
+                      "name": "name",
+                      "label": "모델명",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "type",
+                      "label": "장비 종류",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "required": false,
+                      "name": "photo",
+                      "label": "사진",
+                      "widget": "image"
+                    },
+                    {
+                      "name": "features",
+                      "label": "특징",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ],
+                      "collapsed": true,
+                      "required": false,
+                      "summary": "{{fields.ko}} {{fields.en}}"
+                    },
+                    {
+                      "name": "specs",
+                      "label": "사양",
+                      "widget": "list",
+                      "fields": [
+                        {
+                          "name": "label",
+                          "label": "항목",
+                          "widget": "object",
+                          "fields": [
+                            {
+                              "required": false,
+                              "name": "ko",
+                              "label": "한국어",
+                              "widget": "string"
+                            },
+                            {
+                              "required": false,
+                              "name": "en",
+                              "label": "English",
+                              "widget": "string"
+                            }
+                          ]
+                        },
+                        {
+                          "name": "value",
+                          "label": "값",
+                          "widget": "object",
+                          "fields": [
+                            {
+                              "required": false,
+                              "name": "ko",
+                              "label": "한국어",
+                              "widget": "string"
+                            },
+                            {
+                              "required": false,
+                              "name": "en",
+                              "label": "English",
+                              "widget": "string"
+                            }
+                          ]
+                        }
+                      ],
+                      "collapsed": true,
+                      "required": false,
+                      "summary": "{{fields.label.ko}}"
+                    },
+                    {
+                      "name": "basis",
+                      "label": "사양 출처 종류",
+                      "widget": "select",
+                      "options": [
+                        {
+                          "value": "lab",
+                          "label": "연구실 기존 홈페이지"
+                        },
+                        {
+                          "value": "maker",
+                          "label": "제조사 자료"
+                        },
+                        {
+                          "value": "reseller",
+                          "label": "판매처 자료"
+                        }
+                      ],
+                      "required": false
+                    },
+                    {
+                      "required": false,
+                      "name": "source",
+                      "label": "출처 주소",
+                      "widget": "string"
+                    }
+                  ],
+                  "collapsed": true,
+                  "required": false,
+                  "summary": "{{fields.name}}"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "root": true,
+              "summary": "{{fields.title.ko}}",
+              "allow_add": false,
+              "allow_remove": false
+            }
+          ]
+        },
+        {
+          "name": "research",
+          "label": "연구 분야",
+          "file": "data/research.json",
+          "fields": [
+            {
+              "name": "topics",
+              "label": "주요 연구 주제",
+              "widget": "list",
+              "fields": [
+                {
+                  "required": false,
+                  "name": "ko",
+                  "label": "한국어",
+                  "widget": "string"
+                },
+                {
+                  "required": false,
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "summary": "{{fields.ko}} {{fields.en}}"
+            },
+            {
+              "name": "ongoing",
+              "label": "진행 중 연구",
+              "widget": "list",
+              "fields": [
+                {
+                  "required": false,
+                  "name": "ko",
+                  "label": "한국어",
+                  "widget": "string"
+                },
+                {
+                  "required": false,
+                  "name": "en",
+                  "label": "English",
+                  "widget": "string"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "summary": "{{fields.ko}} {{fields.en}}"
+            },
+            {
+              "name": "previous",
+              "label": "이전 연구",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "group",
+                  "label": "분야",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "required": false,
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "required": false,
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "required": false,
+                  "name": "image",
+                  "label": "대표 사진",
+                  "widget": "image"
+                },
+                {
+                  "name": "items",
+                  "label": "항목",
+                  "widget": "list",
+                  "fields": [
+                    {
+                      "name": "name",
+                      "label": "이름",
+                      "widget": "object",
+                      "fields": [
+                        {
+                          "required": false,
+                          "name": "ko",
+                          "label": "한국어",
+                          "widget": "string"
+                        },
+                        {
+                          "required": false,
+                          "name": "en",
+                          "label": "English",
+                          "widget": "string"
+                        }
+                      ]
+                    },
+                    {
+                      "name": "images",
+                      "label": "사진",
+                      "widget": "image",
+                      "multiple": true,
+                      "required": false
+                    }
+                  ],
+                  "collapsed": true,
+                  "required": false,
+                  "summary": "{{fields.name.ko}}"
+                }
+              ],
+              "collapsed": true,
+              "required": false,
+              "summary": "{{fields.group.ko}}"
+            }
+          ]
+        },
+        {
+          "name": "site",
+          "label": "연구실 기본 정보",
+          "file": "data/site.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "약칭",
+              "widget": "string"
+            },
+            {
+              "name": "fullName",
+              "label": "연구실 영문명",
+              "widget": "string"
+            },
+            {
+              "name": "university",
+              "label": "대학명",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "ko",
+                  "label": "한국어",
+                  "widget": "text"
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "affiliation",
+              "label": "소속",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "ko",
+                  "label": "한국어",
+                  "widget": "text"
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "tagline",
+              "label": "소개 문구",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "ko",
+                  "label": "한국어",
+                  "widget": "text"
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "recruiting",
+              "label": "모집 안내 (짧게)",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "ko",
+                  "label": "한국어",
+                  "widget": "text"
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "recruitingDetail",
+              "label": "모집 안내 (자세히)",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "ko",
+                  "label": "한국어",
+                  "widget": "text"
+                },
+                {
+                  "name": "en",
+                  "label": "English",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "name": "email",
+              "label": "교수 이메일",
+              "widget": "string"
+            },
+            {
+              "name": "scholar",
+              "label": "Google Scholar 주소",
+              "widget": "string"
+            },
+            {
+              "name": "department",
+              "label": "학과 사이트 주소",
+              "widget": "string"
+            },
+            {
+              "required": true,
+              "name": "logo",
+              "label": "로고",
+              "widget": "image"
+            },
+            {
+              "name": "location",
+              "label": "찾아오는 길",
+              "widget": "object",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "장소 이름",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "room",
+                  "label": "호실",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "address",
+                  "label": "주소",
+                  "widget": "object",
+                  "fields": [
+                    {
+                      "name": "ko",
+                      "label": "한국어",
+                      "widget": "string"
+                    },
+                    {
+                      "name": "en",
+                      "label": "English",
+                      "widget": "string"
+                    }
+                  ]
+                },
+                {
+                  "name": "query",
+                  "label": "지도 검색어",
+                  "widget": "string"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

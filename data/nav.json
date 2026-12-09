@@ -1,0 +1,111 @@
+[
+  {
+    "href": "index.html",
+    "label": {
+      "ko": "홈",
+      "en": "Home"
+    }
+  },
+  {
+    "href": "research.html",
+    "label": {
+      "ko": "연구",
+      "en": "Research"
+    }
+  },
+  {
+    "href": "people.html",
+    "label": {
+      "ko": "구성원",
+      "en": "People"
+    }
+  },
+  {
+    "href": "publications.html",
+    "label": {
+      "ko": "성과",
+      "en": "Achievements"
+    },
+    "sub": [
+      {
+        "href": "publications.html",
+        "label": {
+          "ko": "논문",
+          "en": "Publications"
+        }
+      },
+      {
+        "href": "conferences.html",
+        "label": {
+          "ko": "학회",
+          "en": "Conferences"
+        }
+      },
+      {
+        "href": "patents.html",
+        "label": {
+          "ko": "특허",
+          "en": "Patents"
+        }
+      },
+      {
+        "href": "awards.html",
+        "label": {
+          "ko": "수상",
+          "en": "Awards"
+        }
+      },
+      {
+        "href": "projects.html",
+        "label": {
+          "ko": "과제",
+          "en": "Projects"
+        }
+      }
+    ]
+  },
+  {
+    "href": "news.html",
+    "label": {
+      "ko": "소식",
+      "en": "News"
+    }
+  },
+  {
+    "href": "facility.html",
+    "label": {
+      "ko": "더보기",
+      "en": "More"
+    },
+    "sub": [
+      {
+        "href": "facility.html",
+        "label": {
+          "ko": "시설",
+          "en": "Facilities"
+        }
+      },
+      {
+        "href": "gallery.html",
+        "label": {
+          "ko": "갤러리",
+          "en": "Gallery"
+        }
+      },
+      {
+        "href": "lectures.html",
+        "label": {
+          "ko": "강의",
+          "en": "Lectures"
+        }
+      }
+    ]
+  },
+  {
+    "href": "contact.html",
+    "label": {
+      "ko": "문의",
+      "en": "Contact"
+    }
+  }
+]

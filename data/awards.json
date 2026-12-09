@@ -1,9 +1,103 @@
 [
-  { "date": "2026-06", "title": "반도체특성화대학 캡스톤디자인 경진대회 본선 — 대상, 최우수상", "org": "한국전기전자재료학회", "detail": "대상: 상변화열전달 기반 에너지 하베스팅 전자 냉각 시스템 구현 / 최우수상: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템" },
-  { "date": "2026-05", "title": "반도체특성화대학 캡스톤 디자인 경진대회 예선 — 대상, 금상", "org": "", "detail": "연구실 소속 3개 팀이 예선을 통과했고, 2개 팀이 각각 대상과 금상을 수상" },
-  { "date": "2025-06", "title": "Merit Prize (KIEEME)", "org": "KIEEME", "detail": "Woojoong — Evaporation based thermal management device with electricity generation capability" },
-  { "date": "2025-06", "title": "Excellence Prize (KIEEME)", "org": "KIEEME", "detail": "Seongjun and Jiwon — Porous Passive Cooling Solution Using Paraffin" },
-  { "date": "2025-05", "title": "Bronze Prize ×2, Encouragement Prize (school contest)", "org": "", "detail": "Woojoong (Bronze) — Evaporation based thermal management device with electricity generation capability / Seongjun and Jiwon (Bronze) — Porous Passive Cooling Solution Using Paraffin / Seongjung (Encouragement) — Liquid Metal-Based Thermal Management Materials for Semiconductors" },
-  { "date": "2022-04", "title": "Best Thesis Award", "org": "The Korea Society of Mechanical Engineers", "detail": "Seungtae Oh — Nano-engineered Surfaces with Tailored Wetting and Optical Properties for Clean Energy Applications" },
-  { "date": "2020-05", "title": "Best Paper Award", "org": "The Korea Society of Mechanical Engineers", "detail": "Seungtae Oh — Penetration Dynamics of Water Droplet on Janus Mesh" }
+  {
+    "date": "2026-06",
+    "title": {
+      "ko": "반도체특성화대학 캡스톤디자인 경진대회 본선 — 대상, 최우수상",
+      "en": "Semiconductor Specialized University Capstone Design Competition, final round — Grand Prize, Top Excellence Prize"
+    },
+    "org": {
+      "ko": "한국전기전자재료학회",
+      "en": "The Korean Institute of Electrical and Electronic Material Engineers (KIEEME)"
+    },
+    "detail": {
+      "ko": "대상: 상변화열전달 기반 에너지 하베스팅 전자 냉각 시스템 구현 / 최우수상: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템",
+      "en": "Grand Prize: Energy-harvesting electronics cooling system based on phase-change heat transfer / Top Excellence Prize: Passive cooling system with paraffin heat transfer enhanced by porous metal"
+    }
+  },
+  {
+    "date": "2026-05",
+    "title": {
+      "ko": "반도체특성화대학 캡스톤 디자인 경진대회 예선 — 대상, 금상",
+      "en": "Semiconductor Specialized University Capstone Design Competition, preliminary round — Grand Prize, Gold Prize"
+    },
+    "org": {
+      "en": ""
+    },
+    "detail": {
+      "ko": "연구실 소속 3개 팀이 예선을 통과했고, 2개 팀이 각각 대상과 금상을 수상",
+      "en": "Three lab teams passed the preliminary round; two of them won the Grand Prize and the Gold Prize, respectively"
+    }
+  },
+  {
+    "date": "2025-06",
+    "title": {
+      "ko": "장려상 (KIEEME)",
+      "en": "Merit Prize (KIEEME)"
+    },
+    "org": {
+      "en": "KIEEME"
+    },
+    "detail": {
+      "ko": "Woojoong — 전력 생산이 가능한 증발 기반 열관리 장치",
+      "en": "Woojoong — Evaporation-based thermal management device with electricity generation capability"
+    }
+  },
+  {
+    "date": "2025-06",
+    "title": {
+      "ko": "우수상 (KIEEME)",
+      "en": "Excellence Prize (KIEEME)"
+    },
+    "org": {
+      "en": "KIEEME"
+    },
+    "detail": {
+      "ko": "Seongjun, Jiwon — 파라핀을 이용한 다공성 패시브 냉각 솔루션",
+      "en": "Seongjun and Jiwon — Porous Passive Cooling Solution Using Paraffin"
+    }
+  },
+  {
+    "date": "2025-05",
+    "title": {
+      "ko": "동상 2건, 장려상 (교내 경진대회)",
+      "en": "Bronze Prize ×2, Encouragement Prize (school contest)"
+    },
+    "org": {
+      "en": ""
+    },
+    "detail": {
+      "ko": "Woojoong (동상) — 전력 생산이 가능한 증발 기반 열관리 장치 / Seongjun, Jiwon (동상) — 파라핀을 이용한 다공성 패시브 냉각 솔루션 / Seongjung (장려상) — 반도체용 액체금속 기반 열관리 소재",
+      "en": "Woojoong (Bronze) — Evaporation-based thermal management device with electricity generation capability / Seongjun and Jiwon (Bronze) — Porous Passive Cooling Solution Using Paraffin / Seongjung (Encouragement) — Liquid Metal-Based Thermal Management Materials for Semiconductors"
+    }
+  },
+  {
+    "date": "2022-04",
+    "title": {
+      "ko": "우수 학위논문상",
+      "en": "Best Thesis Award"
+    },
+    "org": {
+      "ko": "대한기계학회",
+      "en": "The Korean Society of Mechanical Engineers"
+    },
+    "detail": {
+      "ko": "Seungtae Oh — 청정에너지 응용을 위한 젖음성 및 광학 특성이 설계된 나노 구조 표면",
+      "en": "Seungtae Oh — Nano-engineered Surfaces with Tailored Wetting and Optical Properties for Clean Energy Applications"
+    }
+  },
+  {
+    "date": "2020-05",
+    "title": {
+      "ko": "우수논문상",
+      "en": "Best Paper Award"
+    },
+    "org": {
+      "ko": "대한기계학회",
+      "en": "The Korean Society of Mechanical Engineers"
+    },
+    "detail": {
+      "ko": "Seungtae Oh — 자누스 메시 위 물방울의 침투 동역학",
+      "en": "Seungtae Oh — Penetration Dynamics of Water Droplet on Janus Mesh"
+    }
+  }
 ]

@@ -2,529 +2,868 @@
   {
     "date": "2026-06-26",
     "tag": "award",
-    "title": "반도체특성화대학 캡스톤디자인 경진대회",
+    "title": {
+      "ko": "반도체특성화대학 캡스톤디자인 경진대회",
+      "en": "Semiconductor Specialized University Capstone Design Competition"
+    },
     "lines": [
-      "연구실 소속 인원과 반도체 복수 전공 인원들로 구성된 3개의 조 본선 진행",
-      "2개의 조가 대상과 최우수상 수상",
-      "대상: 상변화열전달 기반 에너지 하베스팅 전자 냉각 시스템 구현",
-      "최우수상: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템",
-      "학회명: 한국전기전자재료학회"
+      {
+        "ko": "연구실 소속 인원과 반도체 복수 전공 인원으로 구성된 3개 조 본선 진출",
+        "en": "Three teams of lab members and semiconductor double-majors advanced to the finals"
+      },
+      {
+        "ko": "2개의 조가 대상과 최우수상 수상",
+        "en": "Two teams won the Grand Prize and the Top Excellence Prize"
+      },
+      {
+        "ko": "대상: 상변화열전달 기반 에너지 하베스팅 전자 냉각 시스템 구현",
+        "en": "Grand Prize: Energy-harvesting electronics cooling system based on phase-change heat transfer"
+      },
+      {
+        "ko": "최우수상: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템",
+        "en": "Top Excellence Prize: Passive cooling system with paraffin heat transfer enhanced by porous metal"
+      },
+      {
+        "ko": "학회명: 한국전기전자재료학회",
+        "en": "Society: The Korean Institute of Electrical and Electronic Material Engineers (KIEEME)"
+      }
     ],
     "images": [
-      "assets/news/2026-06-26-00.jpg"
+      "/assets/news/2026-06-26-00.jpg"
     ]
   },
   {
     "date": "2026-06-11",
     "tag": "news",
-    "title": "'AI x 수소 지역에너지혁신연구센터' 설명회",
+    "title": {
+      "ko": "'AI x 수소 지역에너지혁신연구센터' 설명회",
+      "en": "Briefing session: 'AI x Hydrogen Regional Energy Innovation Research Center'"
+    },
     "lines": [
-      "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업 관련 설명 및 각 연구실 연구 내용·성과 설명회 실시",
-      "센터명: AI 기반 수소 모빌리티 부품 지역에너지혁신연구센터",
-      "각 연구실에 수소에너지, 에너지 및 열관리 분야 연구원 모집"
+      {
+        "ko": "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업 관련 설명 및 각 연구실 연구 내용·성과 설명회 실시",
+        "en": "Held a briefing on the Regional Energy Innovation Research Center project, co-planned by our lab and the research teams of Profs. Jae-Bum Pyo and Joongbae Kim (Dept. of Mechanical & Automotive Engineering), with presentations of each lab's research and achievements"
+      },
+      {
+        "ko": "센터명: AI 기반 수소 모빌리티 부품 지역에너지혁신연구센터",
+        "en": "Center: AI-based Hydrogen Mobility Components Regional Energy Innovation Research Center"
+      },
+      {
+        "ko": "각 연구실에 수소에너지, 에너지 및 열관리 분야 연구원 모집",
+        "en": "Each lab is recruiting researchers in hydrogen energy, energy and thermal management"
+      }
     ],
     "images": [
-      "assets/news/2026-06-11-01.jpg"
+      "/assets/news/2026-06-11-01.jpg"
     ]
   },
   {
     "date": "2026-05-11",
     "tag": "award",
-    "title": "반도체특성화대학 캡스톤 디자인 경진대회 예선전 수상",
+    "title": {
+      "ko": "반도체특성화대학 캡스톤 디자인 경진대회 예선전 수상",
+      "en": "Prizes at the Semiconductor Specialized University Capstone Design Competition (preliminary round)"
+    },
     "lines": [
-      "연구실 소속 팀 3개가 캡스톤 디자인 경진대회 예선전 통과",
-      "2개 조는 각각 대상과 금상 수상",
-      "Title: 액적 기반의 전력 생산이 가능한 전자장비 열관리 시스템 개발",
-      "Title: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템",
-      "Title: 열 결로 생성 액체금속 기반 열계면 물질 개발"
+      {
+        "ko": "연구실 소속 팀 3개가 캡스톤 디자인 경진대회 예선전 통과",
+        "en": "Three lab teams passed the capstone design competition preliminary round"
+      },
+      {
+        "ko": "2개 조는 각각 대상과 금상 수상",
+        "en": "Two teams won the Grand Prize and the Gold Prize, respectively"
+      },
+      {
+        "ko": "제목: 액적 기반의 전력 생산이 가능한 전자장비 열관리 시스템 개발",
+        "en": "Title: Development of an electronics thermal management system capable of droplet-based power generation"
+      },
+      {
+        "ko": "제목: 다공성 금속을 통한 파라핀 열전달 성능이 향상된 패시브 쿨링 시스템",
+        "en": "Title: Passive cooling system with paraffin heat transfer enhanced by porous metal"
+      },
+      {
+        "ko": "제목: 열 결로 생성 액체금속 기반 열계면 물질 개발",
+        "en": "Title: Development of liquid-metal-based thermal interface materials with thermal condensation generation"
+      }
     ],
     "images": [
-      "assets/news/2026-05-11-02.jpg"
+      "/assets/news/2026-05-11-02.jpg"
     ]
   },
   {
     "date": "2026-04-30",
     "tag": "grant",
-    "title": "'지역에너지혁신연구센터' 사업 선정",
+    "title": {
+      "ko": "'지역에너지혁신연구센터' 사업 선정",
+      "en": "Selected for the 'Regional Energy Innovation Research Center' program"
+    },
     "lines": [
-      "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업이 최종 선정되었습니다. (주무부처: 기후에너지환경부, 전문기관: 한국에너지기술평가원)",
-      "센터명: AI 기반 수소 모빌리티 부품 지역에너지혁신연구센터",
-      "보도: 매일일보, 뉴시스, 데일리한국 등"
+      {
+        "ko": "우리 연구실과 기계자동차공학부 표재범·김중배 교수님 연구팀이 공동 기획한 「지역에너지혁신연구센터」 사업이 최종 선정되었습니다. (주무부처: 기후에너지환경부, 전문기관: 한국에너지기술평가원)",
+        "en": "The Regional Energy Innovation Research Center project, co-planned by our lab and the research teams of Profs. Jae-Bum Pyo and Joongbae Kim (Dept. of Mechanical & Automotive Engineering), has been finally selected. (Lead ministry: Ministry of Climate, Energy and Environment; managing agency: Korea Institute of Energy Technology Evaluation and Planning)"
+      },
+      {
+        "ko": "센터명: AI 기반 수소 모빌리티 부품 지역에너지혁신연구센터",
+        "en": "Center: AI-based Hydrogen Mobility Components Regional Energy Innovation Research Center"
+      },
+      {
+        "ko": "보도: 매일일보, 뉴시스, 데일리한국 등",
+        "en": "Press coverage: Maeil Ilbo, Newsis, Daily Hankook, etc."
+      }
     ],
     "images": [
-      "assets/news/2026-04-30-03.jpg"
+      "/assets/news/2026-04-30-03.jpg"
     ]
   },
   {
     "date": "2026-03-01",
     "tag": "grant",
-    "title": "'BK21' 사업 참여",
+    "title": {
+      "ko": "'BK21' 사업 참여",
+      "en": "Joined the 'BK21' program"
+    },
     "lines": [
-      "우리 연구실이 교육부 BK 21 사업에 참여하게 되었습니다.",
-      "사업단명: 친환경 미래자동차 소재부품공정 창의인재양성 사업단"
+      {
+        "ko": "우리 연구실이 교육부 BK21 사업에 참여하게 되었습니다.",
+        "en": "Our lab has joined the BK21 program of the Ministry of Education."
+      },
+      {
+        "ko": "사업단명: 친환경 미래자동차 소재부품공정 창의인재양성 사업단",
+        "en": "Project group: Creative Talent Development Group for Materials, Parts and Processes of Eco-friendly Future Vehicles"
+      }
     ],
     "images": [
-      "assets/news/2026-03-01-04.jpg"
+      "/assets/news/2026-03-01-04.jpg"
     ]
   },
   {
     "date": "2026-02-04",
     "tag": "paper",
-    "title": "New paper — Korean Journal of Chemical Engineering",
+    "title": {
+      "ko": "논문 게재 — Korean Journal of Chemical Engineering",
+      "en": "New paper — Korean Journal of Chemical Engineering"
+    },
     "lines": [
-      "Char Contribution as Heterogeneous Reaction To NO Reduction During Rice Husk Reburning in a Drop Tube Furnace"
+      {
+        "en": "Char Contribution as Heterogeneous Reaction To NO Reduction During Rice Husk Reburning in a Drop Tube Furnace"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://link.springer.com/article/10.1007/s11814-025-00639-2"
       }
     ],
     "images": [
-      "assets/news/2026-02-04-05.jpg"
+      "/assets/news/2026-02-04-05.jpg"
     ]
   },
   {
     "date": "2025-06-20",
     "tag": "award",
-    "title": "Merit prize (KIEEME)",
+    "title": {
+      "ko": "장려상 (KIEEME)",
+      "en": "Merit Prize (KIEEME)"
+    },
     "lines": [
-      "Woojoong was awarded the Merit Prize by the KIEEME",
-      "Title: Evaporation based thermal management device with electricity generation capability"
+      {
+        "ko": "Woojoong 학생이 한국전기전자재료학회(KIEEME)에서 장려상을 수상했습니다.",
+        "en": "Woojoong was awarded the Merit Prize by the KIEEME"
+      },
+      {
+        "ko": "제목: 전력 생산이 가능한 증발 기반 열관리 장치",
+        "en": "Title: Evaporation-based thermal management device with electricity generation capability"
+      }
     ],
     "images": [
-      "assets/news/2025-06-20-06.jpg"
+      "/assets/news/2025-06-20-06.jpg"
     ]
   },
   {
     "date": "2025-06-20",
     "tag": "award",
-    "title": "Excellence prize (KIEEME)",
+    "title": {
+      "ko": "우수상 (KIEEME)",
+      "en": "Excellence Prize (KIEEME)"
+    },
     "lines": [
-      "Seongjun and Jiwon were awarded the Excellence Prize by the KIEEME",
-      "Title: Porous Passive Cooling Solution Using Paraffin"
+      {
+        "ko": "Seongjun, Jiwon 학생이 한국전기전자재료학회(KIEEME)에서 우수상을 수상했습니다.",
+        "en": "Seongjun and Jiwon were awarded the Excellence Prize by the KIEEME"
+      },
+      {
+        "ko": "제목: 파라핀을 이용한 다공성 패시브 냉각 솔루션",
+        "en": "Title: Porous Passive Cooling Solution Using Paraffin"
+      }
     ],
     "images": [
-      "assets/news/2025-06-20-07.jpg"
+      "/assets/news/2025-06-20-07.jpg"
     ]
   },
   {
     "date": "2025-05-26",
     "tag": "award",
-    "title": "Bronze prize",
+    "title": {
+      "ko": "동상",
+      "en": "Bronze Prize"
+    },
     "lines": [
-      "Woojoong was awarded the Bronze Prize in the school contest.",
-      "Title: Evaporation based thermal management device with electricity generation capability"
+      {
+        "ko": "Woojoong 학생이 교내 경진대회에서 동상을 수상했습니다.",
+        "en": "Woojoong was awarded the Bronze Prize in the school contest."
+      },
+      {
+        "ko": "제목: 전력 생산이 가능한 증발 기반 열관리 장치",
+        "en": "Title: Evaporation-based thermal management device with electricity generation capability"
+      }
     ],
     "images": [
-      "assets/news/2025-05-26-08.jpg"
+      "/assets/news/2025-05-26-08.jpg"
     ]
   },
   {
     "date": "2025-05-26",
     "tag": "award",
-    "title": "Encouragement prize",
+    "title": {
+      "ko": "장려상",
+      "en": "Encouragement Prize"
+    },
     "lines": [
-      "Seongjung was awarded the Encouragement prize in the school contest.",
-      "Title: Liquid Metal-Based Thermal Management Materials for Semiconductors"
+      {
+        "ko": "Seongjung 학생이 교내 경진대회에서 장려상을 수상했습니다.",
+        "en": "Seongjung was awarded the Encouragement Prize in the school contest."
+      },
+      {
+        "ko": "제목: 반도체용 액체금속 기반 열관리 소재",
+        "en": "Title: Liquid Metal-Based Thermal Management Materials for Semiconductors"
+      }
     ],
     "images": [
-      "assets/news/2025-05-26-09.jpg"
+      "/assets/news/2025-05-26-09.jpg"
     ]
   },
   {
     "date": "2025-05-26",
     "tag": "award",
-    "title": "Bronze prize",
+    "title": {
+      "ko": "동상",
+      "en": "Bronze Prize"
+    },
     "lines": [
-      "Seongjun and Jiwon were awarded the Bronze Prize in the school contest.",
-      "Title: Porous Passive Cooling Solution Using Paraffin"
+      {
+        "ko": "Seongjun, Jiwon 학생이 교내 경진대회에서 동상을 수상했습니다.",
+        "en": "Seongjun and Jiwon were awarded the Bronze Prize in the school contest."
+      },
+      {
+        "ko": "제목: 파라핀을 이용한 다공성 패시브 냉각 솔루션",
+        "en": "Title: Porous Passive Cooling Solution Using Paraffin"
+      }
     ],
     "images": [
-      "assets/news/2025-05-26-10.jpg"
+      "/assets/news/2025-05-26-10.jpg"
     ]
   },
   {
     "date": "2024-11-11",
     "tag": "member",
-    "title": "New member",
+    "title": {
+      "ko": "신규 구성원",
+      "en": "New member"
+    },
     "lines": [
-      "[Welcome] Woojoong joined our group as undergraduate research assistants"
+      {
+        "ko": "[환영합니다] Woojoong 학생이 학부연구생으로 합류했습니다.",
+        "en": "[Welcome] Woojoong joined our group as an undergraduate research assistant"
+      }
     ],
     "images": [
-      "assets/news/2024-11-11-11.jpg"
+      "/assets/news/2024-11-11-11.jpg"
     ]
   },
   {
     "date": "2024-09-24",
     "tag": "member",
-    "title": "New member",
+    "title": {
+      "ko": "신규 구성원",
+      "en": "New member"
+    },
     "lines": [
-      "[Welcome] Jiwon joined our group as undergraduate research assistants"
+      {
+        "ko": "[환영합니다] Jiwon 학생이 학부연구생으로 합류했습니다.",
+        "en": "[Welcome] Jiwon joined our group as an undergraduate research assistant"
+      }
     ]
   },
   {
     "date": "2024-07-01",
     "tag": "paper",
-    "title": "New paper — Nano Energy",
+    "title": {
+      "ko": "논문 게재 — Nano Energy",
+      "en": "New paper — Nano Energy"
+    },
     "lines": [
-      "High-powered superhydrophobic pyroelectric generator via droplet impact"
+      {
+        "en": "High-powered superhydrophobic pyroelectric generator via droplet impact"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://www.sciencedirect.com/science/article/pii/S2211285524004300?via%3Dihub"
       }
     ],
     "images": [
-      "assets/news/2024-07-01-13.jpg"
+      "/assets/news/2024-07-01-13.jpg"
     ]
   },
   {
     "date": "2024-06-19",
     "tag": "grant",
-    "title": "New grant",
+    "title": {
+      "ko": "연구비 수혜",
+      "en": "New grant"
+    },
     "lines": [
-      "[Grant] ATEL receives a grant from Kongju National University",
-      "ATEL will be supported by the grant for one year."
+      {
+        "ko": "[연구비] ATEL이 국립공주대학교로부터 연구비를 지원받게 되었습니다.",
+        "en": "[Grant] ATEL receives a grant from Kongju National University"
+      },
+      {
+        "ko": "ATEL은 1년간 연구비를 지원받습니다.",
+        "en": "ATEL will be supported by the grant for one year."
+      }
     ],
     "images": [
-      "assets/news/2024-06-19-14.jpg"
+      "/assets/news/2024-06-19-14.jpg"
     ]
   },
   {
     "date": "2024-06-19",
     "tag": "member",
-    "title": "New member",
+    "title": {
+      "ko": "신규 구성원",
+      "en": "New member"
+    },
     "lines": [
-      "[Welcome] Seongjun and Seongjung joined our group as undergraduate research assistants"
+      {
+        "ko": "[환영합니다] Seongjun, Seongjung 학생이 학부연구생으로 합류했습니다.",
+        "en": "[Welcome] Seongjun and Seongjung joined our group as undergraduate research assistants"
+      }
     ]
   },
   {
     "date": "2024-03-01",
     "tag": "position",
-    "title": "New position",
+    "title": {
+      "ko": "부임",
+      "en": "New position"
+    },
     "lines": [
-      "Please congratulate Dr. Oh on his new position at Kongju National University"
+      {
+        "ko": "오승태 박사의 국립공주대학교 부임을 축하해 주세요.",
+        "en": "Please congratulate Dr. Oh on the new position at Kongju National University"
+      }
     ],
     "images": [
-      "assets/news/2024-03-01-16.jpg"
+      "/assets/news/2024-03-01-16.jpg"
     ]
   },
   {
     "date": "2023-11-15",
     "tag": "paper",
-    "title": "New paper — Physics of Fluids",
+    "title": {
+      "ko": "논문 게재 — Physics of Fluids",
+      "en": "New paper — Physics of Fluids"
+    },
     "lines": [
-      "Effect of superhydrophilic surface on the cavitation behaviors of rotating blades"
+      {
+        "en": "Effect of superhydrophilic surface on the cavitation behaviors of rotating blades"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://pubs.aip.org/aip/pof/article/35/11/113316/2921537/Effect-of-superhydrophilic-surface-on-the"
       }
     ],
     "images": [
-      "assets/news/2023-11-15-17.jpg"
+      "/assets/news/2023-11-15-17.jpg"
     ]
   },
   {
     "date": "2023-07-01",
     "tag": "position",
-    "title": "New position",
+    "title": {
+      "ko": "부임",
+      "en": "New position"
+    },
     "lines": [
-      "Please congratulate Dr. Oh on his new position at University of Illinois at Urbana-Champaign"
+      {
+        "ko": "오승태 박사의 일리노이 대학교 어바나-섐페인(UIUC) 박사후연구원 부임을 축하해 주세요.",
+        "en": "Please congratulate Dr. Oh on the new position as a postdoctoral researcher at the University of Illinois at Urbana-Champaign"
+      }
     ],
     "images": [
-      "assets/news/2023-07-01-18.jpg"
+      "/assets/news/2023-07-01-18.jpg"
     ]
   },
   {
     "date": "2023-06-27",
     "tag": "paper",
-    "title": "New paper — Science of the Total Environment",
+    "title": {
+      "ko": "논문 게재 — Science of the Total Environment",
+      "en": "New paper — Science of the Total Environment"
+    },
     "lines": [
-      "Scalable, Solvent-Free Transparent Film-Based Air Filter with High Particulate Matter 2.5 Filtration Efficiency"
+      {
+        "en": "Scalable, Solvent-Free Transparent Film-Based Air Filter with High Particulate Matter 2.5 Filtration Efficiency"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://www.sciencedirect.com/science/article/abs/pii/S0048969723038202"
       }
     ],
     "images": [
-      "assets/news/2023-06-27-19.jpg"
+      "/assets/news/2023-06-27-19.jpg"
     ]
   },
   {
     "date": "2023-06-14",
     "tag": "talk",
-    "title": "Invited Talk",
+    "title": {
+      "ko": "초청 강연",
+      "en": "Invited Talk"
+    },
     "lines": [
-      "Dr. Oh gives a talk to the research groups of Prof. Mingi Choi at the Seoul National University of Science and Technology"
+      {
+        "ko": "오승태 박사가 서울과학기술대학교 Mingi Choi 교수 연구팀을 대상으로 강연했습니다.",
+        "en": "Dr. Oh gives a talk to the research group of Prof. Mingi Choi at Seoul National University of Science and Technology"
+      }
     ],
     "images": [
-      "assets/news/2023-06-14-20.jpg"
+      "/assets/news/2023-06-14-20.jpg"
     ]
   },
   {
     "date": "2023-06-08",
     "tag": "paper",
-    "title": "New paper — Small",
+    "title": {
+      "ko": "논문 게재 — Small",
+      "en": "New paper — Small"
+    },
     "lines": [
-      "Chirality-Induced Spin Selectivity of Chiral 2D Perovskite Enabling Efficient Spin-Dependent Oxygen Evolution Reaction"
+      {
+        "en": "Chirality-Induced Spin Selectivity of Chiral 2D Perovskite Enabling Efficient Spin-Dependent Oxygen Evolution Reaction"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/smll.202304166"
       }
     ],
     "images": [
-      "assets/news/2023-06-08-21.jpg"
+      "/assets/news/2023-06-08-21.jpg"
     ]
   },
   {
     "date": "2023-06-08",
     "tag": "talk",
-    "title": "Invited Talk",
+    "title": {
+      "ko": "초청 강연",
+      "en": "Invited Talk"
+    },
     "lines": [
-      "Dr. Oh gives a talk to the research groups of Prof. Jaeman Song and Prof. Wonjong Yu at the Kyung Hee University"
+      {
+        "ko": "오승태 박사가 경희대학교 Jaeman Song, Wonjong Yu 교수 연구팀을 대상으로 강연했습니다.",
+        "en": "Dr. Oh gives a talk to the research groups of Prof. Jaeman Song and Prof. Wonjong Yu at Kyung Hee University"
+      }
     ]
   },
   {
     "date": "2023-04",
     "tag": "talk",
-    "title": "Talk",
+    "title": {
+      "ko": "강연",
+      "en": "Talk"
+    },
     "lines": [
-      "Dr. Oh gives a talk at the Korean Society of Mechanical Engineers"
+      {
+        "ko": "오승태 박사가 대한기계학회에서 강연했습니다.",
+        "en": "Dr. Oh gives a talk at the Korean Society of Mechanical Engineers"
+      }
     ],
     "images": [
-      "assets/news/2023-04-23.jpg"
+      "/assets/news/2023-04-23.jpg"
     ]
   },
   {
     "date": "2023-03",
     "tag": "grant",
-    "title": "New grant (Sejong Science Fellowship)",
+    "title": {
+      "ko": "연구비 수혜 (세종과학펠로우십)",
+      "en": "New grant (Sejong Science Fellowship)"
+    },
     "lines": [
-      "Dr. Oh receives a prestigious research fellowship (Sejong Science Fellowship) granted from Ministry of Science and ICT, which is awarded to outstanding young investigators in Korea.",
-      "Dr. Oh will be supported by the fellowship for up to five years."
+      {
+        "ko": "오승태 박사가 과학기술정보통신부의 세종과학펠로우십(국내 우수 젊은 연구자 대상 연구 펠로우십)에 선정되었습니다.",
+        "en": "Dr. Oh receives the Sejong Science Fellowship, a prestigious research fellowship awarded by the Ministry of Science and ICT to outstanding young investigators in Korea."
+      },
+      {
+        "ko": "최대 5년간 펠로우십을 지원받습니다.",
+        "en": "Dr. Oh will be supported by the fellowship for up to five years."
+      }
     ],
     "images": [
-      "assets/news/2023-03-24.jpg"
+      "/assets/news/2023-03-24.jpg"
     ]
   },
   {
     "date": "2022-12",
     "tag": "paper",
-    "title": "New paper — International Communications in Heat and Mass Transfer",
+    "title": {
+      "ko": "논문 게재 — International Communications in Heat and Mass Transfer",
+      "en": "New paper — International Communications in Heat and Mass Transfer"
+    },
     "lines": [
-      "Long-lasting ceria-based anti-frosting surfaces"
+      {
+        "en": "Long-lasting ceria-based anti-frosting surfaces"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://www.sciencedirect.com/science/article/pii/S0735193322006728"
       }
     ],
     "images": [
-      "assets/news/2022-12-25.jpg"
+      "/assets/news/2022-12-25.jpg"
     ]
   },
   {
     "date": "2022-10",
     "tag": "paper",
-    "title": "New paper — Energy Conversion and Management",
+    "title": {
+      "ko": "논문 게재 — Energy Conversion and Management",
+      "en": "New paper — Energy Conversion and Management"
+    },
     "lines": [
-      "An energy-efficient battery thermal management system incorporating a porous metal-based multiscale flow manifold"
+      {
+        "en": "An energy-efficient battery thermal management system incorporating a porous metal-based multiscale flow manifold"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://www.sciencedirect.com/science/article/pii/S019689042200930X"
       }
     ],
     "images": [
-      "assets/news/2022-10-26.jpg"
+      "/assets/news/2022-10-26.jpg"
     ]
   },
   {
     "date": "2022-09",
     "tag": "paper",
-    "title": "New paper — Advanced Science",
+    "title": {
+      "ko": "논문 게재 — Advanced Science",
+      "en": "New paper — Advanced Science"
+    },
     "lines": [
-      "A scalable haze-free anti-reflective hierarchical surface with self-cleaning capability"
+      {
+        "en": "A scalable haze-free anti-reflective hierarchical surface with self-cleaning capability"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/advs.202202781"
       }
     ],
     "images": [
-      "assets/news/2022-09-27.jpg"
+      "/assets/news/2022-09-27.jpg"
     ]
   },
   {
     "date": "2022-07",
     "tag": "paper",
-    "title": "New paper — Progress in Organic Coatings",
+    "title": {
+      "ko": "논문 게재 — Progress in Organic Coatings",
+      "en": "New paper — Progress in Organic Coatings"
+    },
     "lines": [
-      "Organic/inorganic Hybrid Cerium Oxide-based Superhydrophobic Surface with Enhanced Weather Resistance"
+      {
+        "en": "Organic/inorganic Hybrid Cerium Oxide-based Superhydrophobic Surface with Enhanced Weather Resistance"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://www.sciencedirect.com/science/article/pii/S0300944022002958"
       }
     ],
     "images": [
-      "assets/news/2022-07-28.jpg"
+      "/assets/news/2022-07-28.jpg"
     ]
   },
   {
     "date": "2022-04",
     "tag": "award",
-    "title": "Best Paper Award (KSME)",
+    "title": {
+      "ko": "우수논문상 (KSME)",
+      "en": "Best Paper Award (KSME)"
+    },
     "lines": [
-      "Dr. Oh is awarded the best doctoral thesis.",
-      "Topic: Nano-engineered Surfaces with Tailored Wetting and Optical Properties for Clean Energy Applications."
+      {
+        "ko": "오승태 박사가 우수 박사학위논문상을 수상했습니다.",
+        "en": "Dr. Oh receives the Best Doctoral Thesis Award."
+      },
+      {
+        "ko": "주제: 청정에너지 응용을 위한 젖음성 및 광학 특성이 설계된 나노 구조 표면",
+        "en": "Topic: Nano-engineered Surfaces with Tailored Wetting and Optical Properties for Clean Energy Applications."
+      }
     ],
     "images": [
-      "assets/news/2022-04-29.jpg"
+      "/assets/news/2022-04-29.jpg"
     ]
   },
   {
     "date": "2021-08",
     "tag": "paper",
-    "title": "New paper — ACS Applied Materials & Interfaces",
+    "title": {
+      "ko": "논문 게재 — ACS Applied Materials & Interfaces",
+      "en": "New paper — ACS Applied Materials & Interfaces"
+    },
     "lines": [
-      "High-Temperature Carbonized Ceria Thermophotovoltaic Emitter beyond Tungsten"
+      {
+        "en": "High-Temperature Carbonized Ceria Thermophotovoltaic Emitter beyond Tungsten"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://pubs.acs.org/doi/abs/10.1021/acsami.1c10451"
       }
     ],
     "images": [
-      "assets/news/2021-08-30.jpg"
+      "/assets/news/2021-08-30.jpg"
     ]
   },
   {
     "date": "2021-08",
     "tag": "position",
-    "title": "New job",
+    "title": {
+      "ko": "새 소속",
+      "en": "New job"
+    },
     "lines": [
-      "Dr. Oh join the Carbon Neutral R&D Department in Korea Institute of Industrial Technology"
+      {
+        "ko": "오승태 박사가 한국생산기술연구원 탄소중립기술연구부문에 합류했습니다.",
+        "en": "Dr. Oh joins the Carbon Neutral Technology R&D Department of the Korea Institute of Industrial Technology"
+      }
     ],
     "images": [
-      "assets/news/2021-08-31.jpg"
+      "/assets/news/2021-08-31.jpg"
     ]
   },
   {
     "date": "2021-08",
     "tag": "member",
-    "title": "Graduation ceremony",
+    "title": {
+      "ko": "졸업식",
+      "en": "Graduation ceremony"
+    },
     "lines": [
-      "Please congrats graduation of Dr. Seungtae Oh."
+      {
+        "ko": "오승태 박사의 졸업을 축하해 주세요.",
+        "en": "Please congratulate Dr. Seungtae Oh on his graduation."
+      }
     ],
     "images": [
-      "assets/news/2021-08-32.jpg"
+      "/assets/news/2021-08-32.jpg"
     ]
   },
   {
     "date": "2020-05",
     "tag": "award",
-    "title": "Best Paper Award (KSME)",
+    "title": {
+      "ko": "우수논문상 (KSME)",
+      "en": "Best Paper Award (KSME)"
+    },
     "lines": [
-      "Dr. Oh is awarded the best paper.",
-      "Topic: Penetration Dynamics of Water Droplet on Janus Mesh"
+      {
+        "ko": "오승태 박사가 우수논문상을 수상했습니다.",
+        "en": "Dr. Oh receives the Best Paper Award."
+      },
+      {
+        "ko": "주제: 자누스 메시 위 물방울의 침투 동역학",
+        "en": "Topic: Penetration Dynamics of Water Droplet on Janus Mesh"
+      }
     ],
     "images": [
-      "assets/news/2020-05-33.jpg"
+      "/assets/news/2020-05-33.jpg"
     ]
   },
   {
     "date": "2020-12",
     "tag": "paper",
-    "title": "New paper — Colloids and Surfaces A",
+    "title": {
+      "ko": "논문 게재 — Colloids and Surfaces A",
+      "en": "New paper — Colloids and Surfaces A"
+    },
     "lines": [
-      "Reducing Surface Fouling Against Emulsified Oils Using CuO Nanostructured Surfaces"
+      {
+        "en": "Reducing Surface Fouling Against Emulsified Oils Using CuO Nanostructured Surfaces"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://www.sciencedirect.com/science/article/pii/S0927775720315843"
       }
     ],
     "images": [
-      "assets/news/2020-12-34.jpg"
+      "/assets/news/2020-12-34.jpg"
     ]
   },
   {
     "date": "2019-06",
     "tag": "paper",
-    "title": "New paper — Langmuir",
+    "title": {
+      "ko": "논문 게재 — Langmuir",
+      "en": "New paper — Langmuir"
+    },
     "lines": [
-      "Performance Analysis of Gravity-Driven Oil−Water Separation Using Membranes with Special Wettability"
+      {
+        "en": "Performance Analysis of Gravity-Driven Oil−Water Separation Using Membranes with Special Wettability"
+      }
     ],
     "links": [
       {
-        "label": "Paper",
+        "label": {
+          "ko": "논문 보기",
+          "en": "Paper"
+        },
         "url": "https://pubs.acs.org/doi/abs/10.1021/acs.langmuir.9b00993"
       }
     ],
     "images": [
-      "assets/news/2019-06-35.jpg"
+      "/assets/news/2019-06-35.jpg"
     ]
   },
   {
     "date": "2018-12",
     "tag": "conference",
-    "title": "Conference (KSME 2018)",
+    "title": {
+      "ko": "학회 (KSME 2018)",
+      "en": "Conference (KSME 2018)"
+    },
     "lines": [
-      "Seungtae attended KSME fall conference in Gangwon and gave 1 talk.",
-      "Topic: Temperature-independent anti-oil-fouling performance of lubricant impregnated nanostructured surfaces."
+      {
+        "ko": "Seungtae가 강원에서 열린 대한기계학회 추계학술대회에 참석해 1건을 발표했습니다.",
+        "en": "Seungtae attended the KSME fall conference in Gangwon and gave 1 talk."
+      },
+      {
+        "ko": "주제: 윤활유 함침 나노 구조 표면의 온도 비의존적 오일 방오 성능",
+        "en": "Topic: Temperature-independent anti-oil-fouling performance of lubricant impregnated nanostructured surfaces."
+      }
     ],
     "images": [
-      "assets/news/2018-12-36.jpg"
+      "/assets/news/2018-12-36.jpg"
     ]
   },
   {
     "date": "2018-03",
     "tag": "conference",
-    "title": "Conference (Surfcoat Korea 2018)",
+    "title": {
+      "ko": "학회 (Surfcoat Korea 2018)",
+      "en": "Conference (Surfcoat Korea 2018)"
+    },
     "lines": [
-      "Seungtae attended Surfcoat Korea 2018 conference in Songdo Convensia and gave 1 talk.",
-      "Topic: Prediction Model for Oil-water Separation Based on Membranes with Special Wettability."
+      {
+        "ko": "Seungtae가 송도 컨벤시아에서 열린 Surfcoat Korea 2018에 참석해 1건을 발표했습니다.",
+        "en": "Seungtae attended the Surfcoat Korea 2018 conference at Songdo Convensia and gave 1 talk."
+      },
+      {
+        "ko": "주제: 특수 젖음성 분리막 기반 유수 분리 예측 모델",
+        "en": "Topic: Prediction Model for Oil-water Separation Based on Membranes with Special Wettability."
+      }
     ],
     "images": [
-      "assets/news/2018-03-37.jpg"
+      "/assets/news/2018-03-37.jpg"
     ]
   },
   {
     "date": "2017-05",
     "tag": "conference",
-    "title": "Conference (KSME)",
+    "title": {
+      "ko": "학회 (KSME)",
+      "en": "Conference (KSME)"
+    },
     "lines": [
-      "Seungtae present at KSME conference in Bexco",
-      "Topic: Performance Analysis of Membrane-based Oil-Water Separation"
+      {
+        "ko": "Seungtae가 벡스코에서 열린 대한기계학회 학술대회에서 발표했습니다.",
+        "en": "Seungtae presented at the KSME conference at BEXCO"
+      },
+      {
+        "ko": "주제: 분리막 기반 유수 분리 성능 분석",
+        "en": "Topic: Performance Analysis of Membrane-based Oil-Water Separation"
+      }
     ],
     "images": [
-      "assets/news/2017-05-38.jpg"
+      "/assets/news/2017-05-38.jpg"
     ]
   },
   {
     "date": "2016-03",
     "tag": "conference",
-    "title": "Conference (PRTEC 2016)",
+    "title": {
+      "ko": "학회 (PRTEC 2016)",
+      "en": "Conference (PRTEC 2016)"
+    },
     "lines": [
-      "Seungtae present at PRTEC 2016, Hawaii's Big Island, USA, March 13-17, 2016"
+      {
+        "ko": "Seungtae가 2016년 3월 13–17일 미국 하와이 빅아일랜드에서 열린 PRTEC 2016에서 발표했습니다.",
+        "en": "Seungtae presented at PRTEC 2016, held on Hawaii's Big Island, USA, March 13–17, 2016."
+      }
     ],
     "images": [
-      "assets/news/2016-03-39.jpg"
+      "/assets/news/2016-03-39.jpg"
     ]
   }
 ]

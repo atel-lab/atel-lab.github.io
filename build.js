@@ -5,9 +5,41 @@ const path = require("path");
 const ROOT = __dirname;
 const BUILD = Date.now().toString(36); // cache-buster for css/js so embedded copies never use stale assets
 const DIST = path.join(ROOT, "dist");
-const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8"));
 
-const site = read("site.json");
+// ---------- content loading ----------
+// Content is edited through /admin (public/admin). Translatable fields are stored there as {ko, en}.
+const TRANSLATABLE = {
+  "awards.json": ["*.title", "*.org", "*.detail"],
+  "gallery.json": ["*.title"],
+  "lectures.json": ["*.term", "*.courses.*.name"],
+  "news.json": ["*.title", "*.lines.*", "*.links.*.label"],
+  "patents.json": ["*.title"],
+  "people.json": ["pi.keywords.*", "pi.experience.*.role", "pi.experience.*.org", "pi.experience.*.period", "pi.education.*.role", "pi.education.*.org", "pi.education.*.period", "graduate.*.topic", "undergraduate.*.topic", "alumni.*.note", "alumni.*.affiliation", "alumni.*.position"],
+  "projects.json": ["ongoing.*.title", "ongoing.*.sponsor", "ongoing.*.period", "ongoing.*.note", "completed.*.title", "completed.*.sponsor", "completed.*.period", "completed.*.note"],
+  "publications.json": ["*.metric", "*.press.*.label"],
+  "research.json": ["topics.*", "ongoing.*", "previous.*.group", "previous.*.items.*.name"],
+};
+// A string that also carries its translation pair, so templates can keep treating the field as text.
+class Tx extends String {
+  constructor(pair) { super(pair.en || pair.ko || ""); this.pair = pair; }
+}
+function wrap(node, parts) {
+  const [key, ...rest] = parts;
+  if (!node || typeof node !== "object") return;
+  for (const k of key === "*" ? Object.keys(node) : [key]) {
+    if (rest.length) wrap(node[k], rest);
+    else if (node[k] && typeof node[k] === "object") node[k] = node[k].ko || node[k].en ? new Tx(node[k]) : "";
+  }
+}
+// The editor stores uploads as "/assets/..."; pages use relative "assets/...".
+const relative = (k, v) => (typeof v === "string" && v.startsWith("/assets/") ? v.slice(1) : v);
+const read = (f) => {
+  const data = JSON.parse(fs.readFileSync(path.join(ROOT, "data", f), "utf8"), relative);
+  (TRANSLATABLE[f] || []).forEach((p) => wrap(data, p.split(".")));
+  return data;
+};
+
+const site = { ...read("site.json"), nav: read("nav.json") };
 const research = read("research.json");
 const people = read("people.json");
 const pubs = read("publications.json");
@@ -23,7 +55,7 @@ const i18n = read("i18n.json");
 // ---------- helpers ----------
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 // string -> same in both languages; {ko,en} -> two spans toggled by CSS on <html class="lang-en">
-const t = (o) => (typeof o === "string" ? esc(o) : `<span data-l="ko">${esc(o.ko)}</span><span data-l="en">${esc(o.en)}</span>`);
+const t = (o) => (typeof o === "string" || o instanceof String ? esc(o) : !o.ko || !o.en ? esc(o.ko || o.en || "") : `<span data-l="ko">${esc(o.ko)}</span><span data-l="en">${esc(o.en)}</span>`);
 const L = (ko, en) => t({ ko, en });
 // tr(): translate a data string via data/i18n.json (exact match). "Title:"/"Topic:" prefixes are handled; unknown strings stay as-is in both languages.
 const trPair = (s) => {
@@ -31,7 +63,9 @@ const trPair = (s) => {
   return null;
 };
 const tr = (s) => {
-  if (s && typeof s === "object") return t(s);
+  if (s === undefined || s === null) return "";
+  if (s instanceof Tx) return t(s.pair);
+  if (typeof s === "object") return t(s);
   const p = trPair(s);
   if (p) return t(p);
   return esc(s);
@@ -164,8 +198,8 @@ const TAGS = { paper: L("논문", "Paper"), award: L("수상", "Award"), grant: 
 const newsItem = (n) => `<article class="item news-item tag-${n.tag}">
   <span class="item-no">${dot(n.date)}</span>
   <div class="item-main"><p class="tag">${TAGS[n.tag] || n.tag}</p><h3>${tr(n.title)}</h3>
-  <ul>${n.lines.map((l) => `<li>${tr(l)}</li>`).join("")}</ul>
-  ${(n.images || []).length ? `<div class="thumbs">${n.images.map((s) => `<a href="${esc(s)}" data-gallery="news-${n.date}-${esc(n.title)}" data-caption="${esc(dot(n.date) + " · " + (typeof n.title === "string" ? n.title : n.title.en))}"><img src="${esc(s)}" alt="" loading="lazy"></a>`).join("")}</div>` : ""}
+  <ul>${(n.lines || []).map((l) => `<li>${tr(l)}</li>`).join("")}</ul>
+  ${(n.images || []).length ? `<div class="thumbs">${n.images.map((s) => `<a href="${esc(s)}" data-gallery="news-${n.date}-${esc(n.title)}" data-caption="${esc(dot(n.date) + " · " + n.title)}"><img src="${esc(s)}" alt="" loading="lazy"></a>`).join("")}</div>` : ""}
   ${(n.links || []).length ? `<p class="links">${n.links.map((x) => link(x.url, x.label)).join("")}</p>` : ""}</div>
 </article>`;
 
@@ -212,7 +246,7 @@ ${stats([[journals.length, { ko: "저널 논문", en: "Journal articles" }, "a"]
 <section class="section-wrap reveal">
   <div class="section-heading"><div>${kicker("02", "LATEST UPDATES")}<h2>${L("연구실 소식", "Lab News")}</h2></div><a class="arrow-link" href="news.html">${L("소식 더 보기", "More news")} ↗</a></div>
   <div class="card-grid">
-    ${sortedNews.filter((n) => n.date >= "2026").slice(0, 3).map((n, i) => `<a class="card k-${COLORS[i % 4]} news-card" href="news.html"><span class="card-no">${dot(n.date)} · ${TAGS[n.tag]}</span><h3>${tr(n.title)}</h3><p>${tr(n.lines[0])}</p></a>`).join("")}
+    ${sortedNews.filter((n) => n.date >= "2026").slice(0, 3).map((n, i) => `<a class="card k-${COLORS[i % 4]} news-card" href="news.html"><span class="card-no">${dot(n.date)} · ${TAGS[n.tag]}</span><h3>${tr(n.title)}</h3><p>${tr((n.lines || [])[0])}</p></a>`).join("")}
   </div>
 </section>
 
@@ -322,16 +356,17 @@ pages["news.html"] = layout({
 // Lectures: semester accordion > one dropdown per course > file links
 const fileLink = (url, label) => `<a class="file-link" href="${esc(url)}" target="_blank" rel="noopener">${label} <i aria-hidden="true">PDF ↗</i></a>`;
 const lectureRow = (i) => {
-  const body = i.links.length === 0
+  const links = i.links || [];
+  const body = links.length === 0
     ? `<span class="file-none">${tr(i.title)} <i>${L("자료 없음", "No file")}</i></span>`
-    : i.links.length === 1
-      ? fileLink(i.links[0].url, tr(i.title))
-      : `<span class="file-title">${tr(i.title)}</span><span class="file-chips">${i.links.map((l) => fileLink(l.url, t(l.label))).join("")}</span>`;
+    : links.length === 1
+      ? fileLink(links[0].url, tr(i.title))
+      : `<span class="file-title">${tr(i.title)}</span><span class="file-chips">${links.map((l) => fileLink(l.url, t(l.label || {}))).join("")}</span>`;
   return `<li>${body}</li>`;
 };
 const courseBlock = (c) => `<details class="course">
-  <summary><h3>${tr(c.name)}</h3><span class="course-count">${c.sections.reduce((n, s) => n + s.items.reduce((m, i) => m + i.links.length, 0), 0)} ${L("개 자료", "files")}</span></summary>
-  <div class="course-body">${c.sections.map((s) => `<section><h4>${t(s.title)}</h4><ul>${s.items.map(lectureRow).join("")}</ul></section>`).join("")}</div>
+  <summary><h3>${tr(c.name)}</h3><span class="course-count">${c.sections.reduce((n, s) => n + (s.items || []).reduce((m, i) => m + (i.links || []).length, 0), 0)} ${L("개 자료", "files")}</span></summary>
+  <div class="course-body">${c.sections.map((s) => `<section><h4>${t(s.title)}</h4><ul>${(s.items || []).map(lectureRow).join("")}</ul></section>`).join("")}</div>
 </details>`;
 pages["lectures.html"] = layout({
   file: "lectures.html",
@@ -389,22 +424,22 @@ pages["gallery.html"] = layout({
 <section class="section-wrap">${accordion(galleryGroups, (g) => galleryTile(g), { openCount: 2, unit: { ko: "건", en: "entries" }, grid: true })}</section>`
 });
 
-const val = (v) => (typeof v === "string" ? esc(v) : t(v));
+const val = (v) => t(v || "");
 const equipCard = (e) => `<button type="button" class="equip" data-equip="${e.id}" aria-haspopup="dialog">
   <span class="equip-photo"><img src="${esc(e.photo)}" alt="" loading="lazy"></span>
-  <span class="equip-body"><span class="equip-type">${t(e.type)}</span><b>${esc(e.name)}</b><span class="equip-more">${e.specs ? L("특징·사양 보기", "Features & specs") : L("사진 크게 보기", "View photo")} →</span></span>
+  <span class="equip-body"><span class="equip-type">${t(e.type)}</span><b>${esc(e.name)}</b><span class="equip-more">${(e.specs || []).length ? L("특징·사양 보기", "Features & specs") : L("사진 크게 보기", "View photo")} →</span></span>
 </button>`;
 const BASIS = { lab: { ko: "연구실 기존 홈페이지", en: "Lab's previous website" }, maker: { ko: "제조사 자료", en: "Manufacturer document" }, reseller: { ko: "판매처 자료", en: "Distributor listing" } };
-const equipSource = (e) => (e.source ? `<p class="equip-source">${L("출처", "Source")}: <a href="${esc(e.source)}" target="_blank" rel="noopener">${t(BASIS[e.basis])} ↗</a></p>` : "");
+const equipSource = (e) => (e.source && BASIS[e.basis] ? `<p class="equip-source">${L("출처", "Source")}: <a href="${esc(e.source)}" target="_blank" rel="noopener">${t(BASIS[e.basis])} ↗</a></p>` : "");
 const equipDialog = (e) => `<dialog class="equip-dialog" id="equip-${e.id}" aria-label="${esc(e.name)}">
   <button type="button" class="equip-close" aria-label="Close">×</button>
-  <div class="equip-detail${e.specs ? "" : " is-photo"}">
+  <div class="equip-detail${(e.specs || []).length ? "" : " is-photo"}">
     <figure><img src="${esc(e.photo)}" alt="${esc(e.name)}" loading="lazy"></figure>
     <div class="equip-text">
       <p class="equip-type">${t(e.type)}</p>
       <h2>${esc(e.name)}</h2>
-      ${e.features ? `<h3>${L("특징", "Features")}</h3><ul>${e.features.map((x) => `<li>${t(x)}</li>`).join("")}</ul>` : ""}
-      ${e.specs ? `<h3>${L("사양", "Specifications")}</h3><dl>${e.specs.map((r) => `<div><dt>${t(r.label)}</dt><dd>${val(r.value)}</dd></div>`).join("")}</dl>` : `<p class="note">${L("상세 사양은 준비 중입니다.", "Detailed specifications are coming soon.")}</p>`}
+      ${(e.features || []).length ? `<h3>${L("특징", "Features")}</h3><ul>${e.features.map((x) => `<li>${t(x)}</li>`).join("")}</ul>` : ""}
+      ${(e.specs || []).length ? `<h3>${L("사양", "Specifications")}</h3><dl>${e.specs.map((r) => `<div><dt>${t(r.label)}</dt><dd>${val(r.value)}</dd></div>`).join("")}</dl>` : `<p class="note">${L("상세 사양은 준비 중입니다.", "Detailed specifications are coming soon.")}</p>`}
       ${equipSource(e)}
     </div>
   </div>
