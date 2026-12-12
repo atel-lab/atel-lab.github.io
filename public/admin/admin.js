@@ -304,7 +304,7 @@ const TABS = {
     form: (d) => choose('data-nav="research"', "구분", Object.entries(RESEARCH), nav.research)
       + (nav.research === "previous"
         ? choose('data-nav="rgroup"', "분야", db.research.previous.map((g, i) => [i, T(g.group)]), nav.rgroup)
-          + drop("📷 연구 사진 (여러 장 가능)", "image/*", true) + photos(d.images || []) + input("name.ko", "연구 이름", d.name?.ko) + english(input("name.en", "Name", d.name?.en))
+          + drop("📷 연구 사진 (여러 장 가능)", "image/*", true) + photos(d.images || []) + input("name.ko", "연구 이름", d.name?.ko) + english(input("name.en", "Name", d.name?.en)) + input("paper", "관련 논문 링크 <small>선택</small>", d.paper, 'type="url" placeholder="https://"')
         : input("ko", "연구 주제", d.ko) + english(input("en", "Topic", d.en))),
     addImage: (d, p) => (d.images ||= []).push(p),
     removeImage: (d, i) => d.images.splice(i, 1),
@@ -313,7 +313,7 @@ const TABS = {
       if (nav.research === "topics") return `<div class="chips">${withDraft(db.research.topics).map((x, i) => `<span class="chip chip-${"atel"[i % 4]}">${bi(x) || "주제"}</span>`).join("")}</div>`;
       if (nav.research === "ongoing") return `<div class="card-grid">${withDraft(db.research.ongoing).map((x, i) => `<div class="card k-${"atel"[i % 4]}"><span class="card-no">0${i + 1} / ${L("진행 중", "ONGOING")}</span><h3>${bi(x) || "주제"}</h3></div>`).join("")}</div>`;
       const g = db.research.previous[nav.rgroup];
-      return `<div class="prev-grid"><div class="prev k-t"><h3>${bi(g.group)}</h3><ul class="prev-list">${withDraft(g.items).map((x) => `<li><span>${bi(x.name) || "이름"}</span><span class="prev-thumbs">${(x.images || []).map((p) => `<a>${img(p)}</a>`).join("")}</span></li>`).join("")}</ul></div></div>`;
+      return `<div class="prev-grid"><div class="prev k-t"><h3>${bi(g.group)}</h3><ul class="prev-list">${withDraft(g.items).map((x) => `<li><span>${bi(x.name) || "이름"}</span>${x.paper ? ` <a class="chip-link">${L("논문 보기", "Paper")} ↗</a>` : ""}<span class="prev-thumbs">${(x.images || []).map((p) => `<a>${img(p)}</a>`).join("")}</span></li>`).join("")}</ul></div></div>`;
     },
     row: (x) => ({ img: x.images?.[0], title: T(nav.research === "previous" ? x.name : x), sub: "" }),
   },

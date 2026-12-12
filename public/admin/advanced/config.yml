@@ -1557,6 +1557,12 @@
                       "widget": "image",
                       "multiple": true,
                       "required": false
+                    },
+                    {
+                      "name": "paper",
+                      "label": "관련 논문 링크",
+                      "widget": "string",
+                      "required": false
                     }
                   ],
                   "collapsed": true,

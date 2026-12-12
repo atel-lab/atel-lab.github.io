@@ -271,7 +271,7 @@ pages["research.html"] = layout({
 </section>
 <section class="section-wrap reveal">
   ${kicker("03", "PREVIOUS RESEARCH")}
-  <div class="prev-grid">${research.previous.map((g, i) => `<div class="prev k-${COLORS[(i * 2 + 1) % 4]}"><h3>${tr(g.group)}</h3>${g.image ? `<a class="prev-hero" href="${esc(g.image)}" data-gallery="research" data-caption="${esc(g.group)}"><img src="${esc(g.image)}" alt="${esc(g.group)}" loading="lazy"></a>` : ""}<ul class="prev-list">${g.items.map((x) => `<li><span>${tr(x.name)}</span>${(x.images || []).length ? `<span class="prev-thumbs">${x.images.map((s) => `<a href="${esc(s)}" data-gallery="research" data-caption="${esc(g.group + " · " + x.name)}"><img src="${esc(s)}" alt="${esc(x.name)}" loading="lazy"></a>`).join("")}</span>` : ""}</li>`).join("")}</ul></div>`).join("")}</div>
+  <div class="prev-grid">${research.previous.map((g, i) => `<div class="prev k-${COLORS[(i * 2 + 1) % 4]}"><h3>${tr(g.group)}</h3>${g.image ? `<a class="prev-hero" href="${esc(g.image)}" data-gallery="research" data-caption="${esc(g.group)}"><img src="${esc(g.image)}" alt="${esc(g.group)}" loading="lazy"></a>` : ""}<ul class="prev-list">${g.items.map((x) => `<li><span>${tr(x.name)}</span>${x.paper ? ` ${link(x.paper, L("논문 보기", "Paper"))}` : ""}${(x.images || []).length ? `<span class="prev-thumbs">${x.images.map((s) => `<a href="${esc(s)}" data-gallery="research" data-caption="${esc(g.group + " · " + x.name)}"><img src="${esc(s)}" alt="${esc(x.name)}" loading="lazy"></a>`).join("")}</span>` : ""}</li>`).join("")}</ul></div>`).join("")}</div>
 </section>
 ${joinBand}`
 });

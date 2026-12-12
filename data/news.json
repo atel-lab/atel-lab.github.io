@@ -31,6 +31,15 @@
     "images": [
       "/assets/uploads/2026-11-26-ksme-award-certificate.jpg",
       "/assets/uploads/2026-11-26-ksme-award-portraits.jpg"
+    ],
+    "links": [
+      {
+        "label": {
+          "ko": "국립공주대학교 뉴스",
+          "en": "Kongju National University news"
+        },
+        "url": "https://kongju.ac.kr/KNU/16683/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGS05VJTJGMjExMyUyRjQzNjE0OSUyRmFydGNsVmlldy5kbyUzRg%3D%3D"
+      }
     ]
   },
   {
