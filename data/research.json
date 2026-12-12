@@ -64,7 +64,8 @@
           "images": [
             "/assets/research/04.webp",
             "/assets/research/05.webp"
-          ]
+          ],
+          "paper": "https://www.sciencedirect.com/science/article/pii/S0300944022002958"
         },
         {
           "name": {
@@ -73,7 +74,8 @@
           },
           "images": [
             "/assets/research/06.webp"
-          ]
+          ],
+          "paper": "https://onlinelibrary.wiley.com/doi/full/10.1002/advs.202202781"
         },
         {
           "name": {
@@ -82,7 +84,8 @@
           },
           "images": [
             "/assets/research/07.webp"
-          ]
+          ],
+          "paper": "https://www.sciencedirect.com/science/article/pii/S0927775720315843"
         }
       ]
     },
