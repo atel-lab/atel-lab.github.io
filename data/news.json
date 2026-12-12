@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-11-26",
+    "tag": "award",
+    "title": {
+      "ko": "대한기계학회 충청지회 & 한전 전력연구원 공동학술대회 우수논문상",
+      "en": "Outstanding Paper Award at the KSME Chungcheong Branch & KEPCO Research Institute Joint Conference"
+    },
+    "lines": [
+      {
+        "ko": "석사과정 이성중 학생(지도교수 오승태) 우수논문상 수상",
+        "en": "Seongjung Lee, master's student (advisor: Prof. Seungtae Oh), received the Outstanding Paper Award"
+      },
+      {
+        "ko": "논문 제목: 입자 표면개질 및 연결을 통한 액체금속 기반 열계면물질 복합재 개발",
+        "en": "Title: Development of liquid-metal-based thermal interface material composites through particle surface modification and interconnection"
+      },
+      {
+        "ko": "저자: 이성중, 진영민(국립공주대학교), 기석간(건국대학교), 오승태(국립공주대학교)",
+        "en": "Authors: Seongjung Lee et al. (Kongju National University, Konkuk University)"
+      },
+      {
+        "ko": "학회명: 대한기계학회 충청지회 & 한전 전력연구원 2026년 공동학술대회",
+        "en": "Conference: 2026 Joint Conference of the KSME Chungcheong Branch and KEPCO Research Institute"
+      },
+      {
+        "ko": "일시·장소: 2026년 11월 26일, 대전 한전 전력연구원",
+        "en": "November 26, 2026, KEPCO Research Institute, Daejeon"
+      }
+    ],
+    "images": [
+      "/assets/uploads/2026-11-26-ksme-award-certificate.jpg",
+      "/assets/uploads/2026-11-26-ksme-award-portraits.jpg"
+    ]
+  },
+  {
     "date": "2026-06-26",
     "tag": "award",
     "title": {
