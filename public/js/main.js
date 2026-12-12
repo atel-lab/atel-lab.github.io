@@ -160,7 +160,7 @@ const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const a = set[i];
     im.src = a.getAttribute("href");
     im.style.animation = "none"; void im.offsetWidth; im.style.animation = "";
-    cap.textContent = (a.dataset.caption || "") + (set.length > 1 ? `  (${i + 1} / ${set.length})` : "");
+    cap.textContent = ((!root.classList.contains("lang-en") && a.dataset.captionKo) || a.dataset.caption || "") + (set.length > 1 ? `  (${i + 1} / ${set.length})` : "");
     box.querySelector(".lb-prev").hidden = box.querySelector(".lb-next").hidden = set.length < 2;
   };
   const close = () => { box.hidden = true; im.removeAttribute("src"); root.classList.remove("lightbox-open"); };

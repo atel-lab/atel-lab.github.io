@@ -195,11 +195,13 @@ const awardItem = (a) => `<article class="item">
 </article>`;
 
 const TAGS = { paper: L("논문", "Paper"), award: L("수상", "Award"), grant: L("연구비", "Grant"), member: L("구성원", "Member"), talk: L("강연", "Talk"), conference: L("학회", "Conference"), position: L("직위", "Position"), news: L("소식", "News") };
+// lightbox captions are plain text, so the Korean one travels in its own attribute
+const koText = (v) => (tr(v).match(/data-l="ko">(.*?)<\/span>/) || [])[1] || tr(v);
 const newsItem = (n) => `<article class="item news-item tag-${n.tag}">
   <span class="item-no">${dot(n.date)}</span>
   <div class="item-main"><p class="tag">${TAGS[n.tag] || n.tag}</p><h3>${tr(n.title)}</h3>
   <ul>${(n.lines || []).map((l) => `<li>${tr(l)}</li>`).join("")}</ul>
-  ${(n.images || []).length ? `<div class="thumbs">${n.images.map((s) => `<a href="${esc(s)}" data-gallery="news-${n.date}-${esc(n.title)}" data-caption="${esc(dot(n.date) + " · " + n.title)}"><img src="${esc(s)}" alt="" loading="lazy"></a>`).join("")}</div>` : ""}
+  ${(n.images || []).length ? `<div class="thumbs">${n.images.map((s) => `<a href="${esc(s)}" data-gallery="news-${n.date}-${esc(n.title)}" data-caption="${esc(dot(n.date) + " · " + n.title)}" data-caption-ko="${dot(n.date)} · ${koText(n.title)}"><img src="${esc(s)}" alt="" loading="lazy"></a>`).join("")}</div>` : ""}
   ${(n.links || []).length ? `<p class="links">${n.links.map((x) => link(x.url, x.label)).join("")}</p>` : ""}</div>
 </article>`;
 
@@ -271,7 +273,7 @@ pages["research.html"] = layout({
 </section>
 <section class="section-wrap reveal">
   ${kicker("03", "PREVIOUS RESEARCH")}
-  <div class="prev-grid">${research.previous.map((g, i) => `<div class="prev k-${COLORS[(i * 2 + 1) % 4]}"><h3>${tr(g.group)}</h3>${g.image ? `<a class="prev-hero" href="${esc(g.image)}" data-gallery="research" data-caption="${esc(g.group)}"><img src="${esc(g.image)}" alt="${esc(g.group)}" loading="lazy"></a>` : ""}<ul class="prev-list">${g.items.map((x) => `<li><span>${tr(x.name)}</span>${x.paper ? ` ${link(x.paper, { ko: "논문 보기", en: "Paper" })}` : ""}${(x.images || []).length ? `<span class="prev-thumbs">${x.images.map((s) => `<a href="${esc(s)}" data-gallery="research" data-caption="${esc(g.group + " · " + x.name)}"><img src="${esc(s)}" alt="${esc(x.name)}" loading="lazy"></a>`).join("")}</span>` : ""}</li>`).join("")}</ul></div>`).join("")}</div>
+  <div class="prev-grid">${research.previous.map((g, i) => `<div class="prev k-${COLORS[(i * 2 + 1) % 4]}"><h3>${tr(g.group)}</h3>${g.image ? `<a class="prev-hero" href="${esc(g.image)}" data-gallery="research" data-caption="${esc(g.group)}" data-caption-ko="${koText(g.group)}"><img src="${esc(g.image)}" alt="${esc(g.group)}" loading="lazy"></a>` : ""}<ul class="prev-list">${g.items.map((x) => `<li><span>${tr(x.name)}</span>${x.paper ? ` ${link(x.paper, { ko: "논문 보기", en: "Paper" })}` : ""}${(x.images || []).length ? `<span class="prev-thumbs">${x.images.map((s) => `<a href="${esc(s)}" data-gallery="research" data-caption="${esc(g.group + " · " + x.name)}" data-caption-ko="${koText(g.group)} · ${koText(x.name)}"><img src="${esc(s)}" alt="${esc(x.name)}" loading="lazy"></a>`).join("")}</span>` : ""}</li>`).join("")}</ul></div>`).join("")}</div>
 </section>
 ${joinBand}`
 });
@@ -414,7 +416,7 @@ ${locationBlock}`
 
 // Gallery: year accordions; photos open in a lightbox, entries without a photo show a caption tile
 const galleryTile = (g) => g.photo
-  ? `<figure class="shot"><a href="${esc(g.photo)}" data-gallery="gallery" data-caption="${esc(dot(g.date) + " · " + g.title)}"><img src="${esc(g.photo)}" alt="${esc(g.title)}" loading="lazy"></a><figcaption><b>${dot(g.date)}</b>${tr(g.title)}</figcaption></figure>`
+  ? `<figure class="shot"><a href="${esc(g.photo)}" data-gallery="gallery" data-caption="${esc(dot(g.date) + " · " + g.title)}" data-caption-ko="${dot(g.date)} · ${koText(g.title)}"><img src="${esc(g.photo)}" alt="${esc(g.title)}" loading="lazy"></a><figcaption><b>${dot(g.date)}</b>${tr(g.title)}</figcaption></figure>`
   : `<figure class="shot shot-empty"><div class="ph" aria-hidden="true"></div><figcaption><b>${dot(g.date)}</b>${tr(g.title)}</figcaption></figure>`;
 const galleryGroups = groupBy([...gallery].sort((a, b) => b.date.localeCompare(a.date)), yearOf).map((g) => ({ ...g, grid: true }));
 pages["gallery.html"] = layout({

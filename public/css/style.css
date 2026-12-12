@@ -297,8 +297,11 @@ a.shot:hover img, .shot a:hover img { transform: scale(1.07); }
 @media (max-width: 640px) { .contact-row { grid-template-columns: 1fr; gap: 2px; } .contact-card { padding: 22px; } .brand-logo { height: 30px; } .thumbs img { width: 46%; height: auto; aspect-ratio: 3/2; } .logo-plate img { height: 40px; } }
 
 /* ===== lightbox ===== */
-.lightbox { position: fixed; inset: 0; z-index: 200; display: grid; grid-template-columns: 64px 1fr 64px; align-items: center; background: rgba(4,8,12,.94); animation: splash-in .25s both; }
+.lightbox { position: fixed; inset: 0; z-index: 200; display: grid; grid-template-columns: 64px minmax(0, 1fr) 64px; align-items: center; background: rgba(4,8,12,.94); animation: splash-in .25s both; }
 .lightbox[hidden] { display: none; }
+/* fixed columns: with one photo the arrows are hidden and the figure must not slide into their column */
+.lightbox figure, .lb-prev, .lb-next { grid-row: 1; min-width: 0; } .lb-prev { grid-column: 1; } .lightbox figure { grid-column: 2; } .lb-next { grid-column: 3; }
+@media (max-width: 640px) { .lightbox { grid-template-columns: 36px minmax(0, 1fr) 36px; } .lightbox button { font-size: 30px; padding: 0; } }
 .lightbox figure { margin: 0; text-align: center; } .lightbox img { max-height: 82vh; max-width: 100%; margin: 0 auto; border-radius: 6px; animation: fade-up .4s var(--ease) both; }
 .lightbox figcaption { margin-top: 14px; color: #b7c1cf; font-size: 13px; }
 .lightbox button { color: #fff; background: none; border: 0; font-size: 38px; cursor: pointer; opacity: .8; transition: opacity .2s; } .lightbox button:hover { opacity: 1; }
